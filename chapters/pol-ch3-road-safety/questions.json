@@ -1,0 +1,266 @@
+{
+  "id": "pol-ch3-road-safety",
+  "number": 23,
+  "chapterNum": 3,
+  "lessonNum": null,
+  "titleOdia": "ସଡ଼କ ନିରାପତ୍ତା, ସଚେତନତା ଓ ଇନ୍ଧନ ସଂରକ୍ଷଣ",
+  "titleEn": "Road Safety, Awareness & Fuel Conservation",
+  "categoryKey": "political-science",
+  "categoryOdia": "ରାଜନୀତି ବିଜ୍ଞାନ",
+  "chapterLabelOdia": "ତୃତୀୟ ଅଧ୍ୟାୟ",
+  "authorOdia": "ତୃତୀୟ ଅଧ୍ୟାୟ · PP 850–851",
+  "sheetTab": "PolSci - Road Safety Awareness & Fuel Conservation",
+  "chapterPath": "chapters/pol-ch3-road-safety/",
+  "chapterUrl": "https://imroshanbarik.github.io/class10-hist-pol-mcq-tests/chapters/pol-ch3-road-safety/",
+  "timerMinutes": 15,
+  "youtubeVideoId": "",
+  "youtubeUrl": "https://www.youtube.com/@roshanbarik",
+  "youtubeTitle": "ସଡ଼କ ନିରାପତ୍ତା, ସଚେତନତା ଓ ଇନ୍ଧନ ସଂରକ୍ଷଣ (Road Safety, Awareness & Fuel Conservation) — 14 Verified MCQs",
+  "questionCount": 14,
+  "stats": {
+    "fixedFromSource": 5,
+    "answerChangedFromSource": 1,
+    "answerFilledFromTextbook": 0,
+    "authoredFromTextbook": 0
+  },
+  "questions": [
+    {
+      "id": "pol-ch3-road-safety-q1",
+      "num": 1,
+      "question": "ଡ୍ରାଇଭିଂ ଲାଇସେନ୍ସ ପ୍ରାପ୍ତି ନିମନ୍ତେ ସର୍ବନିମ୍ନ ବୟସ ସୀମା କେତେ ?",
+      "options": [
+        "୨୦",
+        "୨୧",
+        "୧୮",
+        "୧୫"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q01 (c). Verified against TB p.176 & p.180 and Motor Vehicles Act (18 years for standard driving licence; 16 years for gearless vehicles under 50cc)."
+    },
+    {
+      "id": "pol-ch3-road-safety-q2",
+      "num": 2,
+      "question": "ସଂପ୍ରତି ଓଡ଼ିଶା ରାଜ୍ୟରେ ଜାତୀୟ ରାଜପଥଠାରୁ ଗ୍ରାମ୍ୟ ରାସ୍ତା ପର୍ଯ୍ୟନ୍ତ ମୋଟ ପ୍ରାୟ କେତେ କିଲୋମିଟର ରାସ୍ତା ରହିଅଛି ?",
+      "options": [
+        "୧ ଲକ୍ଷ ୭୫ ହଜାର",
+        "୧ ଲକ୍ଷ ୨୫ ହଜାର",
+        "୨ ଲକ୍ଷ ୭୫ ହଜାର",
+        "୩ ଲକ୍ଷ ୭୫ ହଜାର"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q03 (c) printed duplicate options (c) and (d) both as '୨ ଲକ୍ଷ ୭୫ ହଜାର'; fixed (d) to '୩ ଲକ୍ଷ ୭୫ ହଜାର'. Verified against TB p.174 ('ପ୍ରାୟ ୨ ଲକ୍ଷ ୭୫ ହଜାର କିଲୋମିଟର ରାସ୍ତା')."
+    },
+    {
+      "id": "pol-ch3-road-safety-q3",
+      "num": 3,
+      "question": "ନିଶାସକ୍ତ ହୋଇ ଗାଡ଼ି ଚଳନା କଲେ କେଉଁ ପ୍ରକାର ଦଣ୍ଡ ରହିଛି ?",
+      "options": [
+        "ଜେଲ୍",
+        "ଆର୍ଥିକ",
+        "ଆର୍ଥିକ ଓ ଜେଲ୍ ଦଣ୍ଡ",
+        "କୌଣସିଟି ନୁହେଁ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q05 (c). Verified against TB p.177 & p.180 and Sec 185 of Motor Vehicles Act (both fine and imprisonment)."
+    },
+    {
+      "id": "pol-ch3-road-safety-q4",
+      "num": 4,
+      "question": "ଓଡ଼ିଶା ରାଜ୍ୟର କେତେ ପ୍ରତିଶତ ଦୁର୍ଘଟଣା କେବଳ ମାନବୀୟ ତ୍ରୁଟି ଯୋଗୁଁ ସଂଗଠିତ ହୋଇଥାଏ ?",
+      "options": [
+        "୯୫",
+        "୯୦",
+        "୮୫",
+        "୮୦"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q08 (a). Verified against TB p.175 ('ରାଜ୍ୟର ସମସ୍ତ ସଡ଼କ ଦୁର୍ଘଟଣାର ୯୫ ପ୍ରତିଶତ କେବଳ ମାନବୀୟ ତ୍ରୁଟି ଯୋଗୁଁ ସଂଗଠିତ ହୋଇଥାଏ')."
+    },
+    {
+      "id": "pol-ch3-road-safety-q5",
+      "num": 5,
+      "question": "କେନ୍ଦ୍ରୀୟ ମୋଟର ଯାନ ଆକ୍ଟ ______ ମସିହାରେ ସଂଶୋଧିତ ହୋଇଛି ।",
+      "options": [
+        "୧୯୯୫",
+        "୧୯୯୮",
+        "୧୯୯୯",
+        "୨୦୧୯"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": true,
+      "verificationNote": "WRONG SOURCE ANSWER FIXED: PP Answer Key prints '10. (c)' (= '୧୯୯୯'), which is incorrect. Verified against TB p.177 ('କେନ୍ଦ୍ରୀୟ ମୋଟର ଯାନ ଆକ୍ଟ ୨୦୧୯ ମସିହାରେ ସଂଶୋଧିତ ହୋଇଛି') and PP's own Q15. Corrected to 'ଘ' ('୨୦୧୯')."
+    },
+    {
+      "id": "pol-ch3-road-safety-q6",
+      "num": 6,
+      "question": "ଗାଡ଼ି ଚଲାଇବା ସମୟରେ ମୋବାଇଲ ବ୍ୟବହାର କରୁଥିବା ଗାଡ଼ି ଚାଳକଙ୍କ ଉପରେ କେତେ ଗୁଣ ପର୍ଯ୍ୟନ୍ତ ଆର୍ଥିକ ଦଣ୍ଡ ବୃଦ୍ଧି କରାଯାଇଛି ?",
+      "options": [
+        "୧୦ ଗୁଣ",
+        "୧୬ ଗୁଣ",
+        "୧୫ ଗୁଣ",
+        "୨୦ ଗୁଣ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q12 (a). Verified against TB p.177 ('୧୦ ଗୁଣ ପର୍ଯ୍ୟନ୍ତ ଆର୍ଥିକ ଦଣ୍ଡ ବୃଦ୍ଧି କରାଯାଇଛି'). Spelling fixed: 'ଚଳକଙ୍କ' → 'ଚାଳକଙ୍କ'."
+    },
+    {
+      "id": "pol-ch3-road-safety-q7",
+      "num": 7,
+      "question": "ସଂଶୋଧିତ କେନ୍ଦ୍ରୀୟ ମୋଟର ଯାନ ଆକ୍ଟରେ ମୁଖ୍ୟତଃ କାହାକୁ ଅଧିକ ଗୁରୁତ୍ୱ ଦିଆଯାଇଛି ?",
+      "options": [
+        "ଦ୍ରୁତ ଗାଡ଼ିଚଳନା ଓ ମଦ୍ୟପାନ",
+        "କ୍ଷତିପୂରଣ ଓ ଜୋରିମାନା",
+        "କେବଳ ଜୋରିମାନା",
+        "ନିଶାସକ୍ତ ଗାଡ଼ିଚଳନା"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q14 (b). Verified against TB p.177 ('ଉକ୍ତ ସଂଶୋଧନରେ ମୁଖ୍ୟତଃ କ୍ଷତିପୂରଣ ଏବଂ ଜୋରିମାନାକୁ ଅଧିକ ଗୁରୁତ୍ୱ ଦିଆଯାଇଛି')."
+    },
+    {
+      "id": "pol-ch3-road-safety-q8",
+      "num": 8,
+      "question": "ଟ୍ରାଫିକ୍ ନିୟମ ଉଲ୍ଲଂଘନ କରୁଥିବା ଗାଡ଼ିଚାଳକମାନଙ୍କୁ ସଂଶୋଧିତ ମୋଟର ଯାନ ଆଇନ୍ ୨୦୧୯ ଅନୁସାରେ କେତେ ଗୁଣ ପର୍ଯ୍ୟନ୍ତ ଆର୍ଥିକ ଦଣ୍ଡ ବୃଦ୍ଧି କରାଯାଇଛି ?",
+      "options": [
+        "୬ ଗୁଣ",
+        "୮ ଗୁଣ",
+        "୧୦ ଗୁଣ",
+        "୧୬ ଗୁଣ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q15 (c). Verified against TB p.177 (10 times). Spelling fixed: 'ଗାଡ଼ିଚଳକ' → 'ଗାଡ଼ିଚାଳକ'."
+    },
+    {
+      "id": "pol-ch3-road-safety-q9",
+      "num": 9,
+      "question": "ପ୍ରତି ଶହେ ଦୁର୍ଘଟଣାରେ ଓଡ଼ିଶାରେ ______ ଜଣ ମୃତାହତ ହେଉଛନ୍ତି ।",
+      "options": [
+        "୪୦ ଜଣ",
+        "୪୨ ଜଣ",
+        "୪୫ ଜଣ",
+        "୫୫ ଜଣ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q18 (c). Verified against TB p.174 ('ପ୍ରତି ଶହେ ଦୁର୍ଘଟଣାରେ ଓଡ଼ିଶାରେ ୪୫ ଜଣ ମୃତାହତ ହେଉଛନ୍ତି')."
+    },
+    {
+      "id": "pol-ch3-road-safety-q10",
+      "num": 10,
+      "question": "ଓଡ଼ିଶା ରାଜ୍ୟ ସରକାରଙ୍କ ସୋଲାସିୟମ ଫଣ୍ଡ୍ ସ୍କିମ୍ ତରଫରୁ ହିଟ୍ ଓ ରନ୍ ମୋଟରଯାନ ଦୁର୍ଘଟଣା ମାମଲାରେ ପ୍ରାଣ ହରାଇଥିବା ବ୍ୟକ୍ତିଙ୍କ ପରିବାରକୁ ______ ଟଙ୍କା ସହାୟତା ଦେବାର ବ୍ୟବସ୍ଥା ହୋଇଛି ।",
+      "options": [
+        "୧ ଲକ୍ଷ",
+        "୨ ଲକ୍ଷ",
+        "୩ ଲକ୍ଷ",
+        "୫୦ ହଜାର"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q20 (b). Verified against TB p.177 (₹2 lakh for death and ₹50,000 for grievous hurt under the hit-and-run solatium scheme; also matches the revised 2022 Central Hit-and-Run Compensation Scheme)."
+    },
+    {
+      "id": "pol-ch3-road-safety-q11",
+      "num": 11,
+      "question": "ଓଡ଼ିଶାର ରାଜପଥମାନଙ୍କରେ କେତେ ପ୍ରତିଶତରୁ ଅଧିକ ଦୁର୍ଘଟଣା ଘଟୁଛି ?",
+      "options": [
+        "୨୦",
+        "୩୦",
+        "୪୦",
+        "୫୦"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q22 (c). Verified against TB p.174 ('କେବଳ ରାଜପଥମାନଙ୍କରେ ଚାଳିଶରୁ ଅଧିକ ପ୍ରତିଶତ ଦୁର୍ଘଟଣା ଘଟୁଛି')."
+    },
+    {
+      "id": "pol-ch3-road-safety-q12",
+      "num": 12,
+      "question": "______ ମସିହାରେ ସୁପ୍ରିମକୋର୍ଟଙ୍କ ନିର୍ଦ୍ଦେଶକ୍ରମେ ଓଡ଼ିଶା ସରକାର ଓଡ଼ିଶା ଗୁଡ୍ ସମରିଟାନ୍ ନୀତି ପ୍ରଣୟନ କରିଛନ୍ତି ।",
+      "options": [
+        "୨୦୧୧",
+        "୨୦୧୨",
+        "୨୦୧୩",
+        "୨୦୧୫"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q25 (d). WORDING/FACT NOTE: TB p.177 says Odisha framed the 'Odisha Good Samaritan Policy, 2018' following the Supreme Court's '2015' directive ('ସୁପ୍ରିମକୋର୍ଟଙ୍କ ୨୦୧୫ ନିର୍ଦ୍ଦେଶକ୍ରମେ'). PP conflated the directive year (2015) with the policy year (2018, absent from options). Factually, the Supreme Court's Good Samaritan guidelines order in SaveLIFE Foundation v. Union of India was delivered on 30 March 2016."
+    },
+    {
+      "id": "pol-ch3-road-safety-q13",
+      "num": 13,
+      "question": "ଗାଡ଼ି ଚାଳକମାନଙ୍କର ସ୍ୱାସ୍ଥ୍ୟ ପରୀକ୍ଷା ସଡ଼କ ନିରାପତ୍ତା ବ୍ୟବସ୍ଥାର କେଉଁ ବର୍ଗରେ ଶ୍ରେଣୀଭୁକ୍ତ ?",
+      "options": [
+        "ଶିକ୍ଷା",
+        "ବଳବତ୍ତରକରଣ",
+        "ଇଞ୍ଜିନିୟରିଂ ଓ ଭିତ୍ତିଭୂମି",
+        "କୌଣସିଟି ନୁହେଁ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q28 (a). Verified against TB p.175 (listed under 'ଶିକ୍ଷା' / Education)."
+    },
+    {
+      "id": "pol-ch3-road-safety-q14",
+      "num": 14,
+      "question": "“ଗାଡ଼ିଚାଳକଙ୍କ ଉପରେ ମାନସିକ ଚାପ, ଆର୍ଥିକ ଚାପ ଓ ଭୟ ସୃଷ୍ଟି ହୋଇ ଶୃଙ୍ଖଳିତ ଗାଡ଼ିଚାଳନା ନିମନ୍ତେ ଉଚିତ୍ ମାର୍ଗ ଦେଖାଇବା” ଏହା ସଡ଼କ ନିରାପତ୍ତା ବ୍ୟବସ୍ଥାର କେଉଁ ଶ୍ରେଣୀଭୁକ୍ତ ?",
+      "options": [
+        "ଶିକ୍ଷା",
+        "ବଳବତ୍ତରକରଣ",
+        "ଇଞ୍ଜିନିୟରିଂ ଓ ଭିତ୍ତିଭୂମି",
+        "କୌଣସିଟି ନୁହେଁ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q30 (b). Verified against TB p.175 (verbatim under 'ବଳବତ୍ତରକରଣ' / Enforcement). Spelling fixed: 'ଗାଡ଼ିଚଳକଙ୍କ' → 'ଗାଡ଼ିଚାଳକଙ୍କ'."
+    }
+  ]
+}

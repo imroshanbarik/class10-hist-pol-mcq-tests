@@ -1,0 +1,385 @@
+{
+  "id": "hist-ch1-l3-ain-amanya",
+  "number": 3,
+  "chapterNum": 1,
+  "lessonNum": 3,
+  "titleOdia": "ଭାରତରେ ଆଇନ ଅମାନ୍ୟ ଆନ୍ଦୋଳନ ଏବଂ ଏଥିରେ ଓଡ଼ିଶାର ଭୂମିକା",
+  "titleEn": "Civil Disobedience Movement & Odisha",
+  "categoryKey": "history",
+  "categoryOdia": "ଇତିହାସ",
+  "chapterLabelOdia": "ପ୍ରଥମ ଅଧ୍ୟାୟ (ତୃତୀୟ ପାଠ)",
+  "authorOdia": "ପ୍ରଥମ ଅଧ୍ୟାୟ (ତୃତୀୟ ପାଠ) · PP 755–756, 750 (Q51, Q56)",
+  "sheetTab": "History - Civil Disobedience Movement & Odisha",
+  "chapterPath": "chapters/hist-ch1-l3-ain-amanya/",
+  "chapterUrl": "https://imroshanbarik.github.io/class10-hist-pol-mcq-tests/chapters/hist-ch1-l3-ain-amanya/",
+  "timerMinutes": 21,
+  "youtubeVideoId": "",
+  "youtubeUrl": "https://www.youtube.com/@roshanbarik",
+  "youtubeTitle": "ଭାରତରେ ଆଇନ ଅମାନ୍ୟ ଆନ୍ଦୋଳନ ଏବଂ ଏଥିରେ ଓଡ଼ିଶାର ଭୂମିକା (Civil Disobedience Movement & Odisha) — 21 Verified MCQs",
+  "questionCount": 21,
+  "stats": {
+    "fixedFromSource": 11,
+    "answerChangedFromSource": 3,
+    "answerFilledFromTextbook": 0,
+    "authoredFromTextbook": 3
+  },
+  "questions": [
+    {
+      "id": "hist-ch1-l3-ain-amanya-q1",
+      "num": 1,
+      "question": "୧୯୧୯ ଭାରତ ଶାସନ ଆଇନର କାର୍ଯ୍ୟକାରିତା ଅନୁଧ୍ୟାନ କରିବା ପାଇଁ କେଉଁ କମିଶନ ଭାରତକୁ ଆସିଥିଲେ ?",
+      "options": [
+        "ଜଏଣ୍ଟ କମିଶନ",
+        "ସାମୁଏଲ କମିଶନ",
+        "ଓଡନେଲ କମିଶନ",
+        "ସାଇମନ କମିଶନ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP Q1 typo 'ଆଇନରେ' → 'ଆଇନର' and spacing glitches in options. Verified against TB p.17."
+    },
+    {
+      "id": "hist-ch1-l3-ain-amanya-q2",
+      "num": 2,
+      "question": "କଂଗ୍ରେସର କେଉଁ ଅଧିବେଶନରେ ସାଇମନ କମିଶନକୁ ବର୍ଜନ କରିବା ପାଇଁ ନିଷ୍ପତ୍ତି ନିଆଗଲା ?",
+      "options": [
+        "କୋଲକାତା",
+        "ମାଦ୍ରାସ",
+        "ବମ୍ବେ",
+        "ନାଗପୁର"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.17 (Madras Congress session, 1927)."
+    },
+    {
+      "id": "hist-ch1-l3-ain-amanya-q3",
+      "num": 3,
+      "question": "ସାଇମନ କମିଶନ କେଉଁ ଦିନ ଭାରତରେ ପହଞ୍ଚିଥିଲେ ?",
+      "options": [
+        "୧୯୨୭ ଡିସେମ୍ବର ୨୫",
+        "୧୯୨୮ ଜାନୁଆରୀ ୨୬",
+        "୧୯୨୮ ଫେବୃଆରୀ ୩",
+        "୧୯୨୯ ମାର୍ଚ୍ଚ ୩"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.17 (3 February 1928, Bombay)."
+    },
+    {
+      "id": "hist-ch1-l3-ain-amanya-q4",
+      "num": 4,
+      "question": "ସାଇମନ କମିଶନକୁ ବିରୋଧ କରି କେଉଁ ଦୁଇଜଣ ବ୍ୟକ୍ତି ଲକ୍ଷ୍ନୌଠାରେ ପୁଲିସ ଲାଠି ମାଡ଼ର ଶିକାର ହୋଇଥିଲେ ?",
+      "options": [
+        "ନେହେରୁ – ମହାତ୍ମାଗାନ୍ଧୀ",
+        "ଲାଲା ଲଜପତରାୟ – ଗୋବିନ୍ଦ ବଲ୍ଲଭ ପନ୍ଥ",
+        "ଜବାହରଲାଲ ନେହେରୁ – ଗୋବିନ୍ଦ ବଲ୍ଲଭ ପନ୍ଥ",
+        "ଲାଲା ଲଜପତରାୟ – ସୁଭାଷ ଚନ୍ଦ୍ର ବୋଷ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "CRITICAL FIX: PP Q6 had wrong pairs in ALL options (Lala Lajpat Rai was lathi-charged in Lahore, NOT Lucknow!) and duplicated (ଖ) and (ଘ). Fixed (ଗ) to TB p.17 exact fact 'ଜବାହରଲାଲ ନେହେରୁ – ଗୋବିନ୍ଦ ବଲ୍ଲଭ ପନ୍ଥ' and made (ଘ) a distinct distractor."
+    },
+    {
+      "id": "hist-ch1-l3-ain-amanya-q5",
+      "num": 5,
+      "question": "୧୯୨୯ରେ ଜାତୀୟ କଂଗ୍ରେସର ଅଧିବେଶନ କେଉଁଠାରେ ବସିଥିଲା ?",
+      "options": [
+        "ଦିଲ୍ଲୀ",
+        "ଉତ୍ତର ପ୍ରଦେଶ",
+        "ମାଦ୍ରାସ",
+        "ଲାହୋର"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP Q10 spacing glitches. Verified against TB p.18."
+    },
+    {
+      "id": "hist-ch1-l3-ain-amanya-q6",
+      "num": 6,
+      "question": "୧୯୨୯ ଲାହୋର କଂଗ୍ରେସ ଅଧିବେଶନରେ କିଏ ଅଧ୍ୟକ୍ଷତା କରିଥିଲେ ?",
+      "options": [
+        "ଜବାହରଲାଲ ନେହେରୁ",
+        "ଚିତ୍ତରଞ୍ଜନ ଦାସ",
+        "ମହାତ୍ମାଗାନ୍ଧୀ",
+        "ସୁଭାଷ ଚନ୍ଦ୍ର ବୋଷ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed spelling 'ସୁବାସଚନ୍ଦ୍ରବୋଷ' → 'ସୁଭାଷ ଚନ୍ଦ୍ର ବୋଷ'. Verified against TB p.18."
+    },
+    {
+      "id": "hist-ch1-l3-ain-amanya-q7",
+      "num": 7,
+      "question": "୧୯୨୯ ଡିସେମ୍ବର ୩୧ରେ ଜବାହରଲାଲ ନେହେରୁ କେଉଁ ନଦୀ କୂଳରେ ସ୍ଵାଧୀନ ଭାରତର ତ୍ରିରଙ୍ଗା ପତାକା ଉତ୍ତୋଳନ କରିଥିଲେ ?",
+      "options": [
+        "ଝେଲମ୍",
+        "ରାବି",
+        "ବେୟାସ",
+        "ସତଲେଜ୍"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.18 (River Ravi, Lahore)."
+    },
+    {
+      "id": "hist-ch1-l3-ain-amanya-q8",
+      "num": 8,
+      "question": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁ ଦିନଟିକୁ ଭାରତର ପ୍ରଥମ ସ୍ଵାଧୀନତା ଦିବସ ରୂପେ ପାଳନ କରାଯାଇଥିଲା ?",
+      "options": [
+        "୧୯୫୦ ଜାନୁଆରୀ ୨୬",
+        "୧୯୪୭ ଅଗଷ୍ଟ ୧୫",
+        "୧୯୩୦ ଜାନୁଆରୀ ୨୬",
+        "୧୯୨୩ ମାର୍ଚ୍ଚ ୧୩"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": true,
+      "verificationNote": "CORRECTED ANSWER KEY: PP Q14 wrongly gave (ଘ) ୧୯୨୩ ମାର୍ଚ୍ଚ ୧୩. TB p.18 and historical fact confirm 26 January 1930 / ୧୯୩୦ ଜାନୁଆରୀ ୨୬ (ଗ)."
+    },
+    {
+      "id": "hist-ch1-l3-ain-amanya-q9",
+      "num": 9,
+      "question": "କେବେ ମହାତ୍ମାଗାନ୍ଧୀ ଆଇନ୍ ଅମାନ୍ୟ ଆନ୍ଦୋଳନ ଆରମ୍ଭ କରିଥିଲେ ?",
+      "options": [
+        "୧୯୩୦ ମାର୍ଚ୍ଚ ୧୨",
+        "୧୯୩୦ ଏପ୍ରିଲ୍ ୧୨",
+        "୧୯୨୯ ଜାନୁଆରୀ ୨୬",
+        "୧୯୨୯ ଜୁନ୍ ୨୩"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.18 (Dandi March started 12 March 1930)."
+    },
+    {
+      "id": "hist-ch1-l3-ain-amanya-q10",
+      "num": 10,
+      "question": "ସାବରମତୀଠାରୁ ଦାଣ୍ଡି କେତେ ମାଇଲ ?",
+      "options": [
+        "୨୨୩",
+        "୨୩୧",
+        "୨୪୧",
+        "୨୫୧"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.18 (୨୪୧ ମାଇଲ / 241 miles)."
+    },
+    {
+      "id": "hist-ch1-l3-ain-amanya-q11",
+      "num": 11,
+      "question": "କେବେ ଗାନ୍ଧିଜୀ ଲବଣ ଆଇନ ଭଙ୍ଗ କରିଥିଲେ ?",
+      "options": [
+        "୧୯୩୦ ଏପ୍ରିଲ୍ ୬",
+        "୧୯୩୦ ଏପ୍ରିଲ୍ ୯",
+        "୧୯୩୦ ଜୁନ୍ ୩",
+        "୧୯୩୦ ଅଗଷ୍ଟ ୧୫"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": true,
+      "verificationNote": "CORRECTED ANSWER KEY: PP Q19 wrongly gave (ଖ) ୧୯୩୦ ଏପ୍ରିଲ୍ ୯ (when the programme was announced). TB p.18 confirms Gandhi broke the Salt Law on 6 April 1930 / ୧୯୩୦ ଏପ୍ରିଲ୍ ୬ (କ)."
+    },
+    {
+      "id": "hist-ch1-l3-ain-amanya-q12",
+      "num": 12,
+      "question": "କେଉଁ ଦିନ ଆଇନ ଅମାନ୍ୟ ଆନ୍ଦୋଳନର କାର୍ଯ୍ୟକ୍ରମ ଘୋଷଣା କରାଗଲା ?",
+      "options": [
+        "୧୯୩୦ ଏପ୍ରିଲ୍ ୬",
+        "୧୯୩୦ ଏପ୍ରିଲ୍ ୯",
+        "୧୯୩୦ ଜୁନ୍ ୩",
+        "୧୯୩୦ ଅଗଷ୍ଟ ୧୫"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.18 (୧୯୩୦ ଏପ୍ରିଲ୍ ୯)."
+    },
+    {
+      "id": "hist-ch1-l3-ain-amanya-q13",
+      "num": 13,
+      "question": "ସୀମାନ୍ତ ଗାନ୍ଧୀ ଭାବେ କିଏ ପରିଚିତ ?",
+      "options": [
+        "ଖାନ୍ ଅବଦୁଲ୍ ଗଫର୍ ଖାନ୍",
+        "ଖାନ୍ ଅବଦୁଲ୍ ବକର୍ ଖାନ୍",
+        "ହଜରତ ମୋହାନୀ",
+        "କମରୁଦ୍ଦିନ ଖାନ୍"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Standardized spacing to TB p.19 'ଖାନ୍ ଅବଦୁଲ୍ ଗଫର୍ ଖାନ୍'."
+    },
+    {
+      "id": "hist-ch1-l3-ain-amanya-q14",
+      "num": 14,
+      "question": "କେବେ ପ୍ରଥମ ଗୋଲଟେବୁଲ ବୈଠକ ବସିଥିଲା ?",
+      "options": [
+        "୧୯୨୯",
+        "୧୯୩୧",
+        "୧୯୩୨",
+        "୧୯୩୦"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.19 (1930; Nov 1930–Jan 1931)."
+    },
+    {
+      "id": "hist-ch1-l3-ain-amanya-q15",
+      "num": 15,
+      "question": "ଦ୍ଵିତୀୟ ଗୋଲଟେବୁଲ ବୈଠକରେ କିଏ ଅଧ୍ୟକ୍ଷତା କରିଥିଲେ ?",
+      "options": [
+        "ମହାତ୍ମାଗାନ୍ଧୀ",
+        "ଉଇନ୍‌ଷ୍ଟନ୍ ଚର୍ଚ୍ଚିଲ୍",
+        "ସମ୍ରାଟ ପଞ୍ଚମ ଜର୍ଜ",
+        "ରାମସେ ମାକ୍‌ଡୋନାଲ୍ଡ୍"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Standardized option (ଘ) spelling to TB p.20 'ରାମସେ ମାକ୍‌ଡୋନାଲ୍ଡ୍' (Ramsay MacDonald)."
+    },
+    {
+      "id": "hist-ch1-l3-ain-amanya-q16",
+      "num": 16,
+      "question": "ଓଡ଼ିଶାରେ କେବେ ଆଇନ୍ ଅମାନ୍ୟ ଆନ୍ଦୋଳନର ପରିସମାପ୍ତି ଘଟିଲା ?",
+      "options": [
+        "୧୯୩୪ ଏପ୍ରିଲ୍‌ରେ",
+        "୧୯୩୪ ମେ",
+        "୧୯୩୫ ନଭେମ୍ବର",
+        "୧୯୩୬ ଏପ୍ରିଲ୍"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": true,
+      "verificationNote": "CORRECTED ANSWER KEY: PP L3 Q35 wrongly gave (ଖ) ୧୯୩୪ ମେ (contradicting its own L2 Q55 key (କ) and TB p.23). TB p.23 confirms April 1934 / ୧୯୩୪ ଏପ୍ରିଲ୍‌ରେ (କ). Deduplicated PP L2 Q55."
+    },
+    {
+      "id": "hist-ch1-l3-ain-amanya-q17",
+      "num": 17,
+      "question": "ଚୌକିଦାରୀ କରର ବିରୋଧ କରି କେଉଁଠାରେ ଆନ୍ଦୋଳନ ଆରମ୍ଭ ହୋଇଥିଲା ?",
+      "options": [
+        "କୁଜଙ୍ଗ",
+        "ଶ୍ରୀଜଙ୍ଗ",
+        "ହୁମା",
+        "ଅସ୍ତରଙ୍ଗ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Moved from PP Lesson 2 p.750 Q51 (misplaced topic; actually Lesson 3 Civil Disobedience Movement, May 1931, Srijanga near Inchudi). Verified against TB p.23."
+    },
+    {
+      "id": "hist-ch1-l3-ain-amanya-q18",
+      "num": 18,
+      "question": "ଦଳିତ ଶ୍ରେଣୀ ପାଇଁ ପୃଥକ ନିର୍ବାଚନ ମଣ୍ଡଳୀ ଘୋଷଣା ପ୍ରତ୍ୟାହାର ଦାବିରେ ଗାନ୍ଧିଜୀ କେବେଠାରୁ ଅନଶନ ଆରମ୍ଭ କଲେ ?",
+      "options": [
+        "୧୯୩୧ ସେପ୍ଟେମ୍ବର ୨",
+        "୧୯୩୧ ଡିସେମ୍ବର ୨୮",
+        "୧୯୩୨ ସେପ୍ଟେମ୍ବର ୨୦",
+        "୧୯୩୫ ଅଗଷ୍ଟ ୦୨"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Moved from PP Lesson 2 p.750 Q56 (misplaced topic; actually Lesson 3 Civil Disobedience Movement, Yerwada Jail fast against Communal Award). Verified against TB p.21 and p.25 Q4(ଘ)."
+    },
+    {
+      "id": "hist-ch1-l3-ain-amanya-q19",
+      "num": 19,
+      "question": "ସାଇମନ୍ କମିଶନ ଭାରତର କେଉଁ ସହରରେ ପହଞ୍ଚିଲା ?",
+      "options": [
+        "ଦିଲ୍ଲୀ",
+        "ଲାହୋର",
+        "ମୁମ୍ବାଇ",
+        "କୋଲକାତା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "Added from BSE Odisha TB p.25 Exercise Q4(କ) (missing in PP). Verified against TB p.17 (3 Feb 1928, Mumbai)."
+    },
+    {
+      "id": "hist-ch1-l3-ain-amanya-q20",
+      "num": 20,
+      "question": "ଲକ୍ଷ୍ନୌଠାରେ ସାଇମନ୍ କମିଶନ ବିରୋଧୀ ଶୋଭାଯାତ୍ରାକାରୀଙ୍କ ମଧ୍ୟରୁ କିଏ ପୋଲିସ ଲାଠିମାଡ଼ର ଶିକାର ହୋଇଥିଲେ ?",
+      "options": [
+        "ସୁଭାଷ ଚନ୍ଦ୍ର ବୋଷ",
+        "ମହାତ୍ମାଗାନ୍ଧୀ",
+        "ଲାଲା ଲଜପତ ରାଏ",
+        "ଗୋବିନ୍ଦ ବଲ୍ଲଭ ପନ୍ଥ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "Added from BSE Odisha TB p.25 Exercise Q4(ଖ) (missing in PP). Verified against TB p.17 (Govind Ballabh Pant at Lucknow)."
+    },
+    {
+      "id": "hist-ch1-l3-ain-amanya-q21",
+      "num": 21,
+      "question": "କେଉଁଠାରେ ଅନୁଷ୍ଠିତ ଉତ୍କଳ ପ୍ରଦେଶ କଂଗ୍ରେସ କମିଟି ସଭାରେ ଗୋପବନ୍ଧୁ ଚୌଧୁରୀଙ୍କୁ ଓଡ଼ିଶାରେ ଆଇନ୍ ଅମାନ୍ୟ ଆନ୍ଦୋଳନର ନେତୃତ୍ଵ ଦିଆଯାଇଥିଲା ?",
+      "options": [
+        "କଟକ",
+        "ପୁରୀ",
+        "ବାଲେଶ୍ଵର",
+        "କାକଟପୁର"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "Added from BSE Odisha TB p.25 Exercise Q4(ଙ) (missing in PP). Verified against TB p.21 (16 March 1930, Balasore)."
+    }
+  ]
+}

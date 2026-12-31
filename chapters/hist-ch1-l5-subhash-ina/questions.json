@@ -1,0 +1,555 @@
+{
+  "id": "hist-ch1-l5-subhash-ina",
+  "number": 5,
+  "chapterNum": 1,
+  "lessonNum": 5,
+  "titleOdia": "ସୁଭାଷ ଚନ୍ଦ୍ର ବୋଷ ଓ ଭାରତୀୟ ଜାତୀୟ ସେନା",
+  "titleEn": "Subhas Chandra Bose & INA",
+  "categoryKey": "history",
+  "categoryOdia": "ଇତିହାସ",
+  "chapterLabelOdia": "ପ୍ରଥମ ଅଧ୍ୟାୟ (ପଞ୍ଚମ ପାଠ)",
+  "authorOdia": "ପ୍ରଥମ ଅଧ୍ୟାୟ (ପଞ୍ଚମ ପାଠ) · PP pp. 768–770 (p-033..p-035); TB pp. 35–41",
+  "sheetTab": "History - Subhas Chandra Bose & INA",
+  "chapterPath": "chapters/hist-ch1-l5-subhash-ina/",
+  "chapterUrl": "https://imroshanbarik.github.io/class10-hist-pol-mcq-tests/chapters/hist-ch1-l5-subhash-ina/",
+  "timerMinutes": 31,
+  "youtubeVideoId": "",
+  "youtubeUrl": "https://www.youtube.com/@roshanbarik",
+  "youtubeTitle": "ସୁଭାଷ ଚନ୍ଦ୍ର ବୋଷ ଓ ଭାରତୀୟ ଜାତୀୟ ସେନା (Subhas Chandra Bose & INA) — 31 Verified MCQs",
+  "questionCount": 31,
+  "stats": {
+    "fixedFromSource": 10,
+    "answerChangedFromSource": 0,
+    "answerFilledFromTextbook": 0,
+    "authoredFromTextbook": 3
+  },
+  "questions": [
+    {
+      "id": "hist-ch1-l5-subhash-ina-q1",
+      "num": 1,
+      "question": "ସୁଭାଷ ଚନ୍ଦ୍ର ବୋଷ କେବେ ଜନ୍ମଗ୍ରହଣ କରିଥିଲେ ?",
+      "options": [
+        "୧୮୯୭ ଜାନୁୟାରୀ ୨୩",
+        "୧୮୬୯ ଅକ୍ଟୋବର ୨",
+        "୧୯୮୮ ଜୁନ୍ ୨୬",
+        "୧୮୫୩ ଜୁଲାଇ ୧୫"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.35 (23 January 1897, Cuttack)."
+    },
+    {
+      "id": "hist-ch1-l5-subhash-ina-q2",
+      "num": 2,
+      "question": "ସୁଭାଷ ଚନ୍ଦ୍ର ବୋଷଙ୍କ ପିତାଙ୍କ ନାମ କ’ଣ ?",
+      "options": [
+        "ସୁରେନ୍ଦ୍ର ନାଥ ବୋଷ",
+        "ଜାନକୀନାଥ ବୋଷ",
+        "ଗୋବିନ୍ଦ ବଲ୍ଲଭ ବୋଷ",
+        "ମୁରଲୀଧର ବୋଷ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.35 (Janakinath Bose)."
+    },
+    {
+      "id": "hist-ch1-l5-subhash-ina-q3",
+      "num": 3,
+      "question": "ସୁଭାଷ ବୋଷ କେଉଁ କଲେଜରେ ଦର୍ଶନଶାସ୍ତ୍ର ଅଧ୍ୟୟନ କରିଥିଲେ ?",
+      "options": [
+        "ସ୍କଟିସ୍ ଚର୍ଚ୍ଚ କଲେଜ",
+        "ପ୍ରେସିଡେନ୍ସି କଲେଜ",
+        "ସିଟି କଲେଜ",
+        "ରେଭେନ୍ସା କଲେଜ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.35 (studied Philosophy at Presidency College; after expulsion in 1916, graduated in Philosophy Hons from Scottish Church College)."
+    },
+    {
+      "id": "hist-ch1-l5-subhash-ina-q4",
+      "num": 4,
+      "question": "ନିମ୍ନଲିଖିତ କେଉଁ ବ୍ୟକ୍ତିଙ୍କୁ ସୁଭାଷ ବୋଷଙ୍କ ଉପସ୍ଥିତିରେ ମାଡ଼ ମରାଯାଇଥିଲା ?",
+      "options": [
+        "ଲର୍ଡ଼ କର୍ଣ୍ଣୱାଲିସ୍",
+        "ସି.ଏଫ୍. ଓଟେନ",
+        "ଜେନେରାଲ ଡାୟାର",
+        "ଲର୍ଡ଼ ଲିନ୍‌ଲିଥଗୋ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Completed option ଗ ‘ଜେନେରାଲ’ → ‘ଜେନେରାଲ ଡାୟାର’ for clarity. Verified against TB p.35 (both TB and PP print ‘ସି.ଏଫ୍. ଓଟେନ’; historically Prof. E. F. Oaten — Edward Farley Oaten)."
+    },
+    {
+      "id": "hist-ch1-l5-subhash-ina-q5",
+      "num": 5,
+      "question": "ସୁଭାଷ ଚନ୍ଦ୍ର ବୋଷ କେଉଁ ମସିହାରେ ଆଇ.ସି.ଏସ୍. ପରୀକ୍ଷାରେ ଉତ୍ତୀର୍ଣ୍ଣ ହେଲେ ?",
+      "options": [
+        "୧୯୧୮",
+        "୧୯୨୦",
+        "୧୯୨୨",
+        "୧୯୨୪"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.36 (4th rank in 1920 ICS examination)."
+    },
+    {
+      "id": "hist-ch1-l5-subhash-ina-q6",
+      "num": 6,
+      "question": "ସୁଭାଷ ବୋଷ କେବେ ଭାରତୀୟ ଜାତୀୟ କଂଗ୍ରେସରେ ଯୋଗ ଦେଇଥିଲେ ?",
+      "options": [
+        "୧୯୨୦",
+        "୧୯୨୧",
+        "୧୯୨୨",
+        "୧୯୨୩"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.36 literally (‘୧୯୨୩ରେ ସୁଭାଷ ଭାରତୀୟ ଜାତୀୟ କଂଗ୍ରେସରେ ଯୋଗଦାନ କଲେ’). Note: historically he joined Congress and Non-Cooperation in 1921 and became BPCC Secretary in 1923."
+    },
+    {
+      "id": "hist-ch1-l5-subhash-ina-q7",
+      "num": 7,
+      "question": "୧୯୨୩ରେ ସୁଭାଷ ବୋଷ ବଙ୍ଗଳା ପ୍ରାଦେଶିକ କଂଗ୍ରେସ କମିଟିର କେଉଁ ପଦବୀରେ ଅଳଙ୍କୃତ ହୋଇଥିଲେ ?",
+      "options": [
+        "ସଭାପତି",
+        "ସମ୍ପାଦକ",
+        "ଚେୟାରମ୍ୟାନ",
+        "କୌଣସିଟି ନୁହେଁ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Added ‘କଂଗ୍ରେସ’ and standardized ‘ସଂପାଦକ’ → ‘ସମ୍ପାଦକ’ per TB p.36."
+    },
+    {
+      "id": "hist-ch1-l5-subhash-ina-q8",
+      "num": 8,
+      "question": "ସୁଭାଷ ବୋଷଙ୍କ ରାଜନୈତିକ ଗୁରୁ କିଏ ?",
+      "options": [
+        "ମହାତ୍ମା ଗାନ୍ଧୀ",
+        "ମୋତିଲାଲ ନେହେରୁ",
+        "ଚିତ୍ତରଞ୍ଜନ ଦାସ",
+        "ଜୟପ୍ରକାଶ ନାରାୟଣ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Normalized spelling ‘ଚିତ୍ତରଂଜନ’ → ‘ଚିତ୍ତରଞ୍ଜନ’. Verified against TB p.36 (Chittaranjan Das)."
+    },
+    {
+      "id": "hist-ch1-l5-subhash-ina-q9",
+      "num": 9,
+      "question": "ସୁଭାଷ ବୋଷଙ୍କ “ଭାରତୀୟ ସଂଗ୍ରାମ” ପୁସ୍ତକ କେବେ ପ୍ରକାଶ ପାଇଥିଲା ?",
+      "options": [
+        "୧୯୩୦",
+        "୧୯୩୨",
+        "୧୯୩୫",
+        "୧୯୩୬"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.36 (‘ତୁମେ ଜାଣିଛ କି ?’ box: 1935) and historical fact (The Indian Struggle first published in London, Jan 1935)."
+    },
+    {
+      "id": "hist-ch1-l5-subhash-ina-q10",
+      "num": 10,
+      "question": "ଜାତୀୟ କଂଗ୍ରେସର କେଉଁ ଅଧିବେଶନରେ ସୁଭାଷ ବୋଷ ପ୍ରଥମଥର ସଭାପତି ଭାବେ ମନୋନୀତ ହୋଇଥିଲେ ?",
+      "options": [
+        "ନାଗପୁର",
+        "ହରିପୁର",
+        "ତ୍ରିପୁରୀ",
+        "କୋଲ୍ହାପୁର"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Added ‘ପ୍ରଥମଥର’ to disambiguate Haripura (1938) from Tripuri (1939); fixed ‘ତ୍ରିପୁରା’ → ‘ତ୍ରିପୁରୀ’ (Tripuri, MP). Verified against TB p.36."
+    },
+    {
+      "id": "hist-ch1-l5-subhash-ina-q11",
+      "num": 11,
+      "question": "କେବେ ଜାତୀୟ କଂଗ୍ରେସର ତ୍ରିପୁରୀ ଅଧିବେଶନ ବସିଥିଲା ?",
+      "options": [
+        "୧୯୩୮",
+        "୧୯୩୯",
+        "୧୯୪୦",
+        "୧୯୪୧"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP Q78 wording ‘ତ୍ରିପୁରା ଅଧିବେଶନ ଆସିଥିଲା’ → ‘ତ୍ରିପୁରୀ ଅଧିବେଶନ ବସିଥିଲା’. Verified against TB p.36 (March 1939)."
+    },
+    {
+      "id": "hist-ch1-l5-subhash-ina-q12",
+      "num": 12,
+      "question": "ସୁଭାଷ ଚନ୍ଦ୍ର ବୋଷ କେବେ “ଫରୱାର୍ଡ ବ୍ଲକ୍” ଗଠନ କରିଥିଲେ ?",
+      "options": [
+        "୧୯୩୯ ମେ ୩",
+        "୧୯୩୯ ଜୁନ୍ ୧୩",
+        "୧୯୪୦ ଜୁଲାଇ ୨୧",
+        "୧୯୪୧ ଜୁନ୍ ୧୫"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.36 (3 May 1939)."
+    },
+    {
+      "id": "hist-ch1-l5-subhash-ina-q13",
+      "num": 13,
+      "question": "ସୁଭାଷ ଚନ୍ଦ୍ର ବୋଷ କେବେ ବର୍ଲିନରେ ପହଞ୍ଚିଥିଲେ ?",
+      "options": [
+        "୧୯୪୧ ମାର୍ଚ୍ଚ ୨୫",
+        "୧୯୪୧ ଜୁନ୍ ୨୩",
+        "୧୯୪୨ ଜୁଲାଇ ୦୩",
+        "୧୯୪୩ ଅଗଷ୍ଟ ୧୫"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.36 & p.41 Exercise 4(ଖ) literally (‘୧୯୪୧ ମାର୍ଚ୍ଚ ୨୫’). Note: historically he reached Berlin on 2 April 1941 via Moscow."
+    },
+    {
+      "id": "hist-ch1-l5-subhash-ina-q14",
+      "num": 14,
+      "question": "କେଉଁ ଦେଶର ସହାୟତାରେ ସୁଭାଷ ଚନ୍ଦ୍ର ବୋଷ “ସ୍ୱାଧୀନ ଭାରତ କେନ୍ଦ୍ର” ପ୍ରତିଷ୍ଠା କରିଥିଲେ ?",
+      "options": [
+        "ଜାପାନ",
+        "ଜର୍ମାନୀ",
+        "ଆମେରିକା",
+        "ରୁଷ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP Q85 typos: ‘ସ୍ୱାଧୀନତା ଭାରତ କେନ୍ଦ୍ର’ → ‘ସ୍ୱାଧୀନ ଭାରତ କେନ୍ଦ୍ର’, ‘ଜର୍ମାନ’ → ‘ଜର୍ମାନୀ’, ‘ରଷ’ → ‘ରୁଷ’ per TB p.36."
+    },
+    {
+      "id": "hist-ch1-l5-subhash-ina-q15",
+      "num": 15,
+      "question": "“ଫ୍ରି ଇଣ୍ଡିଆ ଆର୍ମି” କିଏ ଗଠନ କରିଥିଲେ ?",
+      "options": [
+        "ଜାନକୀନାଥ ବୋଷ",
+        "ରାସବିହାରୀ ବୋଷ",
+        "ସୁଭାଷ ଚନ୍ଦ୍ର ବୋଷ",
+        "ହିଟଲର"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed spacing ‘ରାହାସ ବିହାରୀ ବୋଷ’ → ‘ରାସବିହାରୀ ବୋଷ’. Verified against TB p.36 (Free India Legion / Army in Germany)."
+    },
+    {
+      "id": "hist-ch1-l5-subhash-ina-q16",
+      "num": 16,
+      "question": "“ଆଜାଦ୍ ହିନ୍ଦ୍ ରେଡିଓ” କେଉଁ ଦେଶରେ ସୁଭାଷ ବୋଷ ପ୍ରତିଷ୍ଠା କରିଥିଲେ ?",
+      "options": [
+        "ଜାପାନ",
+        "ଜର୍ମାନୀ",
+        "ରୁଷିଆ",
+        "ଟୋକିଓ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.37 (Azad Hind Radio established in Germany)."
+    },
+    {
+      "id": "hist-ch1-l5-subhash-ina-q17",
+      "num": 17,
+      "question": "“ଆଜାଦ୍ ହିନ୍ଦ୍ ରେଡିଓ”ରେ ସୁଭାଷ ବୋଷଙ୍କ ପ୍ରଥମ ଗୁପ୍ତବାର୍ତ୍ତା କେବେ ପ୍ରସାରିତ ହୋଇଥିଲା ?",
+      "options": [
+        "୧୯୪୧ ମେ ୧୫",
+        "୧୯୪୨ ଫେବୃୟାରୀ ୧୯",
+        "୧୯୪୩ ଜୁନ୍ ୦୩",
+        "୧୯୪୪ ଜୁଲାଇ ୧୫"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.37 (19 February 1942)."
+    },
+    {
+      "id": "hist-ch1-l5-subhash-ina-q18",
+      "num": 18,
+      "question": "କିଏ “ଭାରତୀୟ ସ୍ୱାଧୀନତା ସଂଘ” ଗଠନ କରିଥିଲେ ?",
+      "options": [
+        "ସୁଭାଷ ଚନ୍ଦ୍ର ବୋଷ",
+        "କ୍ୟାପଟେନ ମୋହନ ସିଂହ",
+        "ଲକ୍ଷ୍ମୀ ସେହଗଲ",
+        "ରାସବିହାରୀ ବୋଷ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.37 (Indian Independence League formed by Rash Behari Bose)."
+    },
+    {
+      "id": "hist-ch1-l5-subhash-ina-q19",
+      "num": 19,
+      "question": "ରାସବିହାରୀ ବୋଷ କେଉଁଠାରେ ଭାରତୀୟ ସ୍ୱାଧୀନତା ସଂଘ ଗଠନ କରିଥିଲେ ?",
+      "options": [
+        "ଜାପାନ",
+        "ଜର୍ମାନୀ",
+        "ସୋଭିଏତ୍ ରୁଷ",
+        "ଇଟାଲୀ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.37 (Tokyo, Japan)."
+    },
+    {
+      "id": "hist-ch1-l5-subhash-ina-q20",
+      "num": 20,
+      "question": "ସୁଭାଷ ଚନ୍ଦ୍ର ବୋଷ କେବେ ଟୋକିଓରେ ପହଞ୍ଚିଥିଲେ ?",
+      "options": [
+        "୧୯୪୩ ଜୁନ୍ ୧୩",
+        "୧୯୪୩ ଅଗଷ୍ଟ ୧୫",
+        "୧୯୪୪ ମେ ୨୬",
+        "୧୯୪୫ ଜୁନ୍ ୧୫"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.37 literally (‘୧୯୪୩ ଜୁନ୍ ୧୩ରେ ଟୋକିଓ ସହରରେ ପହଞ୍ଚିଲେ’). Note: historically he arrived in Tokyo on 16 May 1943 and met PM Tojo on 10 & 14 June 1943."
+    },
+    {
+      "id": "hist-ch1-l5-subhash-ina-q21",
+      "num": 21,
+      "question": "ଟୋଜୋ କେଉଁ ଦେଶର ପ୍ରଧାନମନ୍ତ୍ରୀ ଥିଲେ ?",
+      "options": [
+        "ଜର୍ମାନୀ",
+        "ଆଫଗାନିସ୍ଥାନ",
+        "ଜାପାନ",
+        "ଚୀନ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.37 (Hideki Tojo, PM of Japan)."
+    },
+    {
+      "id": "hist-ch1-l5-subhash-ina-q22",
+      "num": 22,
+      "question": "ସୁଭାଷ ବୋଷଙ୍କୁ “ନେତାଜୀ” ଆଖ୍ୟାରେ କେଉଁମାନେ ଭୂଷିତ କରିଥିଲେ ?",
+      "options": [
+        "ଆଜାଦ୍ ହିନ୍ଦ୍ ଫୌଜର ସୈନ୍ୟମାନେ",
+        "ଫରୱାର୍ଡ ବ୍ଲକର ସଭ୍ୟମାନେ",
+        "ଭାରତୀୟ ସତ୍ୟାଗ୍ରହୀମାନେ",
+        "ଜାପାନରେ ଥିବା ଯୁଦ୍ଧବନ୍ଦୀମାନେ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.37 (historically soldiers of the Indian Legion in Germany first called him Netaji in 1942, and INA soldiers carried the title)."
+    },
+    {
+      "id": "hist-ch1-l5-subhash-ina-q23",
+      "num": 23,
+      "question": "କ୍ୟାପଟେନ ଲକ୍ଷ୍ମୀ ସେହଗଲ କେଉଁ ବ୍ରିଗେଡର ନେତୃତ୍ଵ ନେଇଥିଲେ ?",
+      "options": [
+        "ଗାନ୍ଧୀ ବ୍ରିଗେଡ",
+        "ନେହେରୁ ବ୍ରିଗେଡ",
+        "ଆଜାଦ୍ ବ୍ରିଗେଡ",
+        "ଝାନ୍‌ସୀ ବ୍ରିଗେଡ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.38 (Rani of Jhansi Regiment / women's brigade)."
+    },
+    {
+      "id": "hist-ch1-l5-subhash-ina-q24",
+      "num": 24,
+      "question": "କ୍ୟାପଟେନ ଲକ୍ଷ୍ମୀ ସେହଗଲଙ୍କୁ କେଉଁ ମସିହାରେ ପଦ୍ମଭୂଷଣ (ଐତିହାସିକ ଭାବେ ପଦ୍ମ ବିଭୂଷଣ) ସମ୍ମାନ ପ୍ରଦାନ କରାଯାଇଥିଲା ?",
+      "options": [
+        "୧୯୫୨",
+        "୧୯୬୨",
+        "୧୯୮୩",
+        "୧୯୯୮"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.38 & PP Q101 both write ‘ପଦ୍ମଭୂଷଣ’ in 1998; historically Capt. Lakshmi Sahgal received the Padma Vibhushan in 1998. Clarified in question & note."
+    },
+    {
+      "id": "hist-ch1-l5-subhash-ina-q25",
+      "num": 25,
+      "question": "ଜାପାନ ସରକାରଙ୍କ ଠାରୁ ସୁଭାଷ ବୋଷ କେବେ ଆନୁଷ୍ଠାନିକ ଭାବେ ଆଣ୍ଡାମାନ ଓ ନିକୋବର ଦ୍ଵୀପପୁଞ୍ଜର ଦାୟିତ୍ଵ ଗ୍ରହଣ କଲେ ?",
+      "options": [
+        "୧୯୪୩ ନଭେମ୍ବର ୬",
+        "୧୯୪୩ ଡିସେମ୍ବର ୧୫",
+        "୧୯୪୪ ଜାନୁୟାରୀ ୧୫",
+        "୧୯୪୫ ଜୁନ୍ ୧୫"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.38 (6 November 1943 formal announcement by Japan; Netaji visited Port Blair on 30 Dec 1943)."
+    },
+    {
+      "id": "hist-ch1-l5-subhash-ina-q26",
+      "num": 26,
+      "question": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁ ଦ୍ଵୀପର ନାମ “ଶହୀଦ” ରଖାଯାଇଥିଲା ?",
+      "options": [
+        "ଲାକ୍ଷାଦ୍ଵୀପ",
+        "ମିନିକଏ",
+        "ଆଣ୍ଡାମାନ",
+        "ନିକୋବର"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP Q105 typo ‘ମୃରୁ’ → ‘ମଧ୍ୟରୁ’. Verified against TB p.38 (Andaman = Shaheed, Nicobar = Swaraj)."
+    },
+    {
+      "id": "hist-ch1-l5-subhash-ina-q27",
+      "num": 27,
+      "question": "“ଆଜାଦ୍ ହିନ୍ଦ୍ ଫୌଜ” କେବେ ମଣିପୁର ରାଜ୍ୟରେ ପ୍ରବେଶ କରିଥିଲା ?",
+      "options": [
+        "୧୯୪୪ ଏପ୍ରିଲ୍",
+        "୧୯୪୪ ଅଗଷ୍ଟ",
+        "୧୯୪୫ ମାର୍ଚ୍ଚ",
+        "୧୯୪୫ ଜୁନ୍"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.38 (April 1944; note historically INA crossed into Manipur/Imphal area in March–April 1944)."
+    },
+    {
+      "id": "hist-ch1-l5-subhash-ina-q28",
+      "num": 28,
+      "question": "ଆଜାଦ୍ ହିନ୍ଦ୍ ଫୌଜର ସେନାଧ୍ୟକ୍ଷମାନଙ୍କୁ କେବେ ମୁକ୍ତ କରାଗଲା ?",
+      "options": [
+        "୧୯୪୫ ଜୁନ୍ ୧୫",
+        "୧୯୪୬ ଜାନୁୟାରୀ ୧",
+        "୧୯୪୬ ଜାନୁୟାରୀ ୩",
+        "୧୯୪୬ ମାର୍ଚ୍ଚ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP Q109 typo ‘ସେନ୍ନାକ୍ଷ ମାନଙ୍କୁ’ → ‘ସେନାଧ୍ୟକ୍ଷମାନଙ୍କୁ’. Matches TB p.39 literally (‘୧୯୪୬ ଜାନୁୟାରୀ ୧’); note historically C-in-C Auchinleck remitted sentences on 3 January 1946."
+    },
+    {
+      "id": "hist-ch1-l5-subhash-ina-q29",
+      "num": 29,
+      "question": "ସୁଭାଷ ବୋଷଙ୍କ ପୂର୍ବରୁ କିଏ ଆଜାଦ୍ ହିନ୍ଦ୍ ଫୌଜର ନେତୃତ୍ଵ ନେଇଥିଲେ ?",
+      "options": [
+        "ରାସବିହାରୀ ବୋଷ",
+        "ସାହାନୱାଜ ଖାଁ",
+        "ଲକ୍ଷ୍ମୀ ସେହଗାଲ",
+        "ମୋହନ ସିଂହ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "From BSE Odisha TB p.41 Exercise 4(ଗ). Verified against TB p.37 & historical fact (Capt. Mohan Singh commanded the first INA under Rash Behari Bose's Indian Independence League before Subhas took over in July 1943)."
+    },
+    {
+      "id": "hist-ch1-l5-subhash-ina-q30",
+      "num": 30,
+      "question": "ସୁଭାଷ ବୋଷ କେଉଁଠାରେ ଆଜାଦ୍ ହିନ୍ଦ୍ ସରକାର ଗଠନ କରିଥିଲେ ?",
+      "options": [
+        "ବର୍ଲିନ୍",
+        "ଟୋକିଓ",
+        "ସିଙ୍ଗାପୁର",
+        "ବ୍ୟାଙ୍କକ୍"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "From BSE Odisha TB p.41 Exercise 4(ଘ). Verified against TB p.38 (21 October 1943, Singapore)."
+    },
+    {
+      "id": "hist-ch1-l5-subhash-ina-q31",
+      "num": 31,
+      "question": "କେଉଁ ଦେଶର ସରକାରଙ୍କଠାରୁ ସୁଭାଷ ଆଣ୍ଡାମାନ ଓ ନିକୋବର ଦ୍ଵୀପପୁଞ୍ଜର ଦାୟିତ୍ଵ ଗ୍ରହଣ କରିଥିଲେ ?",
+      "options": [
+        "ଜର୍ମାନୀ",
+        "ଜାପାନ",
+        "ଆୟରଲାଣ୍ଡ",
+        "ଇଂଲଣ୍ଡ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "From BSE Odisha TB p.41 Exercise 4(ଙ). Verified against TB p.38 (Japan)."
+    }
+  ]
+}

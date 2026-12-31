@@ -1,0 +1,453 @@
+{
+  "id": "hist-ch2-l4-pratistha",
+  "number": 10,
+  "chapterNum": 2,
+  "lessonNum": 4,
+  "titleOdia": "ସ୍ୱତନ୍ତ୍ର ଓଡ଼ିଶା ପ୍ରଦେଶର ପ୍ରତିଷ୍ଠା",
+  "titleEn": "Establishment of Separate Odisha Province",
+  "categoryKey": "history",
+  "categoryOdia": "ଇତିହାସ",
+  "chapterLabelOdia": "ଦ୍ଵିତୀୟ ଅଧ୍ୟାୟ (ଚତୁର୍ଥ ପାଠ)",
+  "authorOdia": "ଦ୍ଵିତୀୟ ଅଧ୍ୟାୟ (ଚତୁର୍ଥ ପାଠ) · TB 70-75 (PDF p.23-28)",
+  "sheetTab": "History - Establishment of Separate Odisha Province",
+  "chapterPath": "chapters/hist-ch2-l4-pratistha/",
+  "chapterUrl": "https://imroshanbarik.github.io/class10-hist-pol-mcq-tests/chapters/hist-ch2-l4-pratistha/",
+  "timerMinutes": 25,
+  "youtubeVideoId": "",
+  "youtubeUrl": "https://www.youtube.com/@roshanbarik",
+  "youtubeTitle": "ସ୍ୱତନ୍ତ୍ର ଓଡ଼ିଶା ପ୍ରଦେଶର ପ୍ରତିଷ୍ଠା (Establishment of Separate Odisha Province) — 25 Verified MCQs",
+  "questionCount": 25,
+  "stats": {
+    "fixedFromSource": 0,
+    "answerChangedFromSource": 0,
+    "answerFilledFromTextbook": 0,
+    "authoredFromTextbook": 25
+  },
+  "questions": [
+    {
+      "id": "hist-ch2-l4-pratistha-q1",
+      "num": 1,
+      "question": "କେବେ ସ୍ୱତନ୍ତ୍ର ଓଡ଼ିଶା ପ୍ରଦେଶ ଗଠିତ ହୋଇଥିଲା ?",
+      "options": [
+        "୧୯୩୬ ଏପ୍ରିଲ ୧",
+        "୧୯୩୬ ମାର୍ଚ୍ଚ ୩",
+        "୧୯୩୫ ଅଗଷ୍ଟ ୧",
+        "୧୯୩୭ ଏପ୍ରିଲ ୧"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.70: '୧୯୩୬ ମସିହା ଏପ୍ରିଲ ୧ ତାରିଖରେ ମଧୁସୂଦନ ଦାସ ଓ ମହାରାଜା କୃଷ୍ଣଚନ୍ଦ୍ର ଗଜପତିଙ୍କର ସ୍ୱପ୍ନ ବାସ୍ତବରେ ପରିଣତ ହୋଇଥିଲା।'"
+    },
+    {
+      "id": "hist-ch2-l4-pratistha-q2",
+      "num": 2,
+      "question": "କେଉଁଟି ନୂତନ ଓଡ଼ିଶାର ଜିଲ୍ଲା ନ ଥିଲା ?",
+      "options": [
+        "ସମ୍ବଲପୁର",
+        "ଗଞ୍ଜାମ",
+        "ଅନୁଗୁଳ",
+        "କୋରାପୁଟ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB Exercise p.75 Q.4(କ) & TB p.70: 'କଟକ, ପୁରୀ, ବାଲେଶ୍ୱର, ସମ୍ବଲପୁର, ଗଞ୍ଜାମ ଓ କୋରାପୁଟ ଆଦି ୬ଟି ଜିଲ୍ଲାକୁ ନେଇ ଏହି ନୂତନ ପ୍ରଦେଶ ଗଠିତ ହେଲା।'"
+    },
+    {
+      "id": "hist-ch2-l4-pratistha-q3",
+      "num": 3,
+      "question": "୧୯୩୬ରେ ଗଠିତ ନୂତନ ଓଡ଼ିଶା ପ୍ରଦେଶର ରାଜଧାନୀ କେଉଁଠାରେ ପ୍ରତିଷ୍ଠିତ ହେଲା ?",
+      "options": [
+        "କଟକ",
+        "ଭୁବନେଶ୍ୱର",
+        "ପୁରୀ",
+        "ବ୍ରହ୍ମପୁର"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.70: 'ଏହାର ରାଜଧାନୀ କଟକଠାରେ ପ୍ରତିଷ୍ଠିତ ହେଲା।'"
+    },
+    {
+      "id": "hist-ch2-l4-pratistha-q4",
+      "num": 4,
+      "question": "ନୂତନ ଓଡ଼ିଶା ପ୍ରଦେଶର ଆୟତନ କେତେ ବର୍ଗମାଇଲ ଥିଲା ?",
+      "options": [
+        "୨୧,୫୪୫ ବର୍ଗମାଇଲ",
+        "୩୬,୨୦୦ ବର୍ଗମାଇଲ",
+        "୩୩,୦୦୦ ବର୍ଗମାଇଲ",
+        "୩୨,୬୯୫ ବର୍ଗମାଇଲ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.70: 'ଏହାର ଆୟତନ ଥିଲା ୩୨,୬୯୫ ବର୍ଗମାଇଲ ଓ ଲୋକସଂଖ୍ୟା ଥିଲା ୮,୦୪୩,୬୮୧।'"
+    },
+    {
+      "id": "hist-ch2-l4-pratistha-q5",
+      "num": 5,
+      "question": "୧୯୩୬ରେ ନୂତନ ଓଡ଼ିଶା ପ୍ରଦେଶର ଲୋକସଂଖ୍ୟା କେତେ ଥିଲା ?",
+      "options": [
+        "୮,୦୪୩,୬୮୧",
+        "୭,୮୪୩,୬୮୧",
+        "୬,୫୨୦,୪୫୦",
+        "୯,୧୨୫,୦୦୦"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.70: 'ଏବଂ ଲୋକସଂଖ୍ୟା ଥିଲା ୮,୦୪୩,୬୮୧।'"
+    },
+    {
+      "id": "hist-ch2-l4-pratistha-q6",
+      "num": 6,
+      "question": "କେଉଁ ସ୍ଥାନରେ ୧୯୩୬ ଏପ୍ରିଲ ୧ ତାରିଖରେ ନୂତନ ଓଡ଼ିଶା ପ୍ରଦେଶର ଆନୁଷ୍ଠାନିକ ଉଦ୍‌ଘାଟନ ହୋଇଥିଲା ?",
+      "options": [
+        "ବାରବାଟୀ ଦୁର୍ଗ",
+        "ରେଭେନ୍‌ସା କଲେଜ ହଲ୍",
+        "ଉତ୍କଳ ବିଶ୍ୱବିଦ୍ୟାଳୟ",
+        "ସ୍ୱରାଜ ଆଶ୍ରମ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.70: 'ରେଭେନ୍‌ସା କଲେଜର ହଲ୍‌ରେ ୧୯୩୬ ଏପ୍ରିଲ ୧ ତାରିଖରେ... ନୂତନ ଓଡ଼ିଶା ପ୍ରଦେଶ ଆନୁଷ୍ଠାନିକ ଭାବେ ଉଦ୍‌ଘାଟିତ ହେଲା।'"
+    },
+    {
+      "id": "hist-ch2-l4-pratistha-q7",
+      "num": 7,
+      "question": "ଓଡ଼ିଶାର ପ୍ରଥମ ରାଜ୍ୟପାଳ କିଏ ଥିଲେ ?",
+      "options": [
+        "ଉଇଲିୟମ୍ ଲୁଇସ୍",
+        "ସାର୍ କୋର୍ଟନେ ଟେରେଲ୍",
+        "ସାର୍ ଜନ୍ ଅଷ୍ଟିନ୍ ହବାକ୍",
+        "ଲର୍ଡ ଲିନ୍‌ଲିଥ୍‌ଗୋ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.70: 'ଓଡ଼ିଶାର ପ୍ରଥମ ରାଜ୍ୟପାଳ ଭାବରେ ସାର୍ ଜନ୍ ଅଷ୍ଟିନ୍ ହବାକ୍‌ଙ୍କୁ ଶପଥପାଠ କରାଇଥିଲେ।'"
+    },
+    {
+      "id": "hist-ch2-l4-pratistha-q8",
+      "num": 8,
+      "question": "କିଏ ଓଡ଼ିଶାର ପ୍ରଥମ ରାଜ୍ୟପାଳ ସାର୍ ଜନ୍ ଅଷ୍ଟିନ୍ ହବାକ୍‌ଙ୍କୁ ଶପଥପାଠ କରାଇଥିଲେ ?",
+      "options": [
+        "ମହାରାଜା କୃଷ୍ଣଚନ୍ଦ୍ର ଗଜପତି",
+        "ଭାରତର ଭାଇସରାୟ",
+        "ଲକ୍ଷ୍ମୀଧର ମହାନ୍ତି",
+        "ପାଟନା ହାଇକୋର୍ଟର ମୁଖ୍ୟ ବିଚାରପତି ସାର୍ କୋର୍ଟନେ ଟେରେଲ୍"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.70: 'ପାଟନା ହାଇକୋର୍ଟର ମୁଖ୍ୟ ବିଚାରପତି ସାର୍ କୋର୍ଟନେ ଟେରେଲା ଓଡ଼ିଶାର ପ୍ରଥମ ରାଜ୍ୟପାଳ ଭାବରେ ସାର୍ ଜନ୍ ଅଷ୍ଟିନ୍ ହବାକ୍‌ଙ୍କୁ ଶପଥପାଠ କରାଇଥିଲେ।'"
+    },
+    {
+      "id": "hist-ch2-l4-pratistha-q9",
+      "num": 9,
+      "question": "ସ୍ୱତନ୍ତ୍ର ଓଡ଼ିଶା ପ୍ରଦେଶ ଗଠନ ଅବସରରେ ମହାରାଜା କୃଷ୍ଣଚନ୍ଦ୍ର ଗଜପତି କେଉଁଠାରେ ଏକ ବିଶାଳ ଭୋଜିର ଆୟୋଜନ କରିଥିଲେ ?",
+      "options": [
+        "କଟକର ବାରବାଟୀ ଦୁର୍ଗ",
+        "ରେଭେନ୍‌ସା କଲେଜ ହଲ୍",
+        "ପାରଳାଖେମୁଣ୍ଡି ରାଜପ୍ରାସାଦ",
+        "ପୁରୀ ରାଜଭବନ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.70: 'ମହାରାଜା କୃଷ୍ଣଚନ୍ଦ୍ର ଗଜପତି ନାରାୟଣ ଦେଓ କଟକର ବାରବାଟୀ ଦୁର୍ଗରେ ଏକ ବିଶାଳ ଭୋଜିର ଆୟୋଜନ କରି ବହୁ ମାନ୍ୟଗଣ୍ୟ ବ୍ୟକ୍ତିଙ୍କୁ ଆପ୍ୟାୟିତ କରିଥିଲେ।'"
+    },
+    {
+      "id": "hist-ch2-l4-pratistha-q10",
+      "num": 10,
+      "question": "ନିର୍ବାଚିତ ସରକାର ଗଠନ ପୂର୍ବରୁ ଗଠିତ ଉପଦେଷ୍ଟା ପରିଷଦର ଉପସଭାପତି କିଏ ଥିଲେ ?",
+      "options": [
+        "ମଧୁସୂଦନ ଦାସ",
+        "ଲକ୍ଷ୍ମୀଧର ମହାନ୍ତି",
+        "କୃଷ୍ଣଚନ୍ଦ୍ର ଗଜପତି",
+        "ବିଶ୍ୱନାଥ ଦାସ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB Exercise p.75 Q.4(ଖ) & TB p.71: 'ଲକ୍ଷ୍ମୀଧର ମହାନ୍ତିଙ୍କୁ ଉପଦେଷ୍ଟା ପରିଷଦର ଉପସଭାପତି ଭାବେ ମନୋନୀତ କରାଯାଇଥିଲା।'"
+    },
+    {
+      "id": "hist-ch2-l4-pratistha-q11",
+      "num": 11,
+      "question": "ନୂତନ ଓଡ଼ିଶାର ଅନ୍ତରୀଣ ଶାସନ ପାଇଁ ଗଠିତ ଉପଦେଷ୍ଟା ପରିଷଦରେ କେତେଜଣ ସଦସ୍ୟ ଥିଲେ ?",
+      "options": [
+        "୧୦ ଜଣ",
+        "୨୦ ଜଣ",
+        "୧୭ ଜଣ",
+        "୨୪ ଜଣ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.71: 'ରାଜ୍ୟପାଳ ଓ ତାଙ୍କ ଦ୍ୱାରା ମନୋନୀତ କୋଡ଼ିଏ ଜଣ ସଦସ୍ୟଙ୍କୁ ନେଇ ଗଠିତ ଏକ ଉପଦେଷ୍ଟା ପରିଷଦ ଉପରେ ନ୍ୟସ୍ତ କରାଯାଇଥିଲା।'"
+    },
+    {
+      "id": "hist-ch2-l4-pratistha-q12",
+      "num": 12,
+      "question": "ଜନ୍ ଅଷ୍ଟିନ୍ ହବାକ୍‌ଙ୍କ ଅଧ୍ୟକ୍ଷତାରେ ଓଡ଼ିଶା ପ୍ରଶାସନିକ କମିଟି କେବେ ଗଠିତ ହୋଇଥିଲା ?",
+      "options": [
+        "୧୯୩୩ ମାର୍ଚ୍ଚ ୧୭",
+        "୧୯୩୩ ଡିସେମ୍ବର ୨୦",
+        "୧୯୩୩ ଜୁନ୍ ୨୫",
+        "୧୯୩୪ ନଭେମ୍ବର ୧୫"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.71: 'ପୂର୍ବରୁ ୧୯୩୩ ଜୁନ୍ ୨୫ରେ ସରକାରଙ୍କ ଦ୍ୱାରା ଜନ୍ ଅଷ୍ଟିନ୍ ହବାକ୍‌ଙ୍କ ଅଧ୍ୟକ୍ଷତାରେ ଓଡ଼ିଶା ପ୍ରଶାସନିକ କମିଟି ଗଠିତ ହୋଇଥିଲା।'"
+    },
+    {
+      "id": "hist-ch2-l4-pratistha-q13",
+      "num": 13,
+      "question": "ଓଡ଼ିଶା ପ୍ରଶାସନିକ କମିଟିରେ ଅଧ୍ୟକ୍ଷଙ୍କ ବ୍ୟତୀତ ମଧୁସୂଦନ ଦାସଙ୍କ ସମେତ କେତେଜଣ ସଦସ୍ୟ ଥିଲେ ?",
+      "options": [
+        "୫ ଜଣ",
+        "୭ ଜଣ",
+        "୧୨ ଜଣ",
+        "୯ ଜଣ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.71: 'ଏଥିରେ ଅଧ୍ୟକ୍ଷଙ୍କ ବ୍ୟତୀତ ମଧୁସୂଦନ ଦାସଙ୍କ ସମେତ ନ’ଜଣ ସଦସ୍ୟ ରହିଥିଲେ। ଏହି କମିଟି ୧୯୩୩ ଡିସେମ୍ବର ୨୦ରେ ପ୍ରସ୍ତାବ ଦେଇଥିଲା।'"
+    },
+    {
+      "id": "hist-ch2-l4-pratistha-q14",
+      "num": 14,
+      "question": "ସ୍ୱତନ୍ତ୍ର ଓଡ଼ିଶା ପ୍ରଦେଶର ପ୍ରଥମ ବିଧାନସଭାରେ ସମୁଦାୟ କେତେଟି ଆସନ ଥିଲା ?",
+      "options": [
+        "୬୦",
+        "୫୬",
+        "୫୦",
+        "୭୨"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.71: 'ସ୍ୱତନ୍ତ୍ର ଓଡ଼ିଶା ପ୍ରଦେଶର ପ୍ରଥମ ବିଧାନସଭାର ସମୁଦାୟ ୬୦ଟି ଆସନ ମଧ୍ୟରୁ ୫୬ଟି ପ୍ରତ୍ୟକ୍ଷଭାବେ ନିର୍ବାଚିତ ସଦସ୍ୟଙ୍କ ପାଇଁ ଓ ୪ଟି ରାଜ୍ୟପାଳଙ୍କ ଦ୍ୱାରା ମନୋନୀତ ସଦସ୍ୟଙ୍କ ପାଇଁ ଉଦ୍ଦିଷ୍ଟ ଥିଲା।'"
+    },
+    {
+      "id": "hist-ch2-l4-pratistha-q15",
+      "num": 15,
+      "question": "ଓଡ଼ିଶା ପ୍ରଥମ ପ୍ରାଦେଶିକ ବିଧାନସଭା ପାଇଁ ୫୬ଟି ଆସନରେ ନିର୍ବାଚନ କେବେ ଅନୁଷ୍ଠିତ ହୋଇଥିଲା ?",
+      "options": [
+        "୧୯୩୬ ଡିସେମ୍ବର ୧୮ ରୁ ୨୩",
+        "୧୯୩୭ ଜାନୁଆରୀ ୧୮ ରୁ ୨୩",
+        "୧୯୩୭ ମାର୍ଚ୍ଚ ୧୮ ରୁ ୨୩",
+        "୧୯୩୭ ଏପ୍ରିଲ ୧ ରୁ ୬"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.71: '୧୯୩୭ ଜାନୁଆରୀ ୧୮ ରୁ ୨୩ ତାରିଖ ପର୍ଯ୍ୟନ୍ତ ୫୬ଟି ଆସନ ପାଇଁ ନିର୍ବାଚନ ଅନୁଷ୍ଠିତ ହେଲା।'"
+    },
+    {
+      "id": "hist-ch2-l4-pratistha-q16",
+      "num": 16,
+      "question": "କୃଷ୍ଣଚନ୍ଦ୍ର ଗଜପତି କେଉଁ ଦଳର ନେତୃତ୍ୱ ନେଇଥିଲେ ?",
+      "options": [
+        "ସଂଯୁକ୍ତ ଦଳ",
+        "ଜାତୀୟ କଂଗ୍ରେସ",
+        "ଜାତୀୟ ଦଳ",
+        "ସ୍ୱାଧୀନ ଦଳ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB Exercise p.75 Q.4(ଗ) & TB p.71: 'ପାରଳାଖେମୁଣ୍ଡି ମହାରାଜା କୃଷ୍ଣଚନ୍ଦ୍ର ଗଜପତିଙ୍କ ନେତୃତ୍ୱାଧୀନ ଜାତୀୟ ଦଳ'।"
+    },
+    {
+      "id": "hist-ch2-l4-pratistha-q17",
+      "num": 17,
+      "question": "୧୯୩୭ ବିଧାନସଭା ନିର୍ବାଚନରେ ଜାତୀୟ କଂଗ୍ରେସ କେତେଟି ଆସନ ଲାଭ କରିଥିଲା ?",
+      "options": [
+        "୨୬ଟି",
+        "୩୨ଟି",
+        "୩୬ଟି",
+        "୪୦ଟି"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.72: 'ଏହି ନିର୍ବାଚନରେ କଂଗ୍ରେସ ୩୬ଟି ଆସନ ଲାଭ କରିଥିଲା।'"
+    },
+    {
+      "id": "hist-ch2-l4-pratistha-q18",
+      "num": 18,
+      "question": "୧୯୩୭ରେ ସଂଯୁକ୍ତ ଦଳର ନେତୃତ୍ୱ କିଏ ନେଇଥିଲେ ?",
+      "options": [
+        "ଖଲ୍ଲିକୋଟ ରାଜା ରାମଚନ୍ଦ୍ର ମର୍ଦ୍ଦରାଜ",
+        "ବିଶ୍ୱନାଥ ଦାସ",
+        "ପାରଳାଖେମୁଣ୍ଡି ମହାରାଜା କୃଷ୍ଣଚନ୍ଦ୍ର ଗଜପତି",
+        "କନିକା ରାଜା ଶୈଳେନ୍ଦ୍ର ନାରାୟଣ ଭଞ୍ଜଦେଓ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.71-72: 'କନିକା ରାଜା ଶୈଳେନ୍ଦ୍ର ନାରାୟଣ ଭଞ୍ଜଦେଓଙ୍କ ସଂଯୁକ୍ତ ଦଳ ଓ ଖଲ୍ଲିକୋଟ ରାଜା ରାମଚନ୍ଦ୍ର ମର୍ଦ୍ଦରାଜଙ୍କ ସ୍ୱାଧୀନ ଦଳ।'"
+    },
+    {
+      "id": "hist-ch2-l4-pratistha-q19",
+      "num": 19,
+      "question": "କିଏ କୃଷ୍ଣଚନ୍ଦ୍ର ଗଜପତିଙ୍କ ପ୍ରଥମ ମନ୍ତ୍ରିମଣ୍ଡଳରେ ଜଣେ ମନ୍ତ୍ରୀ ଥିଲେ ?",
+      "options": [
+        "ଅବ୍‌ଦୁସ୍ ଶୋଭନ୍ ଖାଁ",
+        "ଲତିଫୁର୍ ରେହମାନ",
+        "ଗୋଦାବରୀଶ ମିଶ୍ର",
+        "ନିତ୍ୟାନନ୍ଦ କାନୁନ୍‌ଗୋ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB Exercise p.75 Q.4(ଘ) & TB p.72: 'ମାନ୍ଧାତା ଗୋରାଚାନ୍ଦ ପଟ୍ଟନାୟକ ଓ ମୌଲବୀ ଲତିଫୁର୍ ରେହମାନ ଏହି ମନ୍ତ୍ରିମଣ୍ଡଳରେ ଅନ୍ୟ ଦୁଇଜଣ ମନ୍ତ୍ରୀ ଥିଲେ।'"
+    },
+    {
+      "id": "hist-ch2-l4-pratistha-q20",
+      "num": 20,
+      "question": "କଂଗ୍ରେସ ବିଧାୟକ ଦଳନେତା ବିଶ୍ୱନାଥ ଦାସ କେବେ ଓଡ଼ିଶାର ପ୍ରଧାନମନ୍ତ୍ରୀ ରୂପେ ଶପଥ ଗ୍ରହଣ କରିଥିଲେ ?",
+      "options": [
+        "୧୯୩୭ ଜୁଲାଇ ୧୯",
+        "୧୯୩୭ ଜୁଲାଇ ୧୩",
+        "୧୯୩୭ ଏପ୍ରିଲ ୧",
+        "୧୯୩୭ ଜୁଲାଇ ୨୮"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.72: '୧୯୩୭ ଜୁଲାଇ ୧୯ ତାରିଖ ଦିନ ବିଶ୍ୱନାଥ ଦାସ ପ୍ରଧାନମନ୍ତ୍ରୀ ରୂପେ ଶପଥ ଗ୍ରହଣ କଲେ।'"
+    },
+    {
+      "id": "hist-ch2-l4-pratistha-q21",
+      "num": 21,
+      "question": "ଓଡ଼ିଶାର ପ୍ରଥମ ବିଧାନସଭାର ବାଚସ୍ପତି ଓ ଉପବାଚସ୍ପତି ରୂପେ ଯଥାକ୍ରମେ କିଏ ନିର୍ବାଚିତ ହୋଇଥିଲେ ?",
+      "options": [
+        "ନନ୍ଦକିଶୋର ଦାସ ଓ ମୁକୁନ୍ଦ ପ୍ରସାଦ ଦାସ",
+        "ମୁକୁନ୍ଦ ପ୍ରସାଦ ଦାସ ଓ ନନ୍ଦକିଶୋର ଦାସ",
+        "ବୋଧରାମ ଦୁବେ ଓ ନିତ୍ୟାନନ୍ଦ କାନୁନ୍‌ଗୋ",
+        "ଯଦୁମଣି ମଙ୍ଗରାଜ ଓ ଜଗନ୍ନାଥ ମିଶ୍ର"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.72: '୧୯୩୭ ଜୁଲାଇ ୨୮ରେ... ମୁକୁନ୍ଦ ପ୍ରସାଦ ଦାସ ଓ ନନ୍ଦକିଶୋର ଦାସ ଯଥାକ୍ରମେ ବାଚସ୍ପତି ଓ ଉପବାଚସ୍ପତି ରୂପେ ନିର୍ବାଚିତ ହୋଇଥିଲେ।'"
+    },
+    {
+      "id": "hist-ch2-l4-pratistha-q22",
+      "num": 22,
+      "question": "୧୯୩୯ ନଭେମ୍ବରରେ କଂଗ୍ରେସ ମନ୍ତ୍ରିମଣ୍ଡଳର ଇସ୍ତଫା ପରେ ରାଜ୍ୟପାଳ ହବାକ୍ ୧୯୩୫ ଭାରତ ଶାସନ ଆଇନର କେଉଁ ଧାରା ଅନୁଯାୟୀ ପ୍ରଦେଶ ଶାସନର ପ୍ରତ୍ୟକ୍ଷ ଦାୟିତ୍ୱ ଗ୍ରହଣ କଲେ ?",
+      "options": [
+        "ଧାରା ୨୮୯",
+        "ଧାରା ୧୪୪",
+        "ଧାରା ୯୩",
+        "ଧାରା ୩୫୬"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.72: 'ରାଜ୍ୟପାଳ ଅଷ୍ଟିନ୍ ହବାକ୍ ୧୯୩୫ ଭାରତ ଶାସନ ଆଇନର ଧାରା ୯୩ ଅନୁଯାୟୀ ପ୍ରଦେଶ ଶାସନର ପ୍ରତ୍ୟକ୍ଷ ଦାୟିତ୍ୱ ଗ୍ରହଣ କଲେ।'"
+    },
+    {
+      "id": "hist-ch2-l4-pratistha-q23",
+      "num": 23,
+      "question": "ଅଷ୍ଟିନ୍ ହବାକ୍‌ଙ୍କ ପରେ ୧୯୪୧ ଏପ୍ରିଲ ୧ରେ କିଏ ଓଡ଼ିଶାର ରାଜ୍ୟପାଳ ଦାୟିତ୍ୱ ନେଲେ ?",
+      "options": [
+        "ସାର୍ କୋର୍ଟନେ ଟେରେଲ୍",
+        "ସାର୍ ଆଣ୍ଡ୍ରୁ ଫ୍ରେଜର",
+        "ଲର୍ଡ ଲିନ୍‌ଲିଥ୍‌ଗୋ",
+        "ଉଇଲିୟମ୍ ଲୁଇସ୍"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.72: 'ତାଙ୍କ ପରେ ଉଇଲିୟମ୍ ଲୁଇସ୍ ୧୯୪୧ ଏପ୍ରିଲ ୧ ତାରିଖରେ ରାଜ୍ୟପାଳ ଦାୟିତ୍ୱ ନେଲେ।'"
+    },
+    {
+      "id": "hist-ch2-l4-pratistha-q24",
+      "num": 24,
+      "question": "୧୯୪୧ ନଭେମ୍ବର ୨୪ରେ ଗଠିତ ମହାରାଜା କୃଷ୍ଣଚନ୍ଦ୍ର ଗଜପତିଙ୍କ ମିଳିତ ମନ୍ତ୍ରିମଣ୍ଡଳ ସମୟରେ ଓଡ଼ିଆମାନଙ୍କର କେଉଁ ଦୁଇଟି ଆକାଂକ୍ଷା ଫଳବତୀ ହୋଇଥିଲା ?",
+      "options": [
+        "ଉତ୍କଳ ବିଶ୍ୱବିଦ୍ୟାଳୟ ଓ କଟକ ଭେଷଜ ମହାବିଦ୍ୟାଳୟ ପ୍ରତିଷ୍ଠା",
+        "ହୀରାକୁଦ ନଦୀବନ୍ଧ ଓ ଭୁବନେଶ୍ୱର ରାଜଧାନୀ",
+        "ରେଭେନ୍‌ସା କଲେଜ ଓ କଟକ ମିଶନ ପ୍ରେସ୍",
+        "ଗଡ଼ଜାତ ମିଶ୍ରଣ ଓ ସୀମା ନିର୍ଦ୍ଧାରଣ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.73: 'ତାହା ହେଉଛି ଉତ୍କଳ ବିଶ୍ୱବିଦ୍ୟାଳୟ ଓ କଟକ ଭେଷଜ ମହାବିଦ୍ୟାଳୟର ପ୍ରତିଷ୍ଠା।'"
+    },
+    {
+      "id": "hist-ch2-l4-pratistha-q25",
+      "num": 25,
+      "question": "କେବେ କୃଷ୍ଣଚନ୍ଦ୍ର ଗଜପତି ମିଳିତ ମନ୍ତ୍ରିମଣ୍ଡଳର ପ୍ରଧାନମନ୍ତ୍ରୀ ପଦରୁ ଇସ୍ତଫା ଦେଇଥିଲେ ?",
+      "options": [
+        "୧୯୩୭ ଜୁଲାଇ ୧୩",
+        "୧୯୩୭ ଜୁଲାଇ ୧୯",
+        "୧୯୪୧ ନଭେମ୍ବର ୨୪",
+        "୧୯୪୪ ଜୁନ୍ ୨୯"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB Exercise p.75 Q.4(ଙ) & TB p.73: 'ସହଯୋଗୀମାନଙ୍କ ସହିତ ରାଜନୈତିକ ଦୃଷ୍ଟିରୁ ମତଭେଦ ହେବାରୁ ୧୯୪୪ ଜୁନ୍ ୨୯ରେ ମହାରାଜା କୃଷ୍ଣଚନ୍ଦ୍ର ପ୍ରଧାନମନ୍ତ୍ରୀ ପଦରୁ ଇସ୍ତଫା ଦେଇଥିଲେ।'"
+    }
+  ]
+}

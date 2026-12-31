@@ -1,0 +1,436 @@
+{
+  "id": "hist-ch4-l5-bhittibhumi",
+  "number": 20,
+  "chapterNum": 4,
+  "lessonNum": 5,
+  "titleOdia": "ଭିତ୍ତିଭୂମିର ବିକାଶ",
+  "titleEn": "Development of Infrastructure",
+  "categoryKey": "history",
+  "categoryOdia": "ଇତିହାସ",
+  "chapterLabelOdia": "ଚତୁର୍ଥ ଅଧ୍ୟାୟ (ପଞ୍ଚମ ପାଠ)",
+  "authorOdia": "ଚତୁର୍ଥ ଅଧ୍ୟାୟ (ପଞ୍ଚମ ପାଠ) · PP p. 847–848 (PDF p-112–p-113); Textbook pp. 135–142",
+  "sheetTab": "History - Development of Infrastructure",
+  "chapterPath": "chapters/hist-ch4-l5-bhittibhumi/",
+  "chapterUrl": "https://imroshanbarik.github.io/class10-hist-pol-mcq-tests/chapters/hist-ch4-l5-bhittibhumi/",
+  "timerMinutes": 24,
+  "youtubeVideoId": "",
+  "youtubeUrl": "https://www.youtube.com/@roshanbarik",
+  "youtubeTitle": "ଭିତ୍ତିଭୂମିର ବିକାଶ (Development of Infrastructure) — 24 Verified MCQs",
+  "questionCount": 24,
+  "stats": {
+    "fixedFromSource": 1,
+    "answerChangedFromSource": 0,
+    "answerFilledFromTextbook": 0,
+    "authoredFromTextbook": 0
+  },
+  "questions": [
+    {
+      "id": "hist-ch4-l5-bhittibhumi-q1",
+      "num": 1,
+      "question": "ସାମାଜିକ ଐକ୍ୟ ଓ ଅର୍ଥନୈତିକ ସମୃଦ୍ଧିର ପ୍ରଥମ ଆବଶ୍ୟକତା କ’ଣ ?",
+      "options": [
+        "ଭିତ୍ତିଭୂମି",
+        "ରାଜନୀତି",
+        "ଅର୍ଥନୀତି",
+        "ସାମରିକ ଶକ୍ତି"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 135."
+    },
+    {
+      "id": "hist-ch4-l5-bhittibhumi-q2",
+      "num": 2,
+      "question": "ଓଡ଼ିଶା କେବେ ଏକ ସ୍ୱତନ୍ତ୍ର ପ୍ରଦେଶ ଭାବରେ ଆତ୍ମପ୍ରକାଶ କଲା ?",
+      "options": [
+        "୧୯୨୯",
+        "୧୯୩୨",
+        "୧୯୩୫",
+        "୧୯୩୬"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 135 (April 1, 1936)."
+    },
+    {
+      "id": "hist-ch4-l5-bhittibhumi-q3",
+      "num": 3,
+      "question": "୧୯୪୬ ମସିହା ପର୍ଯ୍ୟନ୍ତ ଓଡ଼ିଶାର ବିକାଶ କାର୍ଯ୍ୟ ବାଧାପ୍ରାପ୍ତ ହେବାର ମୁଖ୍ୟ କାରଣ କ’ଣ ?",
+      "options": [
+        "ଆର୍ଥିକ ଅନଗ୍ରସରତା",
+        "ରାଜନୈତିକ ଅସ୍ଥିରତା",
+        "ଅନ୍ଧବିଶ୍ୱାସ",
+        "ବିଦେଶୀ ଶାସନ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 135."
+    },
+    {
+      "id": "hist-ch4-l5-bhittibhumi-q4",
+      "num": 4,
+      "question": "ଦ୍ଵିତୀୟ ବିଶ୍ୱଯୁଦ୍ଧ କେବେ ଆରମ୍ଭ ହେଲା ?",
+      "options": [
+        "୧୯୧୪",
+        "୧୯୧୮",
+        "୧୯୩୫",
+        "୧୯୩୯"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 135 (1939)."
+    },
+    {
+      "id": "hist-ch4-l5-bhittibhumi-q5",
+      "num": 5,
+      "question": "ଦ୍ଵିତୀୟ ବିଶ୍ୱଯୁଦ୍ଧର ପରିସମାପ୍ତି କେବେ ହୋଇଥିଲା ?",
+      "options": [
+        "୧୯୪୫",
+        "୧୯୪୭",
+        "୧୯୮୯",
+        "୧୯୯୧"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 135 (1945)."
+    },
+    {
+      "id": "hist-ch4-l5-bhittibhumi-q6",
+      "num": 6,
+      "question": "ହୀରାକୁଦ ନଦୀବନ୍ଧ ଯୋଜନା ଦ୍ଵାରା କେଉଁ କେଉଁ ଜିଲ୍ଲା ଜଳସେଚିତ ହେଉଛି ?",
+      "options": [
+        "ବରଗଡ଼ ଓ ସମ୍ବଲପୁର",
+        "କଟକ ଓ ସମ୍ବଲପୁର",
+        "ବରଗଡ଼ ଓ ବଲାଙ୍ଗୀର",
+        "ବଲାଙ୍ଗୀର ଓ ସମ୍ବଲପୁର"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 136."
+    },
+    {
+      "id": "hist-ch4-l5-bhittibhumi-q7",
+      "num": 7,
+      "question": "ରେଙ୍ଗାଲି ପ୍ରକଳ୍ପ କେଉଁ ନଦୀରେ ନିର୍ମାଣ କରାଯାଇଛି ?",
+      "options": [
+        "ମହାନଦୀ",
+        "ବ୍ରାହ୍ମଣୀ",
+        "ବୁଢ଼ାବଳଙ୍ଗ",
+        "ସୁବର୍ଣ୍ଣରେଖା"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified historically (Rengali Dam is built across the Brahmani River)."
+    },
+    {
+      "id": "hist-ch4-l5-bhittibhumi-q8",
+      "num": 8,
+      "question": "ରେଙ୍ଗାଲି ପ୍ରକଳ୍ପ କେଉଁ ଜିଲ୍ଲାରେ ଅବସ୍ଥିତ ?",
+      "options": [
+        "କଟକ",
+        "ବଲାଙ୍ଗୀର",
+        "ମୟୂରଭଞ୍ଜ",
+        "ଅନୁଗୁଳ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified historically (Angul district, Odisha)."
+    },
+    {
+      "id": "hist-ch4-l5-bhittibhumi-q9",
+      "num": 9,
+      "question": "ବାଲିମେଳା ପ୍ରକଳ୍ପ କେଉଁ ଜିଲ୍ଲାରେ ଅବସ୍ଥିତ ?",
+      "options": [
+        "ମାଲକାନଗିରି",
+        "କେନ୍ଦୁଝର",
+        "ମୟୂରଭଞ୍ଜ",
+        "କଳାହାଣ୍ଡି"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified historically (Balimela reservoir is in Malkangiri district)."
+    },
+    {
+      "id": "hist-ch4-l5-bhittibhumi-q10",
+      "num": 10,
+      "question": "ଅପରକୋଲାବ ପ୍ରକଳ୍ପ କେଉଁ ଜିଲ୍ଲାରେ ଅବସ୍ଥିତ ?",
+      "options": [
+        "ସମ୍ବଲପୁର",
+        "ବରଗଡ଼",
+        "କନ୍ଧମାଳ",
+        "କୋରାପୁଟ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified historically & against BSE textbook p. 124 (Koraput district)."
+    },
+    {
+      "id": "hist-ch4-l5-bhittibhumi-q11",
+      "num": 11,
+      "question": "ହଦଗଡ଼ ପ୍ରକଳ୍ପ କେଉଁ ଜିଲ୍ଲାରେ ଅବସ୍ଥିତ ?",
+      "options": [
+        "କୋରାପୁଟ",
+        "କେନ୍ଦୁଝର",
+        "କଟକ",
+        "କଳାହାଣ୍ଡି"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified historically (Hadagarh Dam on Salandi River is in Keonjhar district)."
+    },
+    {
+      "id": "hist-ch4-l5-bhittibhumi-q12",
+      "num": 12,
+      "question": "କେନ୍ଦ୍ରୀୟ ମଧୁର ଜଳ ମତ୍ସ୍ୟ ଗବେଷଣା କେନ୍ଦ୍ର କେଉଁଠାରେ ଅବସ୍ଥିତ ?",
+      "options": [
+        "ଚିଲିକା",
+        "ପାରାଦ୍ୱୀପ",
+        "କୌଶଲ୍ୟାଗଙ୍ଗ",
+        "ସାକ୍ଷୀଗୋପାଳ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 136 (CIFA, Kausalyaganga, near Bhubaneswar)."
+    },
+    {
+      "id": "hist-ch4-l5-bhittibhumi-q13",
+      "num": 13,
+      "question": "ସ୍ୱାଧୀନତା ସମୟରେ ଓଡ଼ିଶା ମଧ୍ୟ ଦେଇ କେତୋଟି ଜାତୀୟ ରାଜପଥ ଯାଇଥିଲା ?",
+      "options": [
+        "୨ଟି",
+        "୪ଟି",
+        "୫ଟି",
+        "୬ଟି"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 137 (5 National Highways)."
+    },
+    {
+      "id": "hist-ch4-l5-bhittibhumi-q14",
+      "num": 14,
+      "question": "ଓଡ଼ିଶା ଦେଇ ଯାଇଥିବା ଜାତୀୟ ରାଜପଥ ଗୁଡ଼ିକର ଦୈର୍ଘ୍ୟ କେତେ କି.ମି. ?",
+      "options": [
+        "୪୫୧୦",
+        "୪୨୨୨",
+        "୪୩୨୫",
+        "୪୨୩୧"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 137 (4,510 km across 22 NHs as recorded in the textbook edition)."
+    },
+    {
+      "id": "hist-ch4-l5-bhittibhumi-q15",
+      "num": 15,
+      "question": "ଅନୁଗୁଳ ଓ ସମ୍ବଲପୁରକୁ କେଉଁ ଜାତୀୟ ରାଜପଥ ସଂଯୋଗ କରୁଛି ?",
+      "options": [
+        "୫୫",
+        "୨୨୬",
+        "୧୬",
+        "୧୫୩"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 137 (NH 55: Cuttack–Angul–Sambalpur, 266 km)."
+    },
+    {
+      "id": "hist-ch4-l5-bhittibhumi-q16",
+      "num": 16,
+      "question": "ଓଡ଼ିଶାରେ ପ୍ରଥମେ କେବେ ରେଳଗାଡ଼ି ଚାଲିଥିଲା ?",
+      "options": [
+        "୧୮୦୩",
+        "୧୮୫୩",
+        "୧୮୯୭",
+        "୧୯୨୬"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 138 (1897, Dhanmandal–Kolaghat and Khurda Road–Rajahmundry)."
+    },
+    {
+      "id": "hist-ch4-l5-bhittibhumi-q17",
+      "num": 17,
+      "question": "ପୂର୍ବତଟ ରେଳପଥର ଶୁଭ କେବେ ଦିଆଯାଇଥିଲା ?",
+      "options": [
+        "୧୯୯୬ ଅଗଷ୍ଟ ୮",
+        "୧୯୯୩ ଜୁନ୍ ୨୨",
+        "୧୯୫୩ ଜାନୁଆରୀ ୫",
+        "୧୯୯୦ ମାର୍ଚ୍ଚ ୫"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 138 & historical record (August 8, 1996, inaugurated by PM H. D. Deve Gowda)."
+    },
+    {
+      "id": "hist-ch4-l5-bhittibhumi-q18",
+      "num": 18,
+      "question": "ଭୁବନେଶ୍ୱର ପୂର୍ବତଟ ରେଳବାଇ ମୁଖ୍ୟକାର୍ଯ୍ୟାଳୟ କେବେ କାର୍ଯ୍ୟକ୍ଷମ ହେଲା ?",
+      "options": [
+        "୨୦୦୨ ମସିହାରେ",
+        "୨୦୦୩ ମସିହାରେ",
+        "୨୦୦୪ ମସିହାରେ",
+        "୨୦୦୫ ମସିହାରେ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 138 (April 2003)."
+    },
+    {
+      "id": "hist-ch4-l5-bhittibhumi-q19",
+      "num": 19,
+      "question": "ଓଡ଼ିଶାର କେଉଁ ବିମାନବନ୍ଦରକୁ କଷ୍ଟମସ୍ ବିମାନ ବନ୍ଦର ଭାବେ ଘୋଷଣା କରାଯାଇଛି ?",
+      "options": [
+        "ଝାରସୁଗୁଡ଼ା",
+        "ଭୁବନେଶ୍ୱର",
+        "ରାଉରକେଲା",
+        "ଭବାନୀପାଟଣା"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Replaced trailing danda with question mark. Verified against BSE textbook p. 138 (Biju Patnaik Airport, Bhubaneswar)."
+    },
+    {
+      "id": "hist-ch4-l5-bhittibhumi-q20",
+      "num": 20,
+      "question": "ଧାମରାସ୍ଥିତ ବୃହତ୍ ବନ୍ଦର ନିର୍ମାଣରେ କେଉଁ କମ୍ପାନୀ ସହାୟତା କରିଛି ?",
+      "options": [
+        "ଟାଟା",
+        "ଅଲଟ୍ରାଟେକ୍",
+        "ଇନ୍‌ଫୋସିସ୍",
+        "ମହିନ୍ଦ୍ରା"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 139 (Tata Steel built Dhamra Port; later acquired by Adani Ports in 2014)."
+    },
+    {
+      "id": "hist-ch4-l5-bhittibhumi-q21",
+      "num": 21,
+      "question": "କେବେ ହୀରାକୁଦ ଜଳ ବିଦ୍ୟୁତ୍ ପ୍ରକଳ୍ପର କାର୍ଯ୍ୟ ଆରମ୍ଭ ହେଲା ?",
+      "options": [
+        "୧୯୪୬",
+        "୧୯୪୫",
+        "୧୯୪୮",
+        "୧୯୫୦"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 139 (started 1948, operational 1956)."
+    },
+    {
+      "id": "hist-ch4-l5-bhittibhumi-q22",
+      "num": 22,
+      "question": "ଓଡ଼ିଶା ବୈଦ୍ୟୁତିକ ସଂସ୍କାର ଆଇନ ୧୯୯୫ କେବେ କାର୍ଯ୍ୟକାରୀ ହେଲା ?",
+      "options": [
+        "ଏପ୍ରିଲ୍ ୧, ୧୯୯୬",
+        "ମାର୍ଚ୍ଚ ୬, ୧୯୯୫",
+        "ଜୁନ୍ ୨୩, ୧୯୯୮",
+        "ଅଗଷ୍ଟ ୮, ୧୯୯୯"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 139 & Orissa Electricity Reform Act, 1995 (effective April 1, 1996)."
+    },
+    {
+      "id": "hist-ch4-l5-bhittibhumi-q23",
+      "num": 23,
+      "question": "ବିଜୁ ଗ୍ରାମଜ୍ୟୋତି ଯୋଜନା କେବେ ଆରମ୍ଭ ହେଲା ?",
+      "options": [
+        "୨୦୦୪",
+        "୨୦୦୫",
+        "୨୦୦୬",
+        "୨୦୦୭"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 140 & official records (launched 2007–08)."
+    },
+    {
+      "id": "hist-ch4-l5-bhittibhumi-q24",
+      "num": 24,
+      "question": "କେଉଁ ଠାରେ ତାପଜ ବିଦ୍ୟୁତ୍ କେନ୍ଦ୍ର ସ୍ଥାପିତ ହୋଇଛି ?",
+      "options": [
+        "ରେଙ୍ଗାଲୀ",
+        "ଇବ୍",
+        "ଅପରକୋଲାବ",
+        "ମାଛକୁଣ୍ଡ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 139 & exercise p. 142 (Ib Thermal Power Station; the others are hydro projects)."
+    }
+  ]
+}

@@ -1,0 +1,555 @@
+{
+  "id": "hist-ch1-l2-asahajoga",
+  "number": 2,
+  "chapterNum": 1,
+  "lessonNum": 2,
+  "titleOdia": "ଭାରତରେ ଅସହଯୋଗ ଆନ୍ଦୋଳନ ଓ ଓଡ଼ିଶାରେ ଏହାର ପ୍ରଭାବ",
+  "titleEn": "Non-Cooperation Movement & Odisha",
+  "categoryKey": "history",
+  "categoryOdia": "ଇତିହାସ",
+  "chapterLabelOdia": "ପ୍ରଥମ ଅଧ୍ୟାୟ (ଦ୍ଵିତୀୟ ପାଠ)",
+  "authorOdia": "ପ୍ରଥମ ଅଧ୍ୟାୟ (ଦ୍ଵିତୀୟ ପାଠ) · PP 748–750",
+  "sheetTab": "History - Non-Cooperation Movement & Odisha",
+  "chapterPath": "chapters/hist-ch1-l2-asahajoga/",
+  "chapterUrl": "https://imroshanbarik.github.io/class10-hist-pol-mcq-tests/chapters/hist-ch1-l2-asahajoga/",
+  "timerMinutes": 31,
+  "youtubeVideoId": "",
+  "youtubeUrl": "https://www.youtube.com/@roshanbarik",
+  "youtubeTitle": "ଭାରତରେ ଅସହଯୋଗ ଆନ୍ଦୋଳନ ଓ ଓଡ଼ିଶାରେ ଏହାର ପ୍ରଭାବ (Non-Cooperation Movement & Odisha) — 31 Verified MCQs",
+  "questionCount": 31,
+  "stats": {
+    "fixedFromSource": 24,
+    "answerChangedFromSource": 23,
+    "answerFilledFromTextbook": 0,
+    "authoredFromTextbook": 3
+  },
+  "questions": [
+    {
+      "id": "hist-ch1-l2-asahajoga-q1",
+      "num": 1,
+      "question": "ପ୍ରଥମ ବିଶ୍ଵଯୁଦ୍ଧରେ ତୁର୍କୀ କେଉଁ ଶକ୍ତି ବିରୋଧରେ ଯୁଦ୍ଧ କରିଥିଲା ?",
+      "options": [
+        "ମିତ୍ର ଶକ୍ତି",
+        "କେନ୍ଦ୍ର ଶକ୍ତି",
+        "ତ୍ରିଶକ୍ତି ଚୁକ୍ତି",
+        "ପରମାଣୁ ଶକ୍ତି"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": true,
+      "verificationNote": "CORRECTED ANSWER KEY: PP Q1 wrongly gave (ଘ) ପରମାଣୁ ଶକ୍ତି. TB p.9 confirms Turkey fought against the Allied Powers / ମିତ୍ର ଶକ୍ତି (କ)."
+    },
+    {
+      "id": "hist-ch1-l2-asahajoga-q2",
+      "num": 2,
+      "question": "ଖଲିଫା କେଉଁମାନଙ୍କର ଧର୍ମଗୁରୁ ?",
+      "options": [
+        "ହିନ୍ଦୁ",
+        "ମୁସଲମାନ୍",
+        "ଶିଖ୍",
+        "ପାର୍ସୀ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": true,
+      "verificationNote": "CORRECTED ANSWER KEY: PP Q2 wrongly gave (ଘ) ପାର୍ସୀ. TB p.9 confirms the Sultan of Turkey was the Caliph/religious head of Muslims / ମୁସଲମାନ୍ (ଖ)."
+    },
+    {
+      "id": "hist-ch1-l2-asahajoga-q3",
+      "num": 3,
+      "question": "ନିମ୍ନଲିଖିତ ବ୍ୟକ୍ତିମାନଙ୍କ ମଧ୍ୟରୁ କିଏ ଖିଲାଫତ୍ କମିଟିର ସଦସ୍ୟ ନ ଥିଲେ ?",
+      "options": [
+        "ମହମ୍ମଦ ଅଲ୍ଲୀ",
+        "ମୌଲାନା ଆବୁଲ କଲାମ ଆଜାଦ",
+        "ସୌକତ ଅଲ୍ଲୀ",
+        "ମହମ୍ମଦ ଅଲ୍ଲୀ ଜିନ୍ନା"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": true,
+      "verificationNote": "CORRECTED ANSWER KEY: PP Q3 wrongly gave (କ) ମହମ୍ମଦ ଅଲ୍ଲୀ. TB p.9 confirms Ali brothers and Azad were members; Muhammad Ali Jinnah (ଘ) was not. Fixed glitches 'ମୁରୁ' → 'ମଧ୍ୟରୁ', 'ଖ୍‌ଲା‘ତ' → 'ଖିଲାଫତ୍'."
+    },
+    {
+      "id": "hist-ch1-l2-asahajoga-q4",
+      "num": 4,
+      "question": "“ଇଣ୍ଡିଆ ଉଇନ୍ସ ଫ୍ରିଡମ୍” ପୁସ୍ତକର ରଚୟିତା କିଏ ?",
+      "options": [
+        "ମହମ୍ମଦ ଅଲ୍ଲୀ",
+        "ମହାତ୍ମା ଗାନ୍ଧୀ",
+        "ମୌଲାନା ଆବୁଲ କଲାମ ଆଜାଦ",
+        "ଗୋପବନ୍ଧୁ ଦାସ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": true,
+      "verificationNote": "CORRECTED ANSWER KEY: PP Q4 wrongly gave (ଖ) ମହାତ୍ମା ଗାନ୍ଧୀ. TB p.9 box confirms Maulana Abul Kalam Azad (ଗ) authored 'India Wins Freedom'."
+    },
+    {
+      "id": "hist-ch1-l2-asahajoga-q5",
+      "num": 5,
+      "question": "ମୌଲାନା ଆବୁଲ କଲାମ ଆଜାଦଙ୍କୁ କେବେ ମରଣୋତ୍ତର ‘ଭାରତରତ୍ନ’ ସମ୍ମାନ ଦିଆଯାଇଥିଲା ?",
+      "options": [
+        "୧୯୫୨",
+        "୧୯୮୮",
+        "୧୯୬୩",
+        "୧୯୯୨"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": true,
+      "verificationNote": "CORRECTED ANSWER KEY: PP Q5 wrongly gave (ଗ) ୧୯୬୩. TB p.9 box and historical fact confirm 1992 / ୧୯୯୨ (ଘ)."
+    },
+    {
+      "id": "hist-ch1-l2-asahajoga-q6",
+      "num": 6,
+      "question": "ଗାନ୍ଧିଜୀ କେବେ ନିଖିଳ ଭାରତ ଖିଲାଫତ୍ ସମ୍ମିଳନୀର ସଭାପତି ରୂପେ ନିର୍ବାଚିତ ହେଲେ ?",
+      "options": [
+        "୧୯୧୮ ଡିସେମ୍ବର",
+        "୧୯୧୯ ଡିସେମ୍ବର",
+        "୧୯୧୯ ନଭେମ୍ବର",
+        "୧୯୨୦ ଜୁନ୍"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": true,
+      "verificationNote": "CORRECTED ANSWER KEY: PP Q6 wrongly gave (ଘ) ୧୯୨୦ ଜୁନ୍. TB p.9 confirms November 1919 / ୧୯୧୯ ନଭେମ୍ବର (ଗ). Fixed glitch 'ଖ୍‌ଲା‘ତ' → 'ଖିଲାଫତ୍'."
+    },
+    {
+      "id": "hist-ch1-l2-asahajoga-q7",
+      "num": 7,
+      "question": "କେବେ ଅସହଯୋଗ ଆନ୍ଦୋଳନ ଆରମ୍ଭ ହେଲା ?",
+      "options": [
+        "୧୯୧୯ ଜାନୁଆରୀ ୦୬",
+        "୧୯୨୦ ଜାନୁଆରୀ ୦୮",
+        "୧୯୨୦ ଅଗଷ୍ଟ ୦୧",
+        "୧୯୨୦ ଡିସେମ୍ବର ୦୬"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": true,
+      "verificationNote": "CORRECTED ANSWER KEY: PP Q9 wrongly gave (ଖ) ୧୯୨୦ ଜାନୁଆରୀ ୦୮. TB p.10 confirms August 1, 1920 / ୧୯୨୦ ଅଗଷ୍ଟ ୦୧ (ଗ)."
+    },
+    {
+      "id": "hist-ch1-l2-asahajoga-q8",
+      "num": 8,
+      "question": "କେବେ ବାଲ ଗଙ୍ଗାଧର ତିଳକ ମୃତ୍ୟୁବରଣ କରିଥିଲେ ?",
+      "options": [
+        "୧୯୧୯ ଅଗଷ୍ଟ ୦୧",
+        "୧୯୧୯ ଅକ୍ଟୋବର ୦୨",
+        "୧୯୨୦ ଜାନୁଆରୀ ୦୩",
+        "୧୯୨୦ ଅଗଷ୍ଟ ୦୧"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.10 and historical fact (1 August 1920)."
+    },
+    {
+      "id": "hist-ch1-l2-asahajoga-q9",
+      "num": 9,
+      "question": "ମଣ୍ଟେଗୁ ଚେମ୍‌ସଫୋର୍ଡ ଶାସନ ସଂସ୍କାର କେଉଁ ଆଇନ ନାମରେ ଜଣାଶୁଣା ?",
+      "options": [
+        "ରାଓଲାଟ୍ ଆଇନ୍",
+        "ଭାରତ ଶାସନ ଆଇନ ୧୯୧୯",
+        "ଭାରତ ସ୍ଵାଧୀନତା ଆଇନ",
+        "ଭାରତର ଶାସନ ଆଇନ ୧୯୩୫"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.10 (Government of India Act 1919)."
+    },
+    {
+      "id": "hist-ch1-l2-asahajoga-q10",
+      "num": 10,
+      "question": "କେଉଁ ଆଇନ୍ ଅନୁସାରେ ଶିଖ୍ ଓ ଖ୍ରୀଷ୍ଟିଆନଙ୍କ ପାଇଁ ସ୍ଵତନ୍ତ୍ର ନିର୍ବାଚନ ମଣ୍ଡଳୀର ବ୍ୟବସ୍ଥା ରହିଥିଲା ?",
+      "options": [
+        "୧୯୧୯ ଭାରତ ଶାସନ ଆଇନ୍",
+        "ମର୍ଲେମିଣ୍ଟୋ ଶାସନ ସଂସ୍କାର ଆଇନ୍",
+        "ଭାରତ ଶାସନ ଆଇନ୍ ୧୯୩୫",
+        "ଭାରତ ସ୍ଵାଧୀନତା ଆଇନ୍"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": true,
+      "verificationNote": "CORRECTED ANSWER KEY: PP Q15 wrongly gave (ଗ) ୧୯୩୫. TB p.10 confirms GoI Act 1919 (କ) extended separate electorates to Sikhs and Christians."
+    },
+    {
+      "id": "hist-ch1-l2-asahajoga-q11",
+      "num": 11,
+      "question": "ହଣ୍ଟର କମିଟି କେବେ ଗଠିତ ହେଲା ?",
+      "options": [
+        "୧୯୧୮ ଅଗଷ୍ଟ ୧୩",
+        "୧୯୧୯ ଜୁନ୍ ୨୩",
+        "୧୯୧୯ ଅକ୍ଟୋବର ୧୪",
+        "୧୯୨୦ ଜୁଲାଇ ୨୫"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": true,
+      "verificationNote": "CORRECTED ANSWER KEY: PP Q16 wrongly gave (କ) ୧୯୧୮ ଅଗଷ୍ଟ ୧୩ (before the massacre!). TB p.10 & p.16 Q4(କ) confirm ୧୯୧୯ ଅକ୍ଟୋବର ୧୪ (ଗ)."
+    },
+    {
+      "id": "hist-ch1-l2-asahajoga-q12",
+      "num": 12,
+      "question": "କେଉଁ ଅଧିବେଶନରେ ଗାନ୍ଧିଜୀଙ୍କ ଅସହଯୋଗ ପ୍ରସ୍ତାବ କଂଗ୍ରେସ ଦ୍ଵାରା ଗୃହୀତ ହୋଇଥିଲା ?",
+      "options": [
+        "ନାଗପୁର",
+        "କାନପୁର",
+        "ପୁନେ",
+        "କଲିକତା"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": true,
+      "verificationNote": "CORRECTED ANSWER KEY: PP Q19 wrongly gave (ଖ) କାନପୁର. TB p.10 confirms the Non-Cooperation resolution was passed at the special Calcutta session (Sept 4–9, 1920) / କଲିକତା (ଘ) and later ratified at Nagpur (Dec 1920)."
+    },
+    {
+      "id": "hist-ch1-l2-asahajoga-q13",
+      "num": 13,
+      "question": "‘ତିଳକ ସ୍ଵରାଜ ପାଣ୍ଠି’ କେଉଁ ବ୍ୟକ୍ତିଙ୍କର ସ୍ମୃତିରେ ଗଠିତ ହୋଇଥିଲା ?",
+      "options": [
+        "ବିପିନ ଚନ୍ଦ୍ର ପାଲ୍",
+        "ଲାଲ୍ ଲାଜପତ୍ ରାୟ",
+        "ଗୋପାଳକୃଷ୍ଣ ଗୋଖଲେ",
+        "ବାଲ୍ ଗଙ୍ଗାଧର ତିଳକ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": true,
+      "verificationNote": "CORRECTED ANSWER KEY: PP Q22 wrongly gave (ଗ) ଗୋପାଳକୃଷ୍ଣ ଗୋଖଲେ. TB p.11 box confirms Bal Gangadhar Tilak (ଘ)."
+    },
+    {
+      "id": "hist-ch1-l2-asahajoga-q14",
+      "num": 14,
+      "question": "୧୯୨୧ ମସିହା ଡିସେମ୍ବରରେ କଂଗ୍ରେସର ବାର୍ଷିକ ଅଧିବେଶନ କେଉଁଠାରେ ବସିଥିଲା ?",
+      "options": [
+        "ମୁମ୍ବାଇ",
+        "କୋଲକାତା",
+        "ଅହମ୍ମଦାବାଦ",
+        "ନାଗପୁର"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": true,
+      "verificationNote": "CORRECTED ANSWER KEY: PP Q23 wrongly gave (କ) ମୁମ୍ବାଇ. TB p.11 confirms Ahmedabad / ଅହମ୍ମଦାବାଦ (ଗ) annual session, Dec 1921."
+    },
+    {
+      "id": "hist-ch1-l2-asahajoga-q15",
+      "num": 15,
+      "question": "ଅସହଯୋଗ ଆନ୍ଦୋଳନ କେବେ ସ୍ଥଗିତ ଘୋଷଣା କରାଗଲା ?",
+      "options": [
+        "୧୯୨୨ ଫେବୃଆରୀ ୧୨",
+        "୧୯୨୨ ମାର୍ଚ୍ଚ ୦୩",
+        "୧୯୨୩ ଜୁନ୍ ୨୮",
+        "୧୯୨୪ ଜୁଲାଇ ୧୩"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.12 (Bardoli CWC resolution, 12 Feb 1922)."
+    },
+    {
+      "id": "hist-ch1-l2-asahajoga-q16",
+      "num": 16,
+      "question": "କେଉଁ ବ୍ୟକ୍ତି ଅସହଯୋଗ ଆନ୍ଦୋଳନର ସ୍ଥଗିତ ନିଷ୍ପତ୍ତିକୁ ଜାତୀୟ ବିପର୍ଯ୍ୟୟ ଭାବେ ବର୍ଣ୍ଣନା କରିଥିଲେ ?",
+      "options": [
+        "ଆନିବେଶାନ୍ତ",
+        "ବାଲ ଗଙ୍ଗାଧର ତିଳକ",
+        "ଗୋପବନ୍ଧୁ ଦାସ",
+        "ସୁଭାଷ ଚନ୍ଦ୍ର ବୋଷ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": true,
+      "verificationNote": "CORRECTED ANSWER KEY: PP Q29 wrongly gave (କ) ଆନିବେଶାନ୍ତ. TB p.12 confirms Subhas Chandra Bose (ଘ) called the suspension a 'national calamity'."
+    },
+    {
+      "id": "hist-ch1-l2-asahajoga-q17",
+      "num": 17,
+      "question": "କେବେ ମୁସ୍ତଫା କମାଲ ପାଶାଙ୍କ ନେତୃତ୍ଵରେ ତୁର୍କୀରେ ସାଧାରଣତନ୍ତ୍ର ପ୍ରତିଷ୍ଠା ହେଲା ?",
+      "options": [
+        "୧୯୨୦",
+        "୧୯୨୧",
+        "୧୯୨୨",
+        "୧୯୨୩"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed font glitch 'ମୁସ୍ତ‘ା' → 'ମୁସ୍ତଫା' and aligned 'କେମଲପାଶା' → TB spelling 'କମାଲ ପାଶା'. Matches BSE Odisha TB p.12 and PP key (୧୯୨୨). Note: Historically, the Ottoman Sultanate was abolished on 1 Nov 1922, the Republic of Turkey was proclaimed on 29 Oct 1923, and the Caliphate was abolished on 3 Mar 1924."
+    },
+    {
+      "id": "hist-ch1-l2-asahajoga-q18",
+      "num": 18,
+      "question": "କେଉଁ ଘଟଣାରୁ ଭାରତ ଖିଲାଫତ୍ ଆନ୍ଦୋଳନର ଅବସାନ ଘଟିଲା ?",
+      "options": [
+        "ଅସହଯୋଗ ଆନ୍ଦୋଳନ ଚାଲିବାରୁ",
+        "ଅସହଯୋଗ ଆନ୍ଦୋଳନ ସ୍ଥଗିତ ହେବାରୁ",
+        "ମହାତ୍ମା ଗାନ୍ଧୀ ସମର୍ଥନ ନଦେବାରୁ",
+        "ମୁସଲମାନମାନଙ୍କର ଅବହେଳାରୁ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.12."
+    },
+    {
+      "id": "hist-ch1-l2-asahajoga-q19",
+      "num": 19,
+      "question": "କେବେ ଓଡ଼ିଶା ପ୍ରଦେଶ କଂଗ୍ରେସ କମିଟି ଗଠିତ ହୋଇଥିଲା ?",
+      "options": [
+        "୧୯୨୧ ମାର୍ଚ୍ଚରେ",
+        "୧୯୨୧ ଏପ୍ରିଲ୍‌ରେ",
+        "୧୯୨୨ ଜୁନ୍‌ରେ",
+        "୧୯୨୨ ଅଗଷ୍ଟରେ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": true,
+      "verificationNote": "CORRECTED ANSWER KEY: PP Q34 wrongly gave (ଗ) ୧୯୨୨ ଜୁନ୍‌ରେ. TB p.12 confirms March 1921 / ୧୯୨୧ ମାର୍ଚ୍ଚରେ (କ)."
+    },
+    {
+      "id": "hist-ch1-l2-asahajoga-q20",
+      "num": 20,
+      "question": "ଓଡ଼ିଶା ପ୍ରଦେଶ କଂଗ୍ରେସ କମିଟିର ପ୍ରଥମ ସଂପାଦକ କିଏ ଥିଲେ ?",
+      "options": [
+        "ଗୋପବନ୍ଧୁ ଦାସ",
+        "ଭାଗୀରଥୀ ମହାପାତ୍ର",
+        "ନଟବର ଗଡ଼ତିଆ",
+        "ମଧୁସୂଦନ ଦାସ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": true,
+      "verificationNote": "CORRECTED ANSWER KEY: PP Q35 wrongly gave (କ) ଗୋପବନ୍ଧୁ ଦାସ (who was President). TB p.12 confirms Bhagirathi Mahapatra / ଭାଗୀରଥୀ ମହାପାତ୍ର (ଖ) was the first Secretary."
+    },
+    {
+      "id": "hist-ch1-l2-asahajoga-q21",
+      "num": 21,
+      "question": "ଓଡ଼ିଶା ପ୍ରଦେଶ କଂଗ୍ରେସ କମିଟିର ପ୍ରଥମ ସଭାପତି କିଏ ଥିଲେ ?",
+      "options": [
+        "ଭାଗୀରଥୀ ମହାପାତ୍ର",
+        "ଗୋପବନ୍ଧୁ ଦାସ",
+        "ହରେକୃଷ୍ଣ ମହତାବ",
+        "ମଧୁସୂଦନ ଦାସ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": true,
+      "verificationNote": "CORRECTED ANSWER KEY: PP Q36 wrongly gave (ଗ) ହରେକୃଷ୍ଣ ମହତାବ. TB p.12 & p.16 Q4(ଘ) confirm Gopabandhu Das / ଗୋପବନ୍ଧୁ ଦାସ (ଖ) was the first President."
+    },
+    {
+      "id": "hist-ch1-l2-asahajoga-q22",
+      "num": 22,
+      "question": "କେବେ ମହାତ୍ମା ଗାନ୍ଧୀ ଓଡ଼ିଶା ଆସିଥିଲେ ?",
+      "options": [
+        "୧୯୧୮",
+        "୧୯୧୯",
+        "୧୯୨୦",
+        "୧୯୨୧"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": true,
+      "verificationNote": "CORRECTED ANSWER KEY: PP Q38 wrongly gave (ଖ) ୧୯୧୯. TB p.13 confirms Gandhi first visited Odisha on 23 March 1921 / ୧୯୨୧ (ଘ)."
+    },
+    {
+      "id": "hist-ch1-l2-asahajoga-q23",
+      "num": 23,
+      "question": "କେଉଁ ବ୍ୟକ୍ତିଙ୍କ ଦ୍ଵାରା ଅନୁପ୍ରାଣିତ ହୋଇ ସମ୍ବଲପୁର ଜିଲ୍ଲା ସ୍କୁଲର ଛାତ୍ରମାନେ ଅସହଯୋଗ ଆନ୍ଦୋଳନରେ ସାମିଲ୍ ହୋଇଥିଲେ ?",
+      "options": [
+        "ପଣ୍ଡିତ ନୀଳକଣ୍ଠ ଦାସ",
+        "ଆଚାର୍ଯ୍ୟ ହରିହର",
+        "ପଣ୍ଡିତ ଲିଙ୍ଗରାଜ ମିଶ୍ର",
+        "ପଣ୍ଡିତ ଲକ୍ଷ୍ମୀନାରାୟଣ ମିଶ୍ର"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": true,
+      "verificationNote": "CORRECTED ANSWER KEY: PP Q43 wrongly gave (ଗ) ପଣ୍ଡିତ ଲିଙ୍ଗରାଜ ମିଶ୍ର. TB p.13 confirms Pandit Laxminarayan Mishra / ପଣ୍ଡିତ ଲକ୍ଷ୍ମୀନାରାୟଣ ମିଶ୍ର (ଘ)."
+    },
+    {
+      "id": "hist-ch1-l2-asahajoga-q24",
+      "num": 24,
+      "question": "ନିମ୍ନଲିଖିତ କେଉଁ ବ୍ୟକ୍ତି ବାଲେଶ୍ଵରଠାରେ ଏକ ଘରୋଇ ନ୍ୟାୟାଳୟ ପ୍ରତିଷ୍ଠା କରିଥିଲେ ?",
+      "options": [
+        "ପଣ୍ଡିତ ଲକ୍ଷ୍ମୀନାରାୟଣ ମିଶ୍ର",
+        "ନିତ୍ୟାନନ୍ଦ କାନୁନ୍‌ଗୋ",
+        "ଗୌର ମୋହନ ଦାସ",
+        "ନବକୃଷ୍ଣ ଚୌଧୁରୀ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": true,
+      "verificationNote": "CORRECTED ANSWER KEY: PP Q44 wrongly gave (ଖ) ନିତ୍ୟାନନ୍ଦ କାନୁନ୍‌ଗୋ. TB p.13 box confirms Gour Mohan Das / ଗୌର ମୋହନ ଦାସ (ଗ) established a private court at Balasore."
+    },
+    {
+      "id": "hist-ch1-l2-asahajoga-q25",
+      "num": 25,
+      "question": "ଗୋପବନ୍ଧୁ ଦାସ କେବେ ସତ୍ୟବାଦୀ ବନ ବିଦ୍ୟାଳୟ ପ୍ରତିଷ୍ଠା କରିଥିଲେ ?",
+      "options": [
+        "୧୯୦୯",
+        "୧୯୧୦",
+        "୧୯୧୧",
+        "୧୯୧୨"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": true,
+      "verificationNote": "CORRECTED ANSWER KEY: PP Q46 wrongly gave (ଗ) ୧୯୧୧. Historically, Satyabadi Bana Vidyalaya was founded on 12 August 1909 / ୧୯୦୯ (କ). Note: TB p.13 contains a printing typo '୧୯୧୯' (not even in PP's options)."
+    },
+    {
+      "id": "hist-ch1-l2-asahajoga-q26",
+      "num": 26,
+      "question": "ଉତ୍କଳ ସ୍ଵରାଜ୍ୟ ଶିକ୍ଷା ପରିଷଦ କେଉଁଠାରେ ସ୍ଥାପିତ ହୋଇଥିଲା ?",
+      "options": [
+        "ଭଦ୍ରକ",
+        "ବାଲେଶ୍ଵର",
+        "କଟକ",
+        "ପୁରୀ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": true,
+      "verificationNote": "CORRECTED ANSWER KEY: PP Q47 wrongly gave (କ) ଭଦ୍ରକ. TB p.14 confirms Cuttack / କଟକ (ଗ)."
+    },
+    {
+      "id": "hist-ch1-l2-asahajoga-q27",
+      "num": 27,
+      "question": "ସ୍ଵରାଜ ଆଶ୍ରମ କେଉଁଠାରେ ପ୍ରତିଷ୍ଠା କରାଯାଇଥିଲା ?",
+      "options": [
+        "କଟକ",
+        "ବାଲେଶ୍ଵର",
+        "ପୁରୀ",
+        "ଜଗତସିଂହପୁର"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": true,
+      "verificationNote": "CORRECTED ANSWER KEY: PP Q48 wrongly gave (ଗ) ପୁରୀ. TB p.14 confirms Swaraj Ashram was established at Cuttack / କଟକ (କ) (and Alaka Ashram at Jagatsinghpur)."
+    },
+    {
+      "id": "hist-ch1-l2-asahajoga-q28",
+      "num": 28,
+      "question": "କଟକରେ “ସ୍ଵରାଜ୍ୟ ସେବକ ସଂଘ” କେଉଁମାନଙ୍କ ଦ୍ଵାରା ଗଠିତ ହୋଇଥିଲା ?",
+      "options": [
+        "ଶିକ୍ଷକ",
+        "କୃଷକ",
+        "ଛାତ୍ର",
+        "କଂଗ୍ରେସ କର୍ମୀ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": true,
+      "verificationNote": "CORRECTED ANSWER KEY: PP Q50 wrongly gave (କ) ଶିକ୍ଷକ. TB p.14 confirms Swarajya Sevak Sangha at Cuttack was formed by students / ଛାତ୍ର (ଗ)."
+    },
+    {
+      "id": "hist-ch1-l2-asahajoga-q29",
+      "num": 29,
+      "question": "କେଉଁଟି ଅସହଯୋଗ ଆନ୍ଦୋଳନ ସହିତ ସଂପୃକ୍ତ ନୁହେଁ ?",
+      "options": [
+        "ବିଦେଶୀ ଭାଷା ବର୍ଜନ",
+        "ସରକାରୀ ଶିକ୍ଷାନୁଷ୍ଠାନ ବର୍ଜନ",
+        "ନିର୍ବାଚନ ବର୍ଜନ",
+        "ଅସ୍ପୃଶ୍ୟତା ବର୍ଜନ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "Added from BSE Odisha TB p.16 Exercise Q4(ଖ) (missing in PP). TB p.11 lists boycotting elections & government schools and removing untouchability, not boycotting foreign language."
+    },
+    {
+      "id": "hist-ch1-l2-asahajoga-q30",
+      "num": 30,
+      "question": "କେଉଁଠାରେ କଂଗ୍ରେସ କାର୍ଯ୍ୟକାରିଣୀ କମିଟି ଅସହଯୋଗ ଆନ୍ଦୋଳନ ସ୍ଥଗିତ ଘୋଷଣା ଅନୁମୋଦନ କରିଥିଲା ?",
+      "options": [
+        "ଆଲ୍ଲାହାବାଦ",
+        "ବର୍ଦୌଳି",
+        "ଗୋରଖପୁର",
+        "ନାଗପୁର"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "Added from BSE Odisha TB p.16 Exercise Q4(ଗ) (missing in PP). Verified against TB p.12 (12 Feb 1922, Bardoli)."
+    },
+    {
+      "id": "hist-ch1-l2-asahajoga-q31",
+      "num": 31,
+      "question": "କେଉଁ ଅନୁଷ୍ଠାନ ‘ସ୍ଵରାଜ୍ୟ ସମାଚାର’ ପତ୍ରିକା ପ୍ରକାଶ କରୁଥିଲା ?",
+      "options": [
+        "ସ୍ଵରାଜ ଆଶ୍ରମ",
+        "ସ୍ଵରାଜ ସେବକ ସଂଘ",
+        "ସ୍ଵରାଜ ମନ୍ଦିର",
+        "ଉତ୍କଳ ସ୍ଵରାଜ୍ୟ ଶିକ୍ଷା ପରିଷଦ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "Added from BSE Odisha TB p.16 Exercise Q4(ଙ) (missing in PP). Verified against TB p.14 (Balasore Swaraj Mandir)."
+    }
+  ]
+}

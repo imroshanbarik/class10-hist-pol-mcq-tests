@@ -1,0 +1,538 @@
+{
+  "id": "hist-ch4-l4-shilpa",
+  "number": 19,
+  "chapterNum": 4,
+  "lessonNum": 4,
+  "titleOdia": "ଶିଳ୍ପର ବିକାଶ",
+  "titleEn": "Development of Industry",
+  "categoryKey": "history",
+  "categoryOdia": "ଇତିହାସ",
+  "chapterLabelOdia": "ଚତୁର୍ଥ ଅଧ୍ୟାୟ (ଚତୁର୍ଥ ପାଠ)",
+  "authorOdia": "ଚତୁର୍ଥ ଅଧ୍ୟାୟ (ଚତୁର୍ଥ ପାଠ) · PP p. 843–845 (PDF p-108–p-110); Textbook pp. 128–134",
+  "sheetTab": "History - Development of Industry",
+  "chapterPath": "chapters/hist-ch4-l4-shilpa/",
+  "chapterUrl": "https://imroshanbarik.github.io/class10-hist-pol-mcq-tests/chapters/hist-ch4-l4-shilpa/",
+  "timerMinutes": 30,
+  "youtubeVideoId": "",
+  "youtubeUrl": "https://www.youtube.com/@roshanbarik",
+  "youtubeTitle": "ଶିଳ୍ପର ବିକାଶ (Development of Industry) — 30 Verified MCQs",
+  "questionCount": 30,
+  "stats": {
+    "fixedFromSource": 2,
+    "answerChangedFromSource": 0,
+    "answerFilledFromTextbook": 1,
+    "authoredFromTextbook": 0
+  },
+  "questions": [
+    {
+      "id": "hist-ch4-l4-shilpa-q1",
+      "num": 1,
+      "question": "ବିଂଶ ଶତାବ୍ଦୀର ପ୍ରଥମାର୍ଦ୍ଧରେ ଓଡ଼ିଶାରେ ଶିଳ୍ପାୟନ ସମ୍ଭବ ନ ହେବାର କାରଣ କ’ଣ ?",
+      "options": [
+        "ଉଦ୍ୟୋଗପତିଙ୍କ ଅଭାବ",
+        "ପୁଞ୍ଜିର ଅଭାବ",
+        "ଉଭୟ ‘କ’ ଏବଂ ‘ଖ’",
+        "ଉପରୋକ୍ତ ମଧ୍ୟରୁ କୌଣସିଟି ନୁହେଁ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 128."
+    },
+    {
+      "id": "hist-ch4-l4-shilpa-q2",
+      "num": 2,
+      "question": "ସ୍ୱାଧୀନତା ପ୍ରାପ୍ତି ବେଳକୁ କିଏ ଓଡ଼ିଶାର ମୁଖ୍ୟମନ୍ତ୍ରୀ ଥିଲେ ?",
+      "options": [
+        "କୃଷ୍ଣଚନ୍ଦ୍ର ଗଜପତି",
+        "ହରେକୃଷ୍ଣ ମହତାବ",
+        "ନବକୃଷ୍ଣ ଚୌଧୁରୀ",
+        "ନନ୍ଦିନୀ ଶତପଥୀ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 128 (Dr. Harekrushna Mahatab, Premier/CM 1946–50)."
+    },
+    {
+      "id": "hist-ch4-l4-shilpa-q3",
+      "num": 3,
+      "question": "ରେଳରାସ୍ତା ସମନ୍ୱୟ ବ୍ୟବସ୍ଥା ପାଇଁ ୧୯୪୯-୫୦ ଆର୍ଥିକ ବର୍ଷରେ କେତେ ପରିମାଣର ଅର୍ଥ ବ୍ୟବସ୍ଥା କରାଗଲା ?",
+      "options": [
+        "୧୦ ଲକ୍ଷ",
+        "୧୫ ଲକ୍ଷ",
+        "୨୦ ଲକ୍ଷ",
+        "୨୫ ଲକ୍ଷ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 128 (approx Rs 10 lakh)."
+    },
+    {
+      "id": "hist-ch4-l4-shilpa-q4",
+      "num": 4,
+      "question": "ଶକ୍ତି ଯୋଗାଣ ପାଇଁ ଦୁଇଟି ତାପଜ ବିଦ୍ୟୁତ୍ କେନ୍ଦ୍ର କେଉଁଠାରେ ପ୍ରତିଷ୍ଠା ହୋଇଥିଲା ?",
+      "options": [
+        "ପାରାଦ୍ୱୀପ ଓ ଅନୁଗୁଳ",
+        "ଚୌଦ୍ୱାର ଓ ବ୍ରହ୍ମପୁର",
+        "ଚିପିଲିମା ଓ ଭୁବନେଶ୍ୱର",
+        "ପଞ୍ଚପଲ୍ଲୀ ଓ ଜଗତପୁର"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 128 (Choudwar and Berhampur)."
+    },
+    {
+      "id": "hist-ch4-l4-shilpa-q5",
+      "num": 5,
+      "question": "ନିମ୍ନୋକ୍ତ ମଧ୍ୟରୁ କେଉଁଟି ଶିଳ୍ପ ଭିତ୍ତିଭୂମି ବିକାଶ ପାଇଁ ମହତାବଙ୍କ ମନ୍ତ୍ରିମଣ୍ଡଳ ନେଇଥିବା ପଦକ୍ଷେପ ନୁହେଁ ?",
+      "options": [
+        "ଶିଳ୍ପ ବିଭାଗର ପୁନର୍ଗଠନ",
+        "ବୈଷୟିକ ଶିକ୍ଷାର ପ୍ରସାର",
+        "ଶିଳ୍ପ ଋଣ ପ୍ରଦାନ",
+        "ଶିଳ୍ପ ସମବାୟ ସଂଘ ଗଠନ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 128."
+    },
+    {
+      "id": "hist-ch4-l4-shilpa-q6",
+      "num": 6,
+      "question": "କେଉଁ କମ୍ପାନୀ ରାଜଗାଙ୍ଗପୁରଠାରେ ସିମେଣ୍ଟ କାରଖାନା ସ୍ଥାପନା କରିଥିଲା ?",
+      "options": [
+        "ଇଣ୍ଡିଆ ସିମେଣ୍ଟସ",
+        "ଡାଲମିଆ",
+        "ଅଲଟ୍ରାଟେକ୍",
+        "ବିର୍ଲା"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 129 (Dalmia / OCL India Ltd)."
+    },
+    {
+      "id": "hist-ch4-l4-shilpa-q7",
+      "num": 7,
+      "question": "ଓଡ଼ିଶା ସରକାର ଡାଲମିଆ କମ୍ପାନୀକୁ ରାଜଗାଙ୍ଗପୁରଠାରେ ସିମେଣ୍ଟ କାରଖାନା କରିବା ନିମିତ୍ତ ସୁଯୋଗ ଦେଲେ କାହିଁକି ?",
+      "options": [
+        "ଶିଳ୍ପର ବିକାଶ ପାଇଁ",
+        "ତାପଜ ବିଦ୍ୟୁତ୍ କେନ୍ଦ୍ର ପାଇଁ",
+        "ଓଡ଼ିଶାରେ ସିମେଣ୍ଟ ବ୍ୟବସାୟ କରିବା ପାଇଁ",
+        "ହୀରାକୁଦ ନଦୀବନ୍ଧର ଚାହିଦା ମେଣ୍ଟାଇବା ପାଇଁ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 129 (to meet Hirakud Dam's cement demand)."
+    },
+    {
+      "id": "hist-ch4-l4-shilpa-q8",
+      "num": 8,
+      "question": "୧୯୮୪-୮୫ ମସିହା ବେଳକୁ କେତେ ଶ୍ରମିକ ଓଡ଼ିଶାର କଳକାରଖାନାରେ କାର୍ଯ୍ୟରତ ଥିଲେ ?",
+      "options": [
+        "୨,୧୦,୦୦୦",
+        "୩,୧୫,୦୦୦",
+        "୩,୯୦,୦୦୦",
+        "୪,୦୦,୦୦୦"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 129 (3,90,000 workers)."
+    },
+    {
+      "id": "hist-ch4-l4-shilpa-q9",
+      "num": 9,
+      "question": "କେବେ ପାରାଦ୍ୱୀପକୁ ରେଳଲାଇନ୍ ଦ୍ଵାରା ସଂଯୁକ୍ତ କରାଗଲା ?",
+      "options": [
+        "୧୯୭୫",
+        "୧୯୮୦",
+        "୧୯୮୨",
+        "୧୯୮୪"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 130 (1975). Note: PP answer key also prints an orphan duplicate '୧୭.(କ)'."
+    },
+    {
+      "id": "hist-ch4-l4-shilpa-q10",
+      "num": 10,
+      "question": "ରାଉରକେଲାର ଇସ୍ପାତ କାରଖାନା କାହା ଦ୍ଵାରା କାର୍ଯ୍ୟକ୍ଷମ ହୋଇଛି ?",
+      "options": [
+        "ରାଜ୍ୟ ଖଣିଜ ବୋର୍ଡ଼",
+        "ଭାରତୀୟ ଇସ୍ପାତ କର୍ତ୍ତୃପକ୍ଷ",
+        "ରାଜ୍ୟ ଖଣି ନିଗମ",
+        "କେନ୍ଦ୍ରୀୟ ଇସ୍ପାତ ବୋର୍ଡ଼"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 130 (SAIL — Steel Authority of India Ltd)."
+    },
+    {
+      "id": "hist-ch4-l4-shilpa-q11",
+      "num": 11,
+      "question": "ପଞ୍ଚପତିମାଳି ବକ୍ସାଇଟ୍ ଖଣି କେଉଁ ଜିଲ୍ଲାରେ ଅବସ୍ଥିତ ?",
+      "options": [
+        "ଅନୁଗୁଳ",
+        "ସୁନ୍ଦରଗଡ଼",
+        "ଯାଜପୁର",
+        "କୋରାପୁଟ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 130 (Koraput district)."
+    },
+    {
+      "id": "hist-ch4-l4-shilpa-q12",
+      "num": 12,
+      "question": "ଓଡ଼ିଶାରେ ପ୍ରତିଷ୍ଠିତ ଆଲୁମିନିୟମ କମ୍ପାନୀର ନାମ କ’ଣ ?",
+      "options": [
+        "ଜାତୀୟ ଆଲୁମିନିୟମ କମ୍ପାନୀ",
+        "କେନ୍ଦ୍ର ଆଲୁମିନିୟମ କମ୍ପାନୀ",
+        "ଆଞ୍ଚଳିକ ଆଲୁମିନିୟମ ଲିମିଟେଡ଼୍",
+        "ରାଜ୍ୟ ଆଲୁମିନିୟମ କମ୍ପାନୀ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 130 (NALCO — National Aluminium Company)."
+    },
+    {
+      "id": "hist-ch4-l4-shilpa-q13",
+      "num": 13,
+      "question": "କେଉଁଠାରେ ଆଲୁମିନିୟମ କମ୍ପାନୀ ନାହିଁ ?",
+      "options": [
+        "ଦାମନଯୋଡ଼ି",
+        "ଅନୁଗୁଳ",
+        "ହୀରାକୁଦ",
+        "କୌଣସିଟି ନୁହେଁ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 130 (aluminium plants are at Damanjodi, Angul, and Hirakud)."
+    },
+    {
+      "id": "hist-ch4-l4-shilpa-q14",
+      "num": 14,
+      "question": "କିଏ ତାଳଚେରଠାରେ ସାର କାରଖାନା ପ୍ରତିଷ୍ଠା କରିଥିଲେ ?",
+      "options": [
+        "କେନ୍ଦ୍ର ସରକାର",
+        "ରାଜ୍ୟ ସରକାର",
+        "ଭାରତୀୟ ସାର ନିଗମ",
+        "କେନ୍ଦ୍ର ସାର ନିଗମ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 130 (Fertilizer Corporation of India, 1971)."
+    },
+    {
+      "id": "hist-ch4-l4-shilpa-q15",
+      "num": 15,
+      "question": "ପାରାଦ୍ୱୀପ ସ୍ଥିତ ସାର କାରଖାନାର ନାମ କ’ଣ ?",
+      "options": [
+        "ପାରାଦ୍ୱୀପ ଫସଫେଟସ୍ ଲିମିଟେଡ଼୍",
+        "ରାଜ୍ୟ ଫସଫେଟ୍ କମ୍ପାନୀ",
+        "ପାରାଦ୍ୱୀପ ସାର କାରଖାନା",
+        "ଆଞ୍ଚଳିକ ସାର ନିଗମ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 130 (PPL, 1981)."
+    },
+    {
+      "id": "hist-ch4-l4-shilpa-q16",
+      "num": 16,
+      "question": "ଓଡ଼ିଶାର କେଉଁ ସ୍ଥାନରେ ମିଗ୍ ବିମାନର ଇଞ୍ଜିନ୍ ତିଆରି କାରଖାନା ପ୍ରତିଷ୍ଠିତ ହୋଇଛି ?",
+      "options": [
+        "ଚିପିଲିମା",
+        "ଭୋଗରାଇ",
+        "ରେଢ଼ାଖୋଲ",
+        "ସୁନାବେଡ଼ା"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 130 (HAL Sunabeda, Koraput)."
+    },
+    {
+      "id": "hist-ch4-l4-shilpa-q17",
+      "num": 17,
+      "question": "କାହା ସହଯୋଗରେ ସୁନାବେଡ଼ା ସ୍ଥିତ ମିଗ୍ ବିମାନର ଇଞ୍ଜିନ୍ ତିଆରି କାରଖାନା ପ୍ରତିଷ୍ଠିତ ହୋଇଛି ?",
+      "options": [
+        "ଇଂଲଣ୍ଡ",
+        "ରୁଷ୍",
+        "ଇରାନ୍",
+        "ଆମେରିକା"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 130 (Soviet Russia / USSR)."
+    },
+    {
+      "id": "hist-ch4-l4-shilpa-q18",
+      "num": 18,
+      "question": "ଛତ୍ରପୁରଠାରେ ଏକ ବିରଳ ମୃତ୍ତିକା କାରଖାନା କେବେ ପ୍ରତିଷ୍ଠିତ ହେଲା ?",
+      "options": [
+        "୧୯୭୬",
+        "୧୯୭୮",
+        "୧୯୮୦",
+        "୧୯୮୧"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 130 (1978, Indian Rare Earths / Atomic Energy Commission, Chhatrapur, Ganjam)."
+    },
+    {
+      "id": "hist-ch4-l4-shilpa-q19",
+      "num": 19,
+      "question": "ଭାରତୀୟ ଆଣବିକ ଶକ୍ତି ଆୟୋଗ କେଉଁ ସ୍ଥାନରେ ଏକ ଭାରୀ ଜଳ ପ୍ରକଳ୍ପ ପ୍ରତିଷ୍ଠା କରିଛି ?",
+      "options": [
+        "ତାଳଚେର",
+        "ଅନୁଗୁଳ",
+        "ଚୌଦ୍ୱାର",
+        "ଦାମନଯୋଡ଼ି"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 130 (Heavy Water Plant, Talcher)."
+    },
+    {
+      "id": "hist-ch4-l4-shilpa-q20",
+      "num": 20,
+      "question": "ଜୟଶ୍ରୀ ରସାୟନ କାରଖାନା କେଉଁ ନଦୀ କୂଳରେ ଅବସ୍ଥିତ ?",
+      "options": [
+        "ମହାନଦୀ",
+        "ବ୍ରାହ୍ମଣୀ",
+        "ଋଷିକୂଲ୍ୟା",
+        "ନର୍ମଦା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 130 (Rushikulya river bank, Ganjam)."
+    },
+    {
+      "id": "hist-ch4-l4-shilpa-q21",
+      "num": 21,
+      "question": "ଯାଜପୁର ରୋଡ଼ଠାରେ କେଉଁ କାରଖାନା ଅଛି ?",
+      "options": [
+        "ଫେରୋ ମାଙ୍ଗାନିଜ୍",
+        "ଲୁହାପଥର",
+        "ଫେରୋ ଆଲଏଜ୍",
+        "କାଗଜ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP ANSWER KEY MISSING Q40 (jumped from 37 to 41). Verified against BSE textbook p. 130: 'କେନ୍ଦୁଝର ଜିଲ୍ଲାର ଯୋଡ଼ା ଓ ଯାଜପୁର ଜିଲ୍ଲାର ଯାଜପୁର ରୋଡ଼ଠାରେ ଫେରୋ ମାଙ୍ଗାନିଜ୍ କାରଖାନା' (Ferro Manganese plant)."
+    },
+    {
+      "id": "hist-ch4-l4-shilpa-q22",
+      "num": 22,
+      "question": "କେଉଁଠାରେ ସିମେଣ୍ଟ କାରଖାନା ଅଛି ?",
+      "options": [
+        "ରାଜଗାଙ୍ଗପୁର",
+        "ବରଗଡ଼",
+        "ଉଭୟ ‘କ’ ଓ ‘ଖ’",
+        "କୌଣସିଟି ନୁହେଁ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 130 (both Rajgangpur and Bargarh)."
+    },
+    {
+      "id": "hist-ch4-l4-shilpa-q23",
+      "num": 23,
+      "question": "କଳିଙ୍ଗନଗରଠାରେ ଇସ୍ପାତ୍ କାରଖାନା ସ୍ଥାପନ କରିଥିବା କମ୍ପାନୀର ନାମ କ’ଣ ?",
+      "options": [
+        "ଜାତୀୟ ଆଲୁମିନିୟମ କମ୍ପାନୀ",
+        "ବେଦାନ୍ତ ଆଲୁମିନା ଲିମିଟେଡ଼୍",
+        "ନୀଳାଚଳ ଇସ୍ପାତ୍ ନିଗମ",
+        "ରାଜ୍ୟ ଖଣି ନିଗମ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Normalized scrambled option order in PP p. 845 where (ଗ) appeared before (ଖ); answer remains 'ଗ' (Neelachal Ispat Nigam). Verified against BSE textbook p. 130."
+    },
+    {
+      "id": "hist-ch4-l4-shilpa-q24",
+      "num": 24,
+      "question": "ଓଡ଼ିଶାର ପ୍ରଥମ ଲୁଗା କାରଖାନା କେଉଁଠାରେ ପ୍ରତିଷ୍ଠା କରାଗଲା ?",
+      "options": [
+        "ସୁରଟ",
+        "ଚୌଦ୍ୱାର",
+        "ସମ୍ବଲପୁର",
+        "ବଲାଙ୍ଗୀର"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 130 (Orissa Textile Mill, Choudwar, 1949)."
+    },
+    {
+      "id": "hist-ch4-l4-shilpa-q25",
+      "num": 25,
+      "question": "ଓଡ଼ିଶାର ପ୍ରଥମ ଚିନି କଳ କେଉଁଠାରେ ଅବସ୍ଥିତ ?",
+      "options": [
+        "ଲାଞ୍ଜିଗଡ଼",
+        "ଆସ୍କା",
+        "କଟକ",
+        "ଗୋବିନ୍ଦପୁର"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 131 (Aska sugar mill)."
+    },
+    {
+      "id": "hist-ch4-l4-shilpa-q26",
+      "num": 26,
+      "question": "କେଉଁଠାରେ ବକ୍ସାଇଟର ସନ୍ଧାନ ମିଳିବା ପରେ ଓଡ଼ିଶାରେ ଦୁଇଟି ଆଲୁମିନିୟମ ପ୍ରକଳ୍ପ ପ୍ରତିଷ୍ଠିତ ହେଲା ?",
+      "options": [
+        "ଛତ୍ରପୁର",
+        "ତାଳଚେର",
+        "ପଞ୍ଚପତିମାଳି",
+        "ଥେରୁଭାଲି"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 130 (Panchpatmali bauxite mines -> Damanjodi & Angul NALCO plants)."
+    },
+    {
+      "id": "hist-ch4-l4-shilpa-q27",
+      "num": 27,
+      "question": "ପାରାଦ୍ୱୀପ ସ୍ଥିତ ବୃହତ୍ ଲୌହ ଇସ୍ପାତ୍ କାରଖାନା କେଉଁ କମ୍ପାନୀ ସହାୟତାରେ କରାଯିବାକୁ ପ୍ରସ୍ତାବ ଥିଲା ?",
+      "options": [
+        "ପୋସ୍କୋ",
+        "ବେଦାନ୍ତ",
+        "ଜିନ୍ଦଲ",
+        "ଭୂଷଣ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 131 (POSCO MoU signed in 2005 for Paradip steel plant; note that historically POSCO later withdrew from the project in 2017)."
+    },
+    {
+      "id": "hist-ch4-l4-shilpa-q28",
+      "num": 28,
+      "question": "କେନ୍ଦୁଝର ଓ ଅନୁଗୁଳଠାରେ ହେବାକୁ ଥିବା ଲୌହ ପ୍ରକଳ୍ପ କେଉଁ କମ୍ପାନୀ ସହାୟତାରେ କରାଯିବ ?",
+      "options": [
+        "ବେଦାନ୍ତ",
+        "ଟାଟା ଷ୍ଟିଲ",
+        "ପୋସ୍କୋ",
+        "ଜିନ୍ଦଲ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 132 (Jindal Steel & Power)."
+    },
+    {
+      "id": "hist-ch4-l4-shilpa-q29",
+      "num": 29,
+      "question": "୨୦୦୭ରେ ଓଡ଼ିଶାର ନୂତନ ଶିଳ୍ପନୀତି କାହିଁକି ଘୋଷିତ ହେଲା ?",
+      "options": [
+        "ବିଦେଶୀ ପୁଞ୍ଜିନିବେଶକୁ ପ୍ରୋତ୍ସାହନ ଦେବାଲାଗି",
+        "କାରଖାନା ପ୍ରତିଷ୍ଠା କରିବା ଲାଗି",
+        "ନୂତନ ଶିଳ୍ପପତିମାନଙ୍କୁ ପ୍ରୋତ୍ସାହନ ଦେବାଲାଗି",
+        "ଉପରୋକ୍ତ ମଧ୍ୟରୁ କୌଣସିଟି ନୁହେଁ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 132 (Industrial Policy Resolution 2007)."
+    },
+    {
+      "id": "hist-ch4-l4-shilpa-q30",
+      "num": 30,
+      "question": "ଓଡ଼ିଶାର କେଉଁ ସ୍ଥାନଗୁଡ଼ିକୁ ନାଭିକେନ୍ଦ୍ର କରି ଶିଳ୍ପାଞ୍ଚଳମାନ ଗଢ଼ିଉଠିଛି ?",
+      "options": [
+        "ଝାରସୁଗୁଡ଼ା, ଅନୁଗୁଳ, କଳିଙ୍ଗନଗର, ପାରାଦ୍ୱୀପ",
+        "ପାରାଦ୍ୱୀପ, ଅନୁଗୁଳ, ସୁନ୍ଦରଗଡ଼, କଳାହାଣ୍ଡି",
+        "ସୁନ୍ଦରଗଡ଼, ଅନୁଗୁଳ, କଳିଙ୍ଗନଗର, କଳାହାଣ୍ଡି",
+        "ଅନୁଗୁଳ, କଳାହାଣ୍ଡି, ପାରାଦ୍ୱୀପ, ଝାରସୁଗୁଡ଼ା"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 132."
+    }
+  ]
+}

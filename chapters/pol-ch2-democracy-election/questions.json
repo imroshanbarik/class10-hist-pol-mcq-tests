@@ -1,0 +1,640 @@
+{
+  "id": "pol-ch2-democracy-election",
+  "number": 22,
+  "chapterNum": 2,
+  "lessonNum": null,
+  "titleOdia": "ଭାରତରେ ଗଣତନ୍ତ୍ର — ନିର୍ବାଚନ ପ୍ରକ୍ରିୟା ଓ ନିର୍ବାଚନ ଆୟୋଗ",
+  "titleEn": "Democracy in India — Election Process & EC",
+  "categoryKey": "political-science",
+  "categoryOdia": "ରାଜନୀତି ବିଜ୍ଞାନ",
+  "chapterLabelOdia": "ଦ୍ୱିତୀୟ ଅଧ୍ୟାୟ",
+  "authorOdia": "ଦ୍ୱିତୀୟ ଅଧ୍ୟାୟ · PP 796–798",
+  "sheetTab": "PolSci - Democracy in India  Election Process & EC",
+  "chapterPath": "chapters/pol-ch2-democracy-election/",
+  "chapterUrl": "https://imroshanbarik.github.io/class10-hist-pol-mcq-tests/chapters/pol-ch2-democracy-election/",
+  "timerMinutes": 36,
+  "youtubeVideoId": "",
+  "youtubeUrl": "https://www.youtube.com/@roshanbarik",
+  "youtubeTitle": "ଭାରତରେ ଗଣତନ୍ତ୍ର — ନିର୍ବାଚନ ପ୍ରକ୍ରିୟା ଓ ନିର୍ବାଚନ ଆୟୋଗ (Democracy in India — Election Process & EC) — 36 Verified MCQs",
+  "questionCount": 36,
+  "stats": {
+    "fixedFromSource": 3,
+    "answerChangedFromSource": 0,
+    "answerFilledFromTextbook": 7,
+    "authoredFromTextbook": 0
+  },
+  "questions": [
+    {
+      "id": "pol-ch2-democracy-election-q1",
+      "num": 1,
+      "question": "ନିର୍ବାଚନ କେତେ ପ୍ରକାରର ?",
+      "options": [
+        "୧",
+        "୨",
+        "୩",
+        "୪"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q2. Verified against TB p.151 (two types: Direct election / ପ୍ରତ୍ୟକ୍ଷ ନିର୍ବାଚନ and Indirect election / ପରୋକ୍ଷ ନିର୍ବାଚନ)."
+    },
+    {
+      "id": "pol-ch2-democracy-election-q2",
+      "num": 2,
+      "question": "ରାଷ୍ଟ୍ରପତିଙ୍କୁ ନିର୍ବାଚିତ କରୁଥିବା ନିର୍ବାଚକମଣ୍ଡଳୀ କେଉଁମାନଙ୍କୁ ନେଇ ଗଠିତ ?",
+      "options": [
+        "ସଂସଦର ଉଭୟ ସଦନର ନିର୍ବାଚିତ ସଦସ୍ୟ",
+        "ସଂସଦର ଉଭୟ ଗୃହ ଓ ବିଧାନସଭାଗୁଡ଼ିକର ନିର୍ବାଚିତ ସଦସ୍ୟ",
+        "କେବଳ ଲୋକସଭାର ନିର୍ବାଚିତ ସଦସ୍ୟ",
+        "ଲୋକସଭା ଓ ବିଧାନସଭାର ନିର୍ବାଚିତ ସଦସ୍ୟ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q4. Verified against TB p.152 and Art 54 (elected MPs of both Houses of Parliament and elected MLAs of State Legislative Assemblies, including NCT of Delhi and Puducherry)."
+    },
+    {
+      "id": "pol-ch2-democracy-election-q3",
+      "num": 3,
+      "question": "ଉପରାଷ୍ଟ୍ରପତିଙ୍କୁ କେଉଁମାନେ ନିର୍ବାଚିତ କରନ୍ତି ?",
+      "options": [
+        "କେବଳ ଲୋକସଭାର ସଦସ୍ୟମାନେ",
+        "କେବଳ ରାଜ୍ୟସଭାର ସଦସ୍ୟମାନେ",
+        "ଉଭୟ ଲୋକସଭା ଓ ରାଜ୍ୟସଭାର ସାଂସଦମାନେ",
+        "କେବଳ ରାଜ୍ୟ ବିଧାନସଭାଗୁଡ଼ିକର ସଦସ୍ୟମାନେ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q6. Verified against TB p.152 and Art 66 (both elected and nominated members of both Houses of Parliament)."
+    },
+    {
+      "id": "pol-ch2-democracy-election-q4",
+      "num": 4,
+      "question": "ରାଜ୍ୟ ବିଧାନ ପରିଷଦର କେତେ ସଦସ୍ୟ ରାଜ୍ୟ ବିଧାନସଭା ଦ୍ୱାରା ନିର୍ବାଚିତ ହୋଇଥାନ୍ତି ?",
+      "options": [
+        "ଏକ ତୃତୀୟାଂଶ",
+        "ଦୁଇ ତୃତୀୟାଂଶ",
+        "ଏକ ଚତୁର୍ଥାଂଶ",
+        "ଦୁଇ ଚତୁର୍ଥାଂଶ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q7. Verified against TB p.152 and Art 171(3)(d) (1/3rd elected by MLAs of the State Legislative Assembly)."
+    },
+    {
+      "id": "pol-ch2-democracy-election-q5",
+      "num": 5,
+      "question": "ନିମ୍ନୋକ୍ତ ମଧ୍ୟରୁ କିଏ ପରୋକ୍ଷ ନିର୍ବାଚନ ମାଧ୍ୟମରେ ନିର୍ବାଚିତ ହୁଅନ୍ତି ?",
+      "options": [
+        "ଲୋକସଭାର ସଦସ୍ୟ",
+        "ରାଜ୍ୟ ବିଧାନସଭାର ସଦସ୍ୟମାନେ",
+        "ଗ୍ରାମାଞ୍ଚଳ ସ୍ୱାୟତ୍ତ ଶାସନ ସଂସ୍ଥାର ସଦସ୍ୟମାନେ",
+        "ରାଜ୍ୟସଭାର ସଦସ୍ୟମାନେ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q10. Verified against TB p.152 and Art 80 (Rajya Sabha members are indirectly elected by elected MLAs)."
+    },
+    {
+      "id": "pol-ch2-democracy-election-q6",
+      "num": 6,
+      "question": "କାହା ଆଦେଶ ବଳରେ ମତଦାତାଙ୍କ ନାମ ତାଲିକାରେ ସଂଶୋଧନ କରାଯାଏ ?",
+      "options": [
+        "ନିର୍ବାଚନ ଆୟୋଗ",
+        "ରାଷ୍ଟ୍ରପତି",
+        "ପ୍ରଧାନମନ୍ତ୍ରୀ",
+        "ଉପରାଷ୍ଟ୍ରପତି"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q12. Verified against TB p.153 (Election Commission of India revises electoral rolls under Art 324)."
+    },
+    {
+      "id": "pol-ch2-democracy-election-q7",
+      "num": 7,
+      "question": "ସମ୍ବିଧାନର କେଉଁ ଧାରାରେ ଅନୁସୂଚିତ ଜାତି ଓ ଜନଜାତିମାନଙ୍କ ପାଇଁ ଲୋକସଭାରେ ଆସନ ସଂରକ୍ଷଣ ବ୍ୟବସ୍ଥା ରହିଛି ?",
+      "options": [
+        "୩୩୦",
+        "୩୩୧",
+        "୩୩୨",
+        "୩୩୪"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q13. Verified against TB p.154 and Art 330 (Art 330 reserves SC/ST seats in Lok Sabha; Art 332 does so in State Legislative Assemblies)."
+    },
+    {
+      "id": "pol-ch2-democracy-election-q8",
+      "num": 8,
+      "question": "ବର୍ତ୍ତମାନ ଓଡ଼ିଶା ବିଧାନସଭାର ସଦସ୍ୟ ସଂଖ୍ୟା କେତେ ?",
+      "options": [
+        "୯୦",
+        "୧୪୫",
+        "୧୪୭",
+        "୧୫୦"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q16. Verified against TB p.154 (147 seats in Odisha Legislative Assembly; 24 SC and 33 ST reserved)."
+    },
+    {
+      "id": "pol-ch2-democracy-election-q9",
+      "num": 9,
+      "question": "ନିର୍ବାଚିତ ପ୍ରତିନିଧିଙ୍କୁ କିଏ ସ୍ୱୀକୃତି ପତ୍ର ପ୍ରଦାନ କରନ୍ତି ?",
+      "options": [
+        "ରାଷ୍ଟ୍ରପତି",
+        "ଉପରାଷ୍ଟ୍ରପତି",
+        "ରିଟର୍ଣ୍ଣିଂ ଅଫିସର",
+        "ପ୍ରଧାନମନ୍ତ୍ରୀ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q20. Verified against TB p.154 and p.163 (Returning Officer issues the certificate of election)."
+    },
+    {
+      "id": "pol-ch2-democracy-election-q10",
+      "num": 10,
+      "question": "ନିର୍ବାଚନ ସମ୍ବନ୍ଧୀୟ ସମସ୍ତ ବିବାଦର ସମାଧାନ ପାଇଁ କାହା ହାତରେ କ୍ଷମତା ଅର୍ପଣ କରାଯାଇଛି ?",
+      "options": [
+        "ନ୍ୟାୟାଳୟ",
+        "ଜିଲ୍ଲା ନ୍ୟାୟାଳୟ",
+        "ରାଜ୍ୟ ନ୍ୟାୟାଳୟ",
+        "ରାଜ୍ୟ ଉଚ୍ଚ ନ୍ୟାୟାଳୟ ଓ ଦେଶର ସର୍ବୋଚ୍ଚ ନ୍ୟାୟାଳୟ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q21. Verified against TB p.154 & p.161 (High Court hears election petitions first; Supreme Court hears appeals). Note: Disputes regarding President/Vice-President elections go directly to the Supreme Court under Art 71."
+    },
+    {
+      "id": "pol-ch2-democracy-election-q11",
+      "num": 11,
+      "question": "ବିଧାନସଭା ନିର୍ବାଚନରେ ରିଟର୍ଣ୍ଣିଂ ଅଫିସର ଭାବେ କିଏ କାର୍ଯ୍ୟ କରନ୍ତି ?",
+      "options": [
+        "ଜିଲ୍ଲାପାଳ",
+        "ଉପ-ଜିଲ୍ଲାପାଳ",
+        "ପ୍ରିଜାଇଡିଂ ଅଫିସର",
+        "ବ୍ଲକ ଉନ୍ନୟନ ଅଧିକାରୀ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q23. Fixed minor grammar 'ବିଧାନସଭାରେ' → 'ବିଧାନସଭା'. Verified against TB p.154 & p.160 (Sub-Collector acts as Returning Officer for Assembly constituencies; District Collector for Lok Sabha)."
+    },
+    {
+      "id": "pol-ch2-democracy-election-q12",
+      "num": 12,
+      "question": "ନିର୍ବାଚନରେ ମତଦାତାମାନଙ୍କ ପରିଚୟ କାହା ଦ୍ୱାରା ସାବ୍ୟସ୍ତ ହୋଇଥାଏ ?",
+      "options": [
+        "ପରିଚୟପତ୍ର",
+        "ପାସପୋର୍ଟ ଫଟୋ",
+        "ଆଧାର କାର୍ଡ",
+        "ରାସନକାର୍ଡ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q25. Verified against TB p.154 & p.162 (Electors Photo Identity Card / EPIC issued by the Election Commission). Note: ECI also permits specified alternative photo IDs when EPIC is unavailable."
+    },
+    {
+      "id": "pol-ch2-democracy-election-q13",
+      "num": 13,
+      "question": "ଭାରତରେ ଲୋକସଭା ତଥା ବିଧାନସଭା ଗୁଡ଼ିକର ନିର୍ବାଚନମଣ୍ଡଳୀର ସୀମା କିଏ ନିର୍ଦ୍ଧାରଣ କରନ୍ତି ?",
+      "options": [
+        "ତହସିଲଦାର",
+        "ବିଡିଓ",
+        "ଜିଲ୍ଲାପାଳ",
+        "ସୀମା ନିର୍ଦ୍ଧାରଣ ଆୟୋଗ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q26. Verified against TB p.155 (Delimitation Commission / ନିର୍ବାଚନ ମଣ୍ଡଳୀ ସୀମାନିର୍ଦ୍ଧାରଣ ଆୟୋଗ)."
+    },
+    {
+      "id": "pol-ch2-democracy-election-q14",
+      "num": 14,
+      "question": "କେଉଁ ପରିସ୍ଥିତିରେ ଜଣେ ପ୍ରାର୍ଥୀ ନିଜର ଅମାନତ ରାଶି ହରାନ୍ତି ?",
+      "options": [
+        "ସିଦ୍ଧ ମତର ଏକ ତୃତୀୟାଂଶ ଭୋଟ ନ ମିଳିଲେ",
+        "ସିଦ୍ଧ ମତର ଏକ ଦ୍ୱିତୀୟାଂଶ ଭୋଟ ନ ମିଳିଲେ",
+        "ସିଦ୍ଧ ମତର ଏକ ଚତୁର୍ଥାଂଶ ଭୋଟ ନ ମିଳିଲେ",
+        "ସିଦ୍ଧ ମତର ଏକ ଷଷ୍ଠାଂଶ ଭୋଟ ନ ମିଳିଲେ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q29. Verified against TB p.160 (a candidate forfeits the security deposit if failing to secure at least 1/6th of total valid votes polled)."
+    },
+    {
+      "id": "pol-ch2-democracy-election-q15",
+      "num": 15,
+      "question": "ଦୁଇଟି ମତଦାନ କେନ୍ଦ୍ର ମଧ୍ୟରେ ଦୂରତା କେତେ ଥାଏ ?",
+      "options": [
+        "ଦୁଇ କିଲୋମିଟରରୁ ଅଧିକ",
+        "ତିନି କିଲୋମିଟରରୁ କମ୍",
+        "ଏକ କିଲୋମିଟରରୁ କମ୍",
+        "ଶହେ ମିଟରରୁ କମ୍"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q31. Verified against TB p.162 (TB states: 'ଦୁଇଟି ମତଦାନ କେନ୍ଦ୍ର ମଧ୍ୟରେ ଦୂରତା ପ୍ରାୟ ଏକ କିଲୋମିଟରରୁ କମ୍ ଥାଏ'). Note: ECI norm specifies voters generally should not travel more than 2 km to a polling station."
+    },
+    {
+      "id": "pol-ch2-democracy-election-q16",
+      "num": 16,
+      "question": "ପ୍ରତ୍ୟେକ ନିର୍ବାଚନ କେନ୍ଦ୍ରରେ ନିର୍ବାଚନ ପରିଚାଳନା ଦାୟିତ୍ୱ କାହା ହାତରେ ଦିଆଯାଇଥାଏ ?",
+      "options": [
+        "ଜଣେ ପ୍ରିଜାଇଡିଂ ଅଫିସର ଏବଂ ଏକାଧିକ ପୋଲିଂ ଅଫିସର",
+        "ପୋଲିଂ ଅଫିସର",
+        "ପାଞ୍ଚ ଜଣ ପୋଲିଂ ଅଫିସର",
+        "ତିନି ଜଣ ପ୍ରିଜାଇଡିଂ ଅଫିସର"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q33. Verified against TB p.162 (one Presiding Officer and multiple Polling Officers at each polling station)."
+    },
+    {
+      "id": "pol-ch2-democracy-election-q17",
+      "num": 17,
+      "question": "ରାଜ୍ୟ ନିର୍ବାଚନ ଆୟୋଗ କେଉଁ କେଉଁ ନିର୍ବାଚନ ପରିଚାଳନା କରନ୍ତି ?",
+      "options": [
+        "ଲୋକସଭା ଓ ରାଜ୍ୟସଭା ନିର୍ବାଚନ",
+        "ପଞ୍ଚାୟତିରାଜ ଅନୁଷ୍ଠାନ ତଥା ପୌରସଂସ୍ଥା ନିର୍ବାଚନ",
+        "ଜିଲ୍ଲା ପରିଷଦ, ସରପଞ୍ଚ, ସମିତି ସଭ୍ୟ ନିର୍ବାଚନ",
+        "ଲୋକସଭାର ସଦସ୍ୟ ଓ ବିଧାନସଭାର ସଦସ୍ୟ ନିର୍ବାଚନ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q37. Verified against TB p.165–166 and Arts 243K & 243ZA (State Election Commission conducts both Panchayati Raj and Urban Local Body/Municipal elections)."
+    },
+    {
+      "id": "pol-ch2-democracy-election-q18",
+      "num": 18,
+      "question": "ଭାରତରେ ଲୋକସଭା ତଥା ବିଧାନସଭା ନିର୍ବାଚନର ନିର୍ଦ୍ଦିଷ୍ଟ ତାରିଖ ଓ ଦିନ ଘୋଷଣା କରିବା ଦାୟିତ୍ୱ କାହାକୁ ଦିଆଯାଇଛି ?",
+      "options": [
+        "ନିର୍ବାଚନ ଆୟୋଗ",
+        "ଉପଜିଲ୍ଲାପାଳ",
+        "ରାଜ୍ୟପାଳ",
+        "ରାଷ୍ଟ୍ରପତି"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q39. Verified against TB p.159 & p.165 (Election Commission of India announces dates and schedules)."
+    },
+    {
+      "id": "pol-ch2-democracy-election-q19",
+      "num": 19,
+      "question": "ଓଡ଼ିଶା ମନ୍ତ୍ରୀମଣ୍ଡଳ କାହା ନିକଟରେ ସାମୂହିକ ଭାବେ ଉତ୍ତରଦାୟୀ ଅଟେ ?",
+      "options": [
+        "ବିଧାନ ପରିଷଦ",
+        "ବିଧାନସଭା",
+        "ରାଜ୍ୟସଭା",
+        "ଲୋକସଭା"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q40. Verified against TB p.150 and Art 164(2) (Council of Ministers of a State is collectively responsible to the Legislative Assembly)."
+    },
+    {
+      "id": "pol-ch2-democracy-election-q20",
+      "num": 20,
+      "question": "ବିଧାନସଭା ନିର୍ବାଚନରେ କିଏ ରିଟର୍ଣ୍ଣିଂ ଅଫିସର ଭାବେ କାର୍ଯ୍ୟ କରନ୍ତି ?",
+      "options": [
+        "ଜିଲ୍ଲାପାଳ",
+        "ଉପଜିଲ୍ଲାପାଳ",
+        "ବିଡିଓ",
+        "ନିର୍ବାଚନ ଆୟୋଗ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q44 (near-duplicate of PP Q23). Verified against TB p.154 & p.160 (Sub-Collector / ଉପଜିଲ୍ଲାପାଳ)."
+    },
+    {
+      "id": "pol-ch2-democracy-election-q21",
+      "num": 21,
+      "question": "ବିଧାନସଭା ପ୍ରାର୍ଥୀମାନେ କାହା ନିକଟରେ ନାମାଙ୍କନପତ୍ର ଦାଖଲ କରନ୍ତି ?",
+      "options": [
+        "ଉପଜିଲ୍ଲାପାଳ",
+        "ଜିଲ୍ଲାପାଳ",
+        "ନିର୍ବାଚନ ଆୟୋଗ",
+        "ବିଡିଓ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q46. Verified against TB p.160 (candidates file nomination papers before the Returning Officer, who is the Sub-Collector for Assembly constituencies)."
+    },
+    {
+      "id": "pol-ch2-democracy-election-q22",
+      "num": 22,
+      "question": "ନିର୍ବାଚନ ଆୟୋଗର ସଦସ୍ୟମାନଙ୍କୁ କିଏ ନିଯୁକ୍ତି ଦିଅନ୍ତି ?",
+      "options": [
+        "ରାଷ୍ଟ୍ରପତି",
+        "ଉପରାଷ୍ଟ୍ରପତି",
+        "ସୁପ୍ରିମକୋର୍ଟର ମୁଖ୍ୟ ବିଚାରପତି",
+        "ପ୍ରଧାନମନ୍ତ୍ରୀ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q52. Verified against TB p.164 and Art 324(2) (President appoints the Chief Election Commissioner and Election Commissioners)."
+    },
+    {
+      "id": "pol-ch2-democracy-election-q23",
+      "num": 23,
+      "question": "ମତଦାତାମାନଙ୍କୁ ‘ଫଟୋ ପରିଚୟପତ୍ର’ କିଏ ପ୍ରଦାନ କରନ୍ତି ?",
+      "options": [
+        "ଜିଲ୍ଲାପାଳ",
+        "ଉପଜିଲ୍ଲାପାଳ",
+        "ନିର୍ବାଚନ ଆୟୋଗ",
+        "ପ୍ରଧାନମନ୍ତ୍ରୀ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q54. Verified against TB p.154 & p.165 (Election Commission of India issues EPIC)."
+    },
+    {
+      "id": "pol-ch2-democracy-election-q24",
+      "num": 24,
+      "question": "ରାଜ୍ୟ ନିର୍ବାଚନ ଆୟୁକ୍ତ କାହା ଦ୍ୱାରା ନିଯୁକ୍ତି ହୁଅନ୍ତି ?",
+      "options": [
+        "ରାଜ୍ୟପାଳ",
+        "ରାଷ୍ଟ୍ରପତି",
+        "ଜିଲ୍ଲାପାଳ",
+        "ହାଇକୋର୍ଟର ମୁଖ୍ୟ ବିଚାରପତି"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q58. Verified against TB p.166 and Art 243K(1) (State Election Commissioner is appointed by the Governor)."
+    },
+    {
+      "id": "pol-ch2-democracy-election-q25",
+      "num": 25,
+      "question": "ନାମାଙ୍କନ ପତ୍ରଗୁଡ଼ିକ କିଏ ଯାଞ୍ଚ କରନ୍ତି ?",
+      "options": [
+        "ରାଷ୍ଟ୍ରପତି",
+        "ପ୍ରଧାନମନ୍ତ୍ରୀ",
+        "ନିର୍ବାଚନ ଆୟୋଗ",
+        "ରିଟର୍ଣ୍ଣିଂ ଅଫିସର"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q61. Verified against TB p.160 (Returning Officer scrutinizes nomination papers)."
+    },
+    {
+      "id": "pol-ch2-democracy-election-q26",
+      "num": 26,
+      "question": "ପ୍ରାର୍ଥୀମାନଙ୍କୁ ନିର୍ବାଚନ ସଂକେତ କିଏ ପ୍ରଦାନ କରନ୍ତି ?",
+      "options": [
+        "ନିର୍ବାଚନ ଆୟୋଗ",
+        "ରିଟର୍ଣ୍ଣିଂ ଅଫିସର",
+        "ରାଷ୍ଟ୍ରପତି",
+        "ପ୍ରଧାନମନ୍ତ୍ରୀ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q64. Verified against TB p.161 & p.165 (Election Commission allots election symbols)."
+    },
+    {
+      "id": "pol-ch2-democracy-election-q27",
+      "num": 27,
+      "question": "ନିର୍ବାଚନ ଆୟୋଗ କାହା ନିର୍ଦ୍ଦେଶକ୍ରମେ ଲୋକସଭା ନିର୍ବାଚନ ପାଇଁ ନିର୍ଦ୍ଦିଷ୍ଟ ଦିନ ଓ ତାରିଖ ଘୋଷଣା କରିଥାନ୍ତି ?",
+      "options": [
+        "ରାଷ୍ଟ୍ରପତି",
+        "ଉପରାଷ୍ଟ୍ରପତି",
+        "ପ୍ରଧାନମନ୍ତ୍ରୀ",
+        "ସର୍ବୋଚ୍ଚ ନ୍ୟାୟାଳୟର ମୁଖ୍ୟ ବିଚାରପତି"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q65. Verified against TB p.158–159 (President issues notification for Lok Sabha general elections; EC announces schedule)."
+    },
+    {
+      "id": "pol-ch2-democracy-election-q28",
+      "num": 28,
+      "question": "ଦଶପଲ୍ଲା ବିଧାନସଭା ନିର୍ବାଚନମଣ୍ଡଳୀ କେଉଁ ଜିଲ୍ଲାରେ ଅବସ୍ଥିତ ?",
+      "options": [
+        "ଖୋର୍ଦ୍ଧା",
+        "ଗଞ୍ଜାମ",
+        "ଗଜପତି",
+        "ନୟାଗଡ଼"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q66 wrongly printed 'ସଂସଦୀୟ' (Parliamentary) instead of 'ବିଧାନସଭା' (Assembly); fixed. Verified against TB p.158 (Daspalla SC Assembly constituency #121 is in Nayagarh district)."
+    },
+    {
+      "id": "pol-ch2-democracy-election-q29",
+      "num": 29,
+      "question": "ବିଜୟୀ ପ୍ରାର୍ଥୀଙ୍କୁ କିଏ ସାର୍ଟିଫିକେଟ୍ ପ୍ରଦାନ କରନ୍ତି ?",
+      "options": [
+        "ନିର୍ବାଚନ ଆୟୋଗ",
+        "ରାଜ୍ୟ ନିର୍ବାଚନ ଆୟୋଗ",
+        "ରିଟର୍ଣ୍ଣିଂ ଅଫିସର",
+        "ପ୍ରଧାନମନ୍ତ୍ରୀ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q68. Verified against TB p.163 (Returning Officer issues election certificate to the winning candidate)."
+    },
+    {
+      "id": "pol-ch2-democracy-election-q30",
+      "num": 30,
+      "question": "ରାଜ୍ୟ ବିଧାନସଭା ନିର୍ବାଚନ ନିମନ୍ତେ କାହା ଆଦେଶକ୍ରମେ ନିର୍ବାଚନ ଆୟୋଗ ନିର୍ବାଚନର ନିର୍ଦ୍ଦିଷ୍ଟ ତାରିଖ ଓ ଦିନ ଘୋଷଣା କରନ୍ତି ?",
+      "options": [
+        "ରାଷ୍ଟ୍ରପତି",
+        "ରାଜ୍ୟପାଳ",
+        "ରିଟର୍ଣ୍ଣିଂ ଅଫିସର",
+        "ମୁଖ୍ୟମନ୍ତ୍ରୀ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q69 (answer omitted from PP Answer Sheet on p.798). Independently verified against TB p.159 ('ରାଜ୍ୟ ବିଧାନସଭା କ୍ଷେତ୍ରରେ ରାଜ୍ୟପାଳଙ୍କ ଆଦେଶମତେ ନିର୍ଦ୍ଦିଷ୍ଟ ତାରିଖ ଓ ଦିନ ଘୋଷଣା କରାଯାଏ')."
+    },
+    {
+      "id": "pol-ch2-democracy-election-q31",
+      "num": 31,
+      "question": "ଓଡ଼ିଶାର କେଉଁ ଜିଲ୍ଲାରେ ଗୋଟିଏ ମାତ୍ର ବିଧାନସଭା ନିର୍ବାଚନ ମଣ୍ଡଳୀ ରହିଛି ?",
+      "options": [
+        "କଳାହାଣ୍ଡି",
+        "ଅନୁଗୁଳ",
+        "ଦେବଗଡ଼",
+        "ନୂଆପଡ଼ା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q72 (answer omitted from PP Answer Sheet on p.798). Independently verified against TB p.156 (Deogarh district has only 1 Assembly constituency: #19 Deogarh)."
+    },
+    {
+      "id": "pol-ch2-democracy-election-q32",
+      "num": 32,
+      "question": "ରାଜ୍ୟ ବିଧାନ ମଣ୍ଡଳର ସଦସ୍ୟ ପଦ ପାଇଁ ନିର୍ବାଚନ ପରିଚାଳନା ଦାୟିତ୍ୱ କାହା ଉପରେ ନ୍ୟସ୍ତ କରାଯାଇଛି ?",
+      "options": [
+        "ରାଷ୍ଟ୍ରପତି",
+        "ପ୍ରଧାନମନ୍ତ୍ରୀ",
+        "ନିର୍ବାଚନ ଆୟୋଗ",
+        "ରାଜ୍ୟ ନିର୍ବାଚନ ଆୟୋଗ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q81 (answer omitted from PP Answer Sheet on p.798). Independently verified against TB p.154 and Art 324 (Election Commission of India conducts Parliament and State Legislature elections, NOT State EC)."
+    },
+    {
+      "id": "pol-ch2-democracy-election-q33",
+      "num": 33,
+      "question": "ରିଟର୍ଣ୍ଣିଂ ଅଫିସରମାନଙ୍କୁ କିଏ ନିଯୁକ୍ତି କରନ୍ତି ?",
+      "options": [
+        "ନିର୍ବାଚନ ଆୟୋଗ",
+        "ରାଷ୍ଟ୍ରପତି",
+        "ଉପରାଷ୍ଟ୍ରପତି",
+        "ପ୍ରଧାନମନ୍ତ୍ରୀ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q83 (answer omitted from PP Answer Sheet on p.798). Independently verified against TB p.160 and Sec 21 of the Representation of the People Act, 1951 (Election Commission appoints/designates ROs)."
+    },
+    {
+      "id": "pol-ch2-democracy-election-q34",
+      "num": 34,
+      "question": "ପ୍ରତିଦ୍ୱନ୍ଦ୍ୱିତା କରୁଥିବା ବ୍ୟକ୍ତିଙ୍କର ନିର୍ବାଚନ ସଂପର୍କିତ ବ୍ୟୟର ସର୍ବାଧିକ ସୀମା କିଏ ନିର୍ଦ୍ଧାରିତ କରିଥାନ୍ତି ?",
+      "options": [
+        "ରାଷ୍ଟ୍ରପତି",
+        "ଉପରାଷ୍ଟ୍ରପତି",
+        "ନିର୍ବାଚନ ଆୟୋଗ",
+        "ରିଟର୍ଣ୍ଣିଂ ଅଫିସର"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q84 (answer omitted from PP Answer Sheet on p.798). Verified against TB p.165(ଦ) which states EC sets the expenditure ceiling. Legal nuance: formally notified by the Central Government under Rule 90 of the Conduct of Elections Rules, 1961 on the recommendation of ECI. Spelling fixed: 'ପ୍ରତିଦ୍ୱନ୍ଦିତା' → 'ପ୍ରତିଦ୍ୱନ୍ଦ୍ୱିତା'."
+    },
+    {
+      "id": "pol-ch2-democracy-election-q35",
+      "num": 35,
+      "question": "ସମ୍ବିଧାନର .................. ତମ ସଂଶୋଧନ ଆଇନ୍ ଅନୁସାରେ ଗ୍ରାମାଞ୍ଚଳ ସ୍ୱାୟତ୍ତ ଶାସନ ସଂସ୍ଥା ପାଇଁ ନିର୍ବାଚନ ପରିଚାଳନା କାର୍ଯ୍ୟ ରାଜ୍ୟ ନିର୍ବାଚନ ଆୟୋଗଙ୍କ ନ୍ୟସ୍ତ ହୋଇଛି ।",
+      "options": [
+        "୭୨ ତମ",
+        "୭୩ ତମ",
+        "୭୪ ତମ",
+        "୭୫ ତମ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q85 (answer omitted from PP Answer Sheet on p.798). Independently verified against TB p.165 and 73rd Constitutional Amendment Act, 1992 (Art 243K)."
+    },
+    {
+      "id": "pol-ch2-democracy-election-q36",
+      "num": 36,
+      "question": "ସମ୍ବିଧାନର .................. ତମ ସଂଶୋଧନ ଆଇନ୍ ଅନୁସାରେ ସହରାଞ୍ଚଳ ସ୍ୱାୟତ୍ତ ଶାସନ ସଂସ୍ଥା ପାଇଁ ନିର୍ବାଚନ ପରିଚାଳନା କାର୍ଯ୍ୟ ରାଜ୍ୟ ନିର୍ବାଚନ ଆୟୋଗ ଉପରେ ନ୍ୟସ୍ତ ହୋଇଛି ।",
+      "options": [
+        "୭୨ ତମ",
+        "୭୩ ତମ",
+        "୭୪ ତମ",
+        "୭୫ ତମ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q86 (answer omitted from PP Answer Sheet on p.798). Independently verified against TB p.166 and 74th Constitutional Amendment Act, 1992 (Art 243ZA)."
+    }
+  ]
+}

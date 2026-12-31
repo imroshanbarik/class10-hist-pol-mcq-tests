@@ -1,0 +1,436 @@
+{
+  "id": "pol-ch1-state-reorg",
+  "number": 21,
+  "chapterNum": 1,
+  "lessonNum": null,
+  "titleOdia": "ଭାରତରେ ସ୍ୱାଧୀନତା ପରବର୍ତ୍ତୀ ରାଜ୍ୟ ପୁନର୍ଗଠନ",
+  "titleEn": "Post-Independence State Reorganisation",
+  "categoryKey": "political-science",
+  "categoryOdia": "ରାଜନୀତି ବିଜ୍ଞାନ",
+  "chapterLabelOdia": "ପ୍ରଥମ ଅଧ୍ୟାୟ",
+  "authorOdia": "ପ୍ରଥମ ଅଧ୍ୟାୟ · PP 791–793",
+  "sheetTab": "PolSci - Post-Independence State Reorganisation",
+  "chapterPath": "chapters/pol-ch1-state-reorg/",
+  "chapterUrl": "https://imroshanbarik.github.io/class10-hist-pol-mcq-tests/chapters/pol-ch1-state-reorg/",
+  "timerMinutes": 24,
+  "youtubeVideoId": "",
+  "youtubeUrl": "https://www.youtube.com/@roshanbarik",
+  "youtubeTitle": "ଭାରତରେ ସ୍ୱାଧୀନତା ପରବର୍ତ୍ତୀ ରାଜ୍ୟ ପୁନର୍ଗଠନ (Post-Independence State Reorganisation) — 24 Verified MCQs",
+  "questionCount": 24,
+  "stats": {
+    "fixedFromSource": 5,
+    "answerChangedFromSource": 1,
+    "answerFilledFromTextbook": 0,
+    "authoredFromTextbook": 0
+  },
+  "questions": [
+    {
+      "id": "pol-ch1-state-reorg-q1",
+      "num": 1,
+      "question": "ପଣ୍ଡିଚେରୀର ଶାସନ ମୁଖ୍ୟ କିଏ ?",
+      "options": [
+        "ପ୍ରଧାନମନ୍ତ୍ରୀ",
+        "ରାଷ୍ଟ୍ରପତି",
+        "ରାଜ୍ୟପାଳ",
+        "ଉପରାଜ୍ୟପାଳ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q1 had duplicate option label '(ଖ)' for 'ପ୍ରଧାନମନ୍ତ୍ରୀ'; fixed to 'କ'. Verified against TB p.144 (ଉପରାଜ୍ୟପାଳ / Lieutenant Governor appointed by President)."
+    },
+    {
+      "id": "pol-ch1-state-reorg-q2",
+      "num": 2,
+      "question": "ଚତୁର୍ଦ୍ଦଶ ସମ୍ବିଧାନ ସଂଶୋଧନ ଆଇନ କେବେ ପ୍ରଣୀତ ହୋଇଥିଲା ?",
+      "options": [
+        "୧୯୬୧",
+        "୧୯୬୨",
+        "୧୯୬୩",
+        "୧୯୬୫"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q2. Verified against TB p.143–145 (14th Constitutional Amendment Act, 1962, establishing Puducherry as a UT with legislature)."
+    },
+    {
+      "id": "pol-ch1-state-reorg-q3",
+      "num": 3,
+      "question": "ଦିଲ୍ଲୀର ଶାସନ ମୁଖ୍ୟଙ୍କୁ କ’ଣ କୁହାଯାଏ ?",
+      "options": [
+        "ମୁଖ୍ୟମନ୍ତ୍ରୀ",
+        "ପ୍ରଧାନମନ୍ତ୍ରୀ",
+        "ରାଜ୍ୟପାଳ",
+        "ଉପରାଜ୍ୟପାଳ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q4. Verified against TB p.144 and Art 239AA (Lieutenant Governor is the constitutional/executive administrator of NCT of Delhi)."
+    },
+    {
+      "id": "pol-ch1-state-reorg-q4",
+      "num": 4,
+      "question": "କେଉଁ ମସିହା ପରଠାରୁ ଦିଲ୍ଲୀ ପାଇଁ ଗୋଟିଏ ବିଧାନସଭା ଓ ଗୋଟିଏ ମନ୍ତ୍ରିପରିଷଦର ବ୍ୟବସ୍ଥା କରାଯାଇଛି ?",
+      "options": [
+        "୧୯୯୦",
+        "୧୯୯୧",
+        "୧୯୯୨",
+        "୧୯୯୩"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q6. Verified against TB p.144 (୧୯୯୩ ମସିହା ପରଠାରୁ ଦିଲ୍ଲୀ ପାଇଁ ବିଧାନସଭା ଓ ମନ୍ତ୍ରିପରିଷଦ; first assembly formed Dec 1993). Note: TB p.144 prints 69th Amendment effective date as '1 Feb 1991' — factually it received assent in Dec 1991 and came into force on 1 Feb 1992."
+    },
+    {
+      "id": "pol-ch1-state-reorg-q5",
+      "num": 5,
+      "question": "ଦିଲ୍ଲୀର ଉପରାଜ୍ୟପାଳ କାହାଦ୍ୱାରା ନିଯୁକ୍ତ ହୁଅନ୍ତି ?",
+      "options": [
+        "ରାଷ୍ଟ୍ରପତି",
+        "ଉପରାଷ୍ଟ୍ରପତି",
+        "ପ୍ରଧାନମନ୍ତ୍ରୀ",
+        "ସୁପ୍ରିମକୋର୍ଟର ମୁଖ୍ୟ ବିଚାରପତି"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q7. Verified against TB p.144 and Art 239 (appointed by the President of India)."
+    },
+    {
+      "id": "pol-ch1-state-reorg-q6",
+      "num": 6,
+      "question": "ନିମ୍ନୋକ୍ତ କେଉଁ ଅଞ୍ଚଳଟି ଫରାସୀ ଅଧିକୃତ ନଥିଲା ?",
+      "options": [
+        "ଗୋଆ",
+        "ପଣ୍ଡିଚେରୀ",
+        "କରିକଲ",
+        "ମାହେ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q8. Verified against TB p.144 (Goa was Portuguese-ruled, not French; Puducherry, Karaikal, Mahe and Yanam were French)."
+    },
+    {
+      "id": "pol-ch1-state-reorg-q7",
+      "num": 7,
+      "question": "ଫରାସୀ ଓ ପର୍ତ୍ତୁଗାଲ ଅଧିକୃତ ଅଞ୍ଚଳଗୁଡ଼ିକ କେବେ କେନ୍ଦ୍ରଶାସିତ ଅଞ୍ଚଳର ମାନ୍ୟତା ପାଇଲେ ?",
+      "options": [
+        "୧୯୬୦",
+        "୧୯୬୧",
+        "୧୯୬୨",
+        "୧୯୬୩"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q10 had dropped glyph '‘ରାସୀ' for 'ଫରାସୀ'; fixed. Verified against TB p.144 (1962 via 12th and 14th Constitutional Amendment Acts). Note: Dadra & Nagar Haveli became a UT in 1961 via the 10th Amendment."
+    },
+    {
+      "id": "pol-ch1-state-reorg-q8",
+      "num": 8,
+      "question": "ନିମ୍ନୋକ୍ତ କିଏ “କ” ଶ୍ରେଣୀଭୁକ୍ତ ରାଜ୍ୟର ଶାସନମୁଖ୍ୟ ଥିଲେ ?",
+      "options": [
+        "ରାଷ୍ଟ୍ରପତି",
+        "ରାଜ୍ୟପାଳ",
+        "ପ୍ରଧାନମନ୍ତ୍ରୀ",
+        "ମୁଖ୍ୟମନ୍ତ୍ରୀ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q13. Verified against TB p.144 (Part A states were headed by a Governor appointed by the President)."
+    },
+    {
+      "id": "pol-ch1-state-reorg-q9",
+      "num": 9,
+      "question": "ଜାମ୍ମୁ ଓ କାଶ୍ମୀର କେଉଁ ଶ୍ରେଣୀଭୁକ୍ତ ରାଜ୍ୟ ଥିଲା ?",
+      "options": [
+        "କ",
+        "ଖ",
+        "ଗ",
+        "ଘ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q16. Verified against TB p.144–145 (Jammu & Kashmir was a Part B / 'ଖ' state under the 1950 Constitution). Note: TB p.144–145 lists only 5 Part B states, though historically there were 8 (later 9 including Hyderabad, J&K, Madhya Bharat, Mysore, PEPSU, Rajasthan, Saurashtra, Travancore-Cochin; Vindhya Pradesh initially B moved to C)."
+    },
+    {
+      "id": "pol-ch1-state-reorg-q10",
+      "num": 10,
+      "question": "ଭାଷାଭିତ୍ତିକ ପ୍ରଦେଶ ଆୟୋଗ କେଉଁ ମସିହାରେ ଗଠିତ ହୋଇଥିଲା ?",
+      "options": [
+        "୧୯୪୭",
+        "୧୯୪୮",
+        "୧୯୪୯",
+        "୧୯୫୦"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q18. Verified against TB p.145 (Dhar Commission in June 1948 and JVP Committee in Dec 1948)."
+    },
+    {
+      "id": "pol-ch1-state-reorg-q11",
+      "num": 11,
+      "question": "୧୯୫୨ ମସିହାରେ ସ୍ୱତନ୍ତ୍ର ତେଲୁଗୁ ରାଜ୍ୟ ଦାବି କରି ଅନଶନରେ ବସିଥିବା ବେଳେ କାହାର ମୃତ୍ୟୁ ଘଟିଥିଲା ?",
+      "options": [
+        "ପଟ୍ଟାଭି ସୀତାରାମାୟା",
+        "ପୋଟ୍ଟି ଶ୍ରୀରାମୁଲୁ",
+        "ସର୍ଦ୍ଦାର ବଲ୍ଲଭଭାଇ ପଟେଲ",
+        "ହୃଦୟନାଥ କୁଞ୍ଜରୁ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q20. Verified against TB p.145 (Potti Sriramulu died on 15 Dec 1952 after a 56-day fast)."
+    },
+    {
+      "id": "pol-ch1-state-reorg-q12",
+      "num": 12,
+      "question": "କିଏ “ରାଜ୍ୟ ପୁନର୍ଗଠନ ଆୟୋଗ”ର ସଦସ୍ୟ ନଥିଲେ ?",
+      "options": [
+        "ସର୍ଦ୍ଦାର ବଲ୍ଲଭଭାଇ ପଟେଲ",
+        "ନ୍ୟାୟମୂର୍ତ୍ତି ଫଜଲ ଅଲ୍ଲୀ",
+        "ସର୍ଦ୍ଦାର କେ.ଏମ. ପାନିକର",
+        "ହୃଦୟନାଥ କୁଞ୍ଜରୁ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q23. Verified against TB p.145 (States Reorganisation Commission formed Dec 1953 had Fazl Ali, K.M. Panikkar, and H.N. Kunzru; Sardar Patel had passed away in Dec 1950)."
+    },
+    {
+      "id": "pol-ch1-state-reorg-q13",
+      "num": 13,
+      "question": "କେବେ ସିକିମ ଏକ ପୂର୍ଣ୍ଣାଙ୍ଗ ରାଜ୍ୟର ମାନ୍ୟତା ପାଇଲା ?",
+      "options": [
+        "୧୯୭୪",
+        "୧୯୭୫",
+        "୧୯୭୬",
+        "୧୯୭୭"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q27. Verified against TB p.146 (35th Amendment 1974 made Sikkim an associate state; 36th Amendment 1975 made it a full-fledged state on 16 May 1975)."
+    },
+    {
+      "id": "pol-ch1-state-reorg-q14",
+      "num": 14,
+      "question": "ସଂସଦ ସମ୍ବିଧାନର କେଉଁ ଧାରା ଅନୁସାରେ କୌଣସି ରାଜ୍ୟର ନାମ ପରିବର୍ତ୍ତନ କରିପାରିବ ?",
+      "options": [
+        "ଧାରା ୨",
+        "ଧାରା ୩",
+        "ଧାରା ୪",
+        "ଧାରା ୫"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q29. Verified against TB p.146 and Article 3 of the Constitution of India (formation of new states and alteration of areas, boundaries or names of existing states)."
+    },
+    {
+      "id": "pol-ch1-state-reorg-q15",
+      "num": 15,
+      "question": "କେଉଁ ରାଜ୍ୟକୁ ବିଭାଜିତ କରାଯାଇ ମହାରାଷ୍ଟ୍ର ଓ ଗୁଜୁରାଟ ରାଜ୍ୟ ଦ୍ୱୟ ଗଠିତ ହେଲା ?",
+      "options": [
+        "ମାଡ୍ରାସ",
+        "ପଞ୍ଜାବ",
+        "ଆସାମ୍",
+        "ବମ୍ବେ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q31 printed 'ରାଷ୍ଟ୍ର ଦ୍ୱୟ' for 'ରାଜ୍ୟ ଦ୍ୱୟ'; fixed wording. Verified against TB p.147 (Bombay Reorganisation Act, 1960 split Bombay State into Maharashtra and Gujarat on 1 May 1960)."
+    },
+    {
+      "id": "pol-ch1-state-reorg-q16",
+      "num": 16,
+      "question": "କେଉଁ ରାଜ୍ୟ ବିଭାଜିତ ହେବାଦ୍ୱାରା ହରିୟାଣା ଜନ୍ମଲାଭ କରିଛି ?",
+      "options": [
+        "ପଞ୍ଜାବ",
+        "ହିମାଚଳ ପ୍ରଦେଶ",
+        "ମହାରାଷ୍ଟ୍ର",
+        "ଆସାମ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q33. Verified against TB p.147 (Punjab Reorganisation Act, 1966; effective 1 Nov 1966)."
+    },
+    {
+      "id": "pol-ch1-state-reorg-q17",
+      "num": 17,
+      "question": "ଆସାମ ପୁନର୍ଗଠନ (୧୯୬୯) ଯୋଗୁ କେଉଁ ଉପରାଜ୍ୟ ସୃଷ୍ଟି ହେଲା ?",
+      "options": [
+        "ମେଘାଳୟ",
+        "ମଣିପୁର",
+        "ମିଜୋରାମ",
+        "ହିମାଚଳ ପ୍ରଦେଶ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q35. Verified against TB p.147 (Assam Reorganisation (Meghalaya) Act, 1969 created Meghalaya as an autonomous state/sub-state; granted full statehood in 1972)."
+    },
+    {
+      "id": "pol-ch1-state-reorg-q18",
+      "num": 18,
+      "question": "ମିଜୋରାମ୍ କେବେ କେନ୍ଦ୍ରଶାସିତ ଅଞ୍ଚଳର ମାନ୍ୟତା ପାଇଲା ?",
+      "options": [
+        "୧୯୬୬",
+        "୧୯୭୦",
+        "୧୯୭୧",
+        "୧୯୭୨"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q39. Verified against TB p.147 (୧୯୭୧ ମସିହାରେ କେନ୍ଦ୍ର ଶାସିତ ଅଞ୍ଚଳର ମାନ୍ୟତା ପାଇଥିବା ମିଜୋରାମ). Factual nuance: North-Eastern Areas (Reorganisation) Act was enacted in Dec 1971 and came into effect on 21 Jan 1972 (full statehood in 1987)."
+    },
+    {
+      "id": "pol-ch1-state-reorg-q19",
+      "num": 19,
+      "question": "୨୦୦୦ ମସିହା ନଭେମ୍ବର ୯ ତାରିଖରେ କେଉଁ ନୂତନ ରାଜ୍ୟ ସୃଷ୍ଟି ହେଲା ?",
+      "options": [
+        "ଝାଡ଼ଖଣ୍ଡ",
+        "ଛତିଶଗଡ଼",
+        "ଉତ୍ତରାଖଣ୍ଡ",
+        "ବିହାର"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q44. Verified against TB p.147 (Chhattisgarh 1 Nov 2000, Uttarakhand/Uttaranchal 9 Nov 2000, Jharkhand 15 Nov 2000)."
+    },
+    {
+      "id": "pol-ch1-state-reorg-q20",
+      "num": 20,
+      "question": "ଲାଦାଖ କେନ୍ଦ୍ରଶାସିତ ଅଞ୍ଚଳ କେବେ ଗଠିତ ହୋଇଛି ?",
+      "options": [
+        "୨୦୧୮ ଅକ୍ଟୋବର ୩୧",
+        "୨୦୧୮ ସେପ୍ଟେମ୍ବର ୨୧",
+        "୨୦୧୯ ଅକ୍ଟୋବର ୩୧",
+        "୨୦୧୯ ସେପ୍ଟେମ୍ବର ୨୧"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q46. Verified against TB p.148 (Jammu & Kashmir Reorganisation Act, 2019 came into effect on 31 Oct 2019 creating UTs of J&K and Ladakh)."
+    },
+    {
+      "id": "pol-ch1-state-reorg-q21",
+      "num": 21,
+      "question": "ବର୍ତ୍ତମାନ ଆମ ଦେଶରେ କେନ୍ଦ୍ରଶାସିତ ଅଞ୍ଚଳ ସଂଖ୍ୟା କେତେ ?",
+      "options": [
+        "୬",
+        "୭",
+        "୮",
+        "୯"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": true,
+      "verificationNote": "OUTDATED SOURCE/TEXTBOOK FIGURE FIXED: PP Q48 and the 2019 edition of TB p.143/148 give '୯' (9 UTs, after J&K and Ladakh split on 31 Oct 2019). However, on 26 Jan 2020, Dadra & Nagar Haveli and Daman & Diu were merged into a single UT. Therefore, India currently has 28 states and 8 Union Territories ('୮')."
+    },
+    {
+      "id": "pol-ch1-state-reorg-q22",
+      "num": 22,
+      "question": "କେବେ ‘ମହୀଶୂର’ ରାଜ୍ୟ ନାମ ପରିବର୍ତ୍ତିତ ହୋଇ “କର୍ଣ୍ଣାଟକ” ହୋଇଛି ?",
+      "options": [
+        "୧୯୭୦",
+        "୧୯୭୧",
+        "୧୯୭୨",
+        "୧୯୭୩"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q50. Verified against TB p.148 (Mysore State (Alteration of Name) Act, 1973; effective 1 Nov 1973)."
+    },
+    {
+      "id": "pol-ch1-state-reorg-q23",
+      "num": 23,
+      "question": "କେବେ ମାଡ୍ରାସର ନାମ ପରିବର୍ତ୍ତିତ ହୋଇ ତାମିଲନାଡ଼ୁ ହୋଇଛି ?",
+      "options": [
+        "୧୯୬୫",
+        "୧୯୬୬",
+        "୧୯୬୭",
+        "୧୯୬୮"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q53. Verified against TB p.148 (୧୯୬୮ ମସିହାରେ ମାଡ୍ରାସ ରାଜ୍ୟ (ନାମ ପରିବର୍ତ୍ତନ) ଆଇନ ବଳରେ). Factual nuance: Madras State (Alteration of Name) Act was passed in 1968 and came into effect on 14 Jan 1969."
+    },
+    {
+      "id": "pol-ch1-state-reorg-q24",
+      "num": 24,
+      "question": "କେଉଁ ରାଜ୍ୟରୁ କିଛି ଅଞ୍ଚଳକୁ ଅଲଗା କରାଯାଇ ଛତିଶଗଡ଼ ରାଜ୍ୟ ଗଠିତ ହୋଇଛି ?",
+      "options": [
+        "ବିହାର",
+        "ଉତ୍ତରପ୍ରଦେଶ",
+        "ମଧ୍ୟପ୍ରଦେଶ",
+        "ଓଡ଼ିଶା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q54 had typo 'ମ୍ପ୍ରଦେଶ' for 'ମଧ୍ୟପ୍ରଦେଶ'; fixed. Verified against TB p.147 (Madhya Pradesh Reorganisation Act, 2000; effective 1 Nov 2000)."
+    }
+  ]
+}

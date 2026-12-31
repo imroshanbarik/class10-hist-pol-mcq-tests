@@ -1,0 +1,623 @@
+{
+  "id": "hist-ch2-l3-odia-andolana-1936",
+  "number": 9,
+  "chapterNum": 2,
+  "lessonNum": 3,
+  "titleOdia": "୧୯୩୬ ମସିହା ପର୍ଯ୍ୟନ୍ତ ଓଡ଼ିଆ ଆନ୍ଦୋଳନ ଓ ସ୍ୱତନ୍ତ୍ର ଓଡ଼ିଶା ପ୍ରଦେଶ ଗଠନ",
+  "titleEn": "Odia Movement up to 1936 and Formation of Separate Odisha Province",
+  "categoryKey": "history",
+  "categoryOdia": "ଇତିହାସ",
+  "chapterLabelOdia": "ଦ୍ଵିତୀୟ ଅଧ୍ୟାୟ (ତୃତୀୟ ପାଠ)",
+  "authorOdia": "ଦ୍ଵିତୀୟ ଅଧ୍ୟାୟ (ତୃତୀୟ ପାଠ) · PP 785-787 (p-050..p-052) | TB 60-69",
+  "sheetTab": "History - Odia Movement up to 1936 and Formation of Separate Odisha Province",
+  "chapterPath": "chapters/hist-ch2-l3-odia-andolana-1936/",
+  "chapterUrl": "https://imroshanbarik.github.io/class10-hist-pol-mcq-tests/chapters/hist-ch2-l3-odia-andolana-1936/",
+  "timerMinutes": 35,
+  "youtubeVideoId": "",
+  "youtubeUrl": "https://www.youtube.com/@roshanbarik",
+  "youtubeTitle": "୧୯୩୬ ମସିହା ପର୍ଯ୍ୟନ୍ତ ଓଡ଼ିଆ ଆନ୍ଦୋଳନ ଓ ସ୍ୱତନ୍ତ୍ର ଓଡ଼ିଶା ପ୍ରଦେଶ ଗଠନ (Odia Movement up to 1936 and Formation of Separate Odisha Province) — 35 Verified MCQs",
+  "questionCount": 35,
+  "stats": {
+    "fixedFromSource": 12,
+    "answerChangedFromSource": 4,
+    "answerFilledFromTextbook": 0,
+    "authoredFromTextbook": 8
+  },
+  "questions": [
+    {
+      "id": "hist-ch2-l3-odia-andolana-1936-q1",
+      "num": 1,
+      "question": "ଇଂରେଜମାନେ କେବେ ଗଞ୍ଜାମକୁ ଅଧିକାର କରିଥିଲେ ?",
+      "options": [
+        "୧୭୫୭",
+        "୧୭୬୫",
+        "୧୭୫୯",
+        "୧୮୦୩"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP #1, anskey: ଖ (୧୭୬୫). FIXED to ଗ (୧୭୫୯) per official BSE Odisha Textbook p.60: 'ଗଞ୍ଜାମ ଅଞ୍ଚଳ ୧୭୫୯ ମସିହାରେ ଇଂରେଜମାନେ ଅଧିକାର କରି ମାନ୍ଦ୍ରାସ ପ୍ରେସିଡେନ୍ସିରେ ମିଶାଇଥିଲେ।' (Note: historically the Northern Circars grant was finalized in 1765 under the Treaty of Allahabad, which PP's key reflects, but BSE Odisha Board exams strictly follow the textbook date ୧୭୫୯.)"
+    },
+    {
+      "id": "hist-ch2-l3-odia-andolana-1936-q2",
+      "num": 2,
+      "question": "ମେଦିନିପୁର କେଉଁ ପ୍ରେସିଡେନ୍ସି ସହ ମିଶି ଥିଲା ?",
+      "options": [
+        "ବଙ୍ଗ",
+        "ମାନ୍ଦ୍ରାସ",
+        "ବିହାର",
+        "ପାଟନା"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP #5, anskey: କ. Normalized 'ମେଦିନାପୁର' -> 'ମେଦିନିପୁର'. Verified against TB p.60: 'ଓଡ଼ିଆ ଭାଷାଭାଷୀ ଅଞ୍ଚଳ ମେଦିନିପୁର ବଙ୍ଗ ପ୍ରେସିଡେନ୍ସିରେ ମିଶିଥିଲା।'"
+    },
+    {
+      "id": "hist-ch2-l3-odia-andolana-1936-q3",
+      "num": 3,
+      "question": "ଓଡ଼ିଆ ଜାତୀୟତାର ଜନନୀ କାହାକୁ କୁହାଯାଏ ?",
+      "options": [
+        "ପାଇକ ବିଦ୍ରୋହ",
+        "ଓଡ଼ିଆ ଭାଷା ଆନ୍ଦୋଳନ",
+        "ସ୍ୱଦେଶୀ ଆନ୍ଦୋଳନ",
+        "ଉତ୍କଳ ସମ୍ମିଳନୀ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP #6, anskey: ଗ (ସ୍ୱଦେଶୀ ଆନ୍ଦୋଳନ) — WRONG! Fixed to ଖ (ଓଡ଼ିଆ ଭାଷା ଆନ୍ଦୋଳନ). Verified against TB p.60: 'ଓଡ଼ିଆ ଭାଷା ଆନ୍ଦୋଳନ ଓଡ଼ିଆ ଜାତୀୟତାର ଜନନୀ କହିଲେ ଅତ୍ୟୁକ୍ତି ହେବ ନାହିଁ।'"
+    },
+    {
+      "id": "hist-ch2-l3-odia-andolana-1936-q4",
+      "num": 4,
+      "question": "ବଙ୍ଗଳାର ରାଜେନ୍ଦ୍ର ଲାଲ ମିତ୍ର କେଉଁ ପ୍ରକାର ବ୍ୟକ୍ତି ଥିଲେ ?",
+      "options": [
+        "ଅର୍ଥନୈତିକ",
+        "ସମାଜସେବକ",
+        "ଐତିହାସିକ",
+        "ରାଜନୀତିଜ୍ଞ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP #9, anskey: ଗ. Fixed PP typo 'ତତୋ କେଉଁପ୍ରକାର ବ୍ୟକ୍ତି ?' -> 'କେଉଁ ପ୍ରକାର ବ୍ୟକ୍ତି ଥିଲେ ?'. Verified against TB p.60: 'ବଙ୍ଗର ବିଶିଷ୍ଟ ଐତିହାସିକ ରାଜେନ୍ଦ୍ର ଲାଲ ମିତ୍ର'।"
+    },
+    {
+      "id": "hist-ch2-l3-odia-andolana-1936-q5",
+      "num": 5,
+      "question": "ଗୋଲ୍ଡସବରୀ କେଉଁ ପ୍ରଦେଶର ଗଭର୍ଣ୍ଣର ଥିଲେ ?",
+      "options": [
+        "ବିହାର",
+        "ବଙ୍ଗ",
+        "ମାନ୍ଦ୍ରାସ",
+        "ଓଡ଼ିଶା"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP #11, anskey: ଘ. Fixed garbled PP question text ('ଗୋଲ୍ଡସବରୀ କେଉଁ ପ୍ରଦେଶରେ ଗଭର୍ଣ୍ଣର ସାର୍.ଏସ୍.ସି. ବୋଲି କେବେ ଓଡ଼ିଶା ପରିଭ୍ରମଣ ଆସିଥିଲେ ?') which fused two separate questions. Verified against TB p.60: 'ଓଡ଼ିଶା ଗଭର୍ଣ୍ଣର ଗୋଲ୍ଡସବରୀ'।"
+    },
+    {
+      "id": "hist-ch2-l3-odia-andolana-1936-q6",
+      "num": 6,
+      "question": "କିଏ ସମ୍ବଲପୁର କୋର୍ଟ କଚେରୀରେ ହିନ୍ଦୀ ଭାଷାର ପ୍ରଚଳନ କରିଥିଲେ ?",
+      "options": [
+        "ସାର୍ ଏସ୍.ସି. ବେଲି",
+        "ଲର୍ଡ ହାର୍ଡିଞ୍ଜ",
+        "ଲର୍ଡ ୱାଭେଲ",
+        "ସାର୍ ଆଣ୍ଡ୍ରୁ ଫ୍ରେଜର"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP #14, anskey: ଘ. Verified against TB p.60: '୧୮୯୫ ଜାନୁଆରୀ ୧୫ରେ କେନ୍ଦ୍ରୀୟ ପ୍ରଦେଶର ମୁଖ୍ୟ କମିଶନର ସାର୍ ଆଣ୍ଡ୍ରୁଫ୍ରେଜର ସମ୍ବଲପୁର କୋର୍ଟ କଚେରୀମାନଙ୍କରୁ ଓଡ଼ିଆ ଭାଷା ଉଚ୍ଛେଦ କରି ହିନ୍ଦୀ ଭାଷା ପ୍ରଚଳନ କରିଥିଲେ।'"
+    },
+    {
+      "id": "hist-ch2-l3-odia-andolana-1936-q7",
+      "num": 7,
+      "question": "ମଦନ ମୋହନ ମିଶ୍ର କେଉଁ ଅଞ୍ଚଳର ଭାଷା ଆନ୍ଦୋଳନର ନେତୃତ୍ୱ ନେଇଥିଲେ ?",
+      "options": [
+        "ବ୍ରହ୍ମପୁର",
+        "ସମ୍ବଲପୁର",
+        "କଟକ",
+        "ବାଲେଶ୍ୱର"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP #15, anskey: ଗ (କଟକ) — WRONG! Fixed to ଖ (ସମ୍ବଲପୁର). Verified against TB p.61: 'ସମ୍ବଲପୁର ଅଞ୍ଚଳରେ ଧରଣୀଧର ମିଶ୍ର, ମଦନ ମୋହନ ମିଶ୍ର, ବ୍ରଜମୋହନ ପଟ୍ଟନାୟକ ଓ ବଳଭଦ୍ର ସୂପକାର ପ୍ରଭୃତି ସଚେତନ ନାଗରିକମାନେ ଏହି ଓଡ଼ିଆ ଭାଷା ସୁରକ୍ଷା ଆନ୍ଦୋଳନର ନେତୃତ୍ୱ ନେଇଥିଲେ।'"
+    },
+    {
+      "id": "hist-ch2-l3-odia-andolana-1936-q8",
+      "num": 8,
+      "question": "କେଉଁ ବ୍ୟକ୍ତି ଲର୍ଡ କର୍ଜନଙ୍କୁ ପ୍ରଭାବିତ କରି ଓଡ଼ିଶା ଆଣିଥିଲେ ?",
+      "options": [
+        "ମଧୁସୂଦନ ଦାସ",
+        "ବଳଭଦ୍ର ସୂପକାର",
+        "ଗୋପବନ୍ଧୁ ଦାସ",
+        "କୃଷ୍ଣଚନ୍ଦ୍ର ଗଜପତି"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP #18, anskey: କ. Verified against TB p.61: 'ମଧୁବାବୁ ଲର୍ଡ କର୍ଜନଙ୍କୁ ଓଡ଼ିଶା ଆସିବା ପାଇଁ ଅନୁରୋଧ କରିଥିଲେ।'"
+    },
+    {
+      "id": "hist-ch2-l3-odia-andolana-1936-q9",
+      "num": 9,
+      "question": "ଓଡ଼ିଆ ଭାଷା ଆନ୍ଦୋଳନର ପ୍ରଥମ ବିଜୟ କାହାକୁ କୁହାଯାଏ ?",
+      "options": [
+        "ସମ୍ବଲପୁର କୋର୍ଟ କଚେରୀରେ ଓଡ଼ିଆ ଭାଷାର ପ୍ରଚଳନ",
+        "କଟକରେ ଓଡ଼ିଆ ଭାଷାକୁ ସରକାରୀ ସ୍ୱୀକୃତି",
+        "ସ୍ୱତନ୍ତ୍ର ଓଡ଼ିଶା ପ୍ରଦେଶ ଗଠନ",
+        "ଗଞ୍ଜାମର ଓଡ଼ିଶା ସହିତ ମିଶ୍ରଣ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP #20, anskey: କ. Verified against TB p.61: 'ଫଳସ୍ୱରୂପ ୧୯୦୩ ଜାନୁଆରୀ ୧ ତାରିଖରୁ ସମ୍ବଲପୁର କୋର୍ଟ କଚେରୀରେ ଓଡ଼ିଆ ଭାଷା ପ୍ରଚଳିତ ହେଲା। ଏହା ଥିଲା ଓଡ଼ିଆ ଆନ୍ଦୋଳନର ପ୍ରଥମ ବିଜୟ।'"
+    },
+    {
+      "id": "hist-ch2-l3-odia-andolana-1936-q10",
+      "num": 10,
+      "question": "କେବେ ସମ୍ବଲପୁରକୁ କେନ୍ଦ୍ରୀୟ ପ୍ରଦେଶରୁ ପୃଥକ୍ କରି ଓଡ଼ିଶା ଡିଭିଜନର ଅନ୍ତର୍ଭୁକ୍ତ କରାଗଲା ?",
+      "options": [
+        "୧୯୦୫ ଜୁଲାଇ ୧୯",
+        "୧୯୦୫ ସେପ୍ଟେମ୍ବର ୧୯",
+        "୧୯୦୫ ଅଗଷ୍ଟ ୧୯",
+        "୧୯୦୫ ଅକ୍ଟୋବର ୧୯"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP #22, anskey: କ. Verified against TB p.61: 'ଏହାଦ୍ୱାରା ୧୯୦୫ ଜୁଲାଇ ୧୯ ତାରିଖରୁ କେନ୍ଦ୍ରୀୟ ପ୍ରଦେଶରୁ ସମ୍ବଲପୁର ସହିତ ପାଟଣା, କଳାହାଣ୍ଡି, ସୋନପୁର, ବାମଣ୍ଡା ଓ ରେଢ଼ାଖୋଲ ଏବଂ ଛୋଟନାଗପୁରରୁ ଗାଙ୍ଗପୁର ଓ ବଣେଇ ଆସି ଓଡ଼ିଶା ଡିଭିଜନ ସହିତ ମିଶିଥିଲା।' (Note: historical notification date was July 19, 1905; transfer took effect Oct 16, 1905.)"
+    },
+    {
+      "id": "hist-ch2-l3-odia-andolana-1936-q11",
+      "num": 11,
+      "question": "ଲର୍ଡ ଆମ୍ପଥିଲ୍ କେଉଁ ପ୍ରଦେଶର ଗଭର୍ଣ୍ଣର ଥିଲେ ?",
+      "options": [
+        "ବଙ୍ଗ",
+        "ମଧ୍ୟପ୍ରଦେଶ",
+        "କେନ୍ଦ୍ରୀୟ ପ୍ରଦେଶ",
+        "ମାନ୍ଦ୍ରାଜ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP #25 (printed as ୨୪ in column, ୨୫ in anskey), anskey: ଘ. Fixed PP typo 'ଆମ୍ପଥିଲା' -> 'ଆମ୍ପଥିଲ୍'. Verified against TB p.61: 'ମାନ୍ଦ୍ରାଜର ଗଭର୍ଣ୍ଣର ଲର୍ଡ ଆମ୍ପଥିଲ'।"
+    },
+    {
+      "id": "hist-ch2-l3-odia-andolana-1936-q12",
+      "num": 12,
+      "question": "ବିହାର ଓ ଓଡ଼ିଶା ଲେଜିସ୍‌ଲେଟିଭ୍ କାଉନ୍‌ସିଲ୍‌ର ସଭ୍ୟଭାବେ କିଏ ସ୍ୱତନ୍ତ୍ର ଓଡ଼ିଶା ପ୍ରଦେଶ ଗଠନ ସମ୍ପର୍କରେ ଯୁକ୍ତି ବାଢ଼ିଥିଲେ ?",
+      "options": [
+        "ମଧୁସୂଦନ ଦାସ",
+        "କୃଷ୍ଣଚନ୍ଦ୍ର ଗଜପତି",
+        "ଗୋପବନ୍ଧୁ ଦାସ",
+        "ରାଜେନ୍ଦ୍ର ନାରାୟଣ ଭଞ୍ଜଦେଓ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP #26, anskey: କ. Verified against TB p.61."
+    },
+    {
+      "id": "hist-ch2-l3-odia-andolana-1936-q13",
+      "num": 13,
+      "question": "୧୯୧୧ରେ ପୂର୍ବାଞ୍ଚଳ ରାଜ୍ୟର ସୀମା ପରିବର୍ତ୍ତନ ପାଇଁ କିଏ ଘୋଷଣା କରିଥିଲେ ?",
+      "options": [
+        "ଲର୍ଡ ହାର୍ଡିଞ୍ଜ",
+        "ଲର୍ଡ ରିପନ",
+        "ଲର୍ଡ କର୍ଜନ",
+        "ଲର୍ଡ ୱାଭେଲ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP #28, anskey: କ. Verified against TB p.61: '୧୯୧୧ରେ ଲର୍ଡ ହାର୍ଡିଞ୍ଜ ପୂର୍ବାଞ୍ଚଳ ରାଜ୍ୟଗୁଡ଼ିକର ସୀମା ପରିବର୍ତ୍ତନ ପାଇଁ ଘୋଷଣା କଲେ।'"
+    },
+    {
+      "id": "hist-ch2-l3-odia-andolana-1936-q14",
+      "num": 14,
+      "question": "ବିହାର-ଓଡ଼ିଶା ପ୍ରଦେଶ କେବେ ଗଠିତ ହୋଇଥିଲା ?",
+      "options": [
+        "୧୯୧୨ ଅଗଷ୍ଟ ୦୧",
+        "୧୯୧୩ ଜୁଲାଇ ୨୫",
+        "୧୯୧୨ ଜୁନ୍ ୨୩",
+        "୧୯୧୩ ଅଗଷ୍ଟ ୧୫"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP #30, anskey: କ. Verified against TB p.61: '୧୯୧୨ ଅଗଷ୍ଟ ୧ ତାରିଖରେ ଗଠିତ ହେଲା ବିହାର-ଓଡ଼ିଶା ନାମକ ଏକ ନୂତନ ପ୍ରଦେଶ।' (Note: historically Bihar & Orissa province came into effect on April 1, 1912; BSE Odisha textbook consistently prints August 1, 1912.)"
+    },
+    {
+      "id": "hist-ch2-l3-odia-andolana-1936-q15",
+      "num": 15,
+      "question": "ସାର୍ ଆଣ୍ଡ୍ରୁ ଫ୍ରେଜର କିଏ ?",
+      "options": [
+        "ଭାରତର ଭାଇସରାୟ",
+        "ଓଡ଼ିଶାର ମୁଖ୍ୟ କମିଶନର",
+        "କେନ୍ଦ୍ରୀୟ ପ୍ରଦେଶର ମୁଖ୍ୟ କମିଶନର",
+        "ବଙ୍ଗଳାର କମିଶନର"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP #32 (printed as ୩୧ in column, ୩୨ in anskey), anskey: ଗ. Fixed PP typo in option (ଘ): 'ଦଙ୍ଗଲ କମିଶନର' -> 'ବଙ୍ଗଳାର କମିଶନର'. Verified against TB p.60: 'କେନ୍ଦ୍ରୀୟ ପ୍ରଦେଶର ମୁଖ୍ୟ କମିଶନର ସାର୍ ଆଣ୍ଡ୍ରୁଫ୍ରେଜର'।"
+    },
+    {
+      "id": "hist-ch2-l3-odia-andolana-1936-q16",
+      "num": 16,
+      "question": "ଉତ୍କଳ ସମ୍ମିଳନୀର ଅଷ୍ଟମ ଅଧିବେଶନ କେଉଁଠାରେ ବସିଥିଲା ?",
+      "options": [
+        "କଟକ",
+        "ଚକ୍ରଧରପୁର",
+        "ବାଲେଶ୍ୱର",
+        "ବ୍ରହ୍ମପୁର"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP #33, anskey: ଘ. Verified against TB p.62: '୧୯୧୨ ଏପ୍ରିଲ ୬ ଓ ୭ ତାରିଖରେ ବ୍ରହ୍ମପୁରରେ ଅନୁଷ୍ଠିତ ଉତ୍କଳ ସମ୍ମିଳନୀର ଅଷ୍ଟମ ଅଧିବେଶନରେ...'"
+    },
+    {
+      "id": "hist-ch2-l3-odia-andolana-1936-q17",
+      "num": 17,
+      "question": "ଭାରତ ସଚିବ ଇ.ଏସ୍. ମଣ୍ଟେଗୁ କେବେ ଭାରତ ଆସିଥିଲେ ?",
+      "options": [
+        "୧୯୧୭",
+        "୧୯୧୮",
+        "୧୯୧୯",
+        "୧୯୨୦"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP #38, anskey: କ. Verified against TB p.62: '୧୯୧୭ ମସିହାରେ ଭାରତ ସଚିବ ଇ.ଏସ୍. ମଣ୍ଟେଗୁ... ଭାରତ ଆସିଥିଲେ।'"
+    },
+    {
+      "id": "hist-ch2-l3-odia-andolana-1936-q18",
+      "num": 18,
+      "question": "“ମଣ୍ଟେଗୁ ଚେମ୍‌ସଫୋର୍ଡ ଖସଡ଼ା” କେବେ ପ୍ରସ୍ତୁତ ହୋଇଥିଲା ?",
+      "options": [
+        "୧୯୧୫",
+        "୧୯୧୬",
+        "୧୯୧୭",
+        "୧୯୧୮"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP #40, anskey: ଘ. Verified against TB p.62: 'କିନ୍ତୁ ୧୯୧୮ରେ ପ୍ରସ୍ତୁତ ମଣ୍ଟେଗୁ ଚେମ୍‌ସଫୋର୍ଡ ଖସଡ଼ାରେ...'"
+    },
+    {
+      "id": "hist-ch2-l3-odia-andolana-1936-q19",
+      "num": 19,
+      "question": "ସଚ୍ଚିଦାନନ୍ଦ ସିହ୍ନା “ଉତ୍କଳ ସମ୍ମିଳନୀ”ର ପୁରୀ ଅଧିବେଶନରେ କେଉଁ ରାଜ୍ୟର ପ୍ରତିନିଧି ଭାବେ ଯୋଗ ଦେଇଥିଲେ ?",
+      "options": [
+        "ବଙ୍ଗଳାର",
+        "ଓଡ଼ିଶାର",
+        "ବିହାରର",
+        "କେନ୍ଦ୍ରୀୟ ପ୍ରଦେଶର"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP #42 (printed as ୪୧ in column, ୪୨ in anskey), anskey: ଗ. Fixed PP typos: 'ସଚିଦାନନ୍ଦ' -> 'ସଚ୍ଚିଦାନନ୍ଦ', 'ଅଧିବେଶନର' -> 'ଅଧିବେଶନରେ', 'ବିହାରରେ' -> 'ବିହାରର'. Verified against TB p.62: 'ବିହାର ପ୍ରତିନିଧି ସଚ୍ଚିଦାନନ୍ଦ ସିହ୍ନା'।"
+    },
+    {
+      "id": "hist-ch2-l3-odia-andolana-1936-q20",
+      "num": 20,
+      "question": "କେଉଁ ସରକାର ଓଡ଼ିଶାକୁ ଏକ ଉପପ୍ରଦେଶ ପାହ୍ୟା ଦେବାପାଇଁ ପ୍ରସ୍ତାବ ଦେଇଥିଲେ ?",
+      "options": [
+        "ବିହାର-ଓଡ଼ିଶା ସରକାର",
+        "ବଙ୍ଗଳା ସରକାର",
+        "ମାନ୍ଦ୍ରାଜ ସରକାର",
+        "ଇଂରେଜ ସରକାର"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP #43, anskey: କ. Verified against TB p.63: 'ବିହାର-ଓଡ଼ିଶା ସରକାର ଓଡ଼ିଶାକୁ ଏକ ଉପ-ପ୍ରଦେଶ ପାହ୍ୟା ଦେବା ପାଇଁ ପ୍ରସ୍ତାବ ଦେଇଥିଲେ।'"
+    },
+    {
+      "id": "hist-ch2-l3-odia-andolana-1936-q21",
+      "num": 21,
+      "question": "ଶଶିଭୂଷଣ ରଥ କେଉଁ ବିଧାନ ପରିଷଦର ସଦସ୍ୟ ଥିଲେ ?",
+      "options": [
+        "କେନ୍ଦ୍ରୀୟ ପ୍ରଦେଶ ବିଧାନ ପରିଷଦ",
+        "ମାନ୍ଦ୍ରାଜ ବିଧାନ ପରିଷଦ",
+        "ମଧ୍ୟପ୍ରଦେଶ ବିଧାନ ପରିଷଦ",
+        "ବଙ୍ଗଳା ବିଧାନ ପରିଷଦ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP #45 (printed as ୪୪ in column, ୪୫ in anskey), anskey: ଖ. Fixed PP font glitches: 'ମୃପ୍ରଦେଶ' -> 'ମଧ୍ୟପ୍ରଦେଶ' and 'ବଙ୍ଗ୍‌ଳା' -> 'ବଙ୍ଗଳା'. Verified against TB p.63: 'ମାନ୍ଦ୍ରାଜ ବିଧାନ ପରିଷଦରେ ସଭ୍ୟ ଶଶିଭୂଷଣ ରଥ'।"
+    },
+    {
+      "id": "hist-ch2-l3-odia-andolana-1936-q22",
+      "num": 22,
+      "question": "“ଫିଲିପ୍ ଡଫ୍ କମିଟି” କେଉଁ ମସିହାରେ ଗଠିତ ହୋଇଥିଲା ?",
+      "options": [
+        "୧୯୧୯",
+        "୧୯୨୧",
+        "୧୯୨୩",
+        "୧୯୨୪"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP #46, anskey: ଘ. Fixed PP typo: 'ଫିଲପ୍ ଡଫ୍' -> 'ଫିଲିପ୍ ଡଫ୍'. Verified against TB p.63: '୧୯୨୪ ଶେଷଭାଗରେ ଏକ ଦୁଇ ଜଣିଆ କମିଟି ନିଯୁକ୍ତ କଲେ। ଏହି କମିଟି ଫିଲିପ୍ ଡଫ୍ କମିଟି ନାମରେ ପରିଚିତ।'"
+    },
+    {
+      "id": "hist-ch2-l3-odia-andolana-1936-q23",
+      "num": 23,
+      "question": "“ଫିଲିପ୍ ଡଫ୍ କମିଟି”ର ପ୍ରସ୍ତାବକୁ କିଏ ବିରୋଧ କରିଥିଲେ ?",
+      "options": [
+        "ବଙ୍ଗଳା ସରକାର",
+        "ମାନ୍ଦ୍ରାଜ ସରକାର",
+        "ଇଂରେଜ ସରକାର",
+        "ଓଡ଼ିଶା ସରକାର"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP #49, anskey: ଗ (ଇଂରେଜ ସରକାର) — WRONG! Fixed to ଖ (ମାନ୍ଦ୍ରାଜ ସରକାର). Verified against TB p.63: 'ମାନ୍ଦ୍ରାଜ ସରକାର ଏହାକୁ ବିରୋଧ କରିବାରୁ ଏହା କାର୍ଯ୍ୟକାରୀ ହୋଇ ପାରିଲାନାହିଁ।'"
+    },
+    {
+      "id": "hist-ch2-l3-odia-andolana-1936-q24",
+      "num": 24,
+      "question": "ସାଇମନ କମିଶନଙ୍କୁ ମାନ୍ଦ୍ରାଜଠାରେ କିଏ ସାକ୍ଷାତ କରି ସ୍ୱତନ୍ତ୍ର ଓଡ଼ିଶା ପ୍ରଦେଶ ଗଠନ ନିମନ୍ତେ ଯୁକ୍ତି ଉପସ୍ଥାପନ କରିଥିଲେ ?",
+      "options": [
+        "ରାଜେନ୍ଦ୍ର ନାରାୟଣ ଭଞ୍ଜ ଦେଓ",
+        "କୃଷ୍ଣଚନ୍ଦ୍ର ଗଜପତି",
+        "ବ୍ରଜସୁନ୍ଦର ଦାସ",
+        "ଲକ୍ଷ୍ମୀଧର ମହାନ୍ତି"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP #51, anskey: ଖ. Verified against TB p.63: 'ସାଇମନ କମିଶନ ମାନ୍ଦ୍ରାଜରେ ପହଞ୍ଚିଲା ପରେ କୃଷ୍ଣଚନ୍ଦ୍ର ଗଜପତି ତାଙ୍କୁ ସାକ୍ଷାତ କରି ସ୍ୱତନ୍ତ୍ର ପ୍ରଦେଶ ଗଠନ ନିମନ୍ତେ ବଳିଷ୍ଠ ଯୁକ୍ତି ଉପସ୍ଥାପନ କରିଥିଲେ।'"
+    },
+    {
+      "id": "hist-ch2-l3-odia-andolana-1936-q25",
+      "num": 25,
+      "question": "ଅଟଲି ସବ୍‌କମିଟିର ପ୍ରସ୍ତାବକୁ କେଉଁ ସରକାର ବିରୋଧ କରିଥିଲେ ?",
+      "options": [
+        "ବଙ୍ଗଳା",
+        "ଇଂରେଜ",
+        "ମାନ୍ଦ୍ରାଜ",
+        "ଓଡ଼ିଶା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP #54, anskey: ଗ. Verified against TB p.64: 'କିନ୍ତୁ ଏହା ମାନ୍ଦ୍ରାଜ ସରକାରଙ୍କ ବିରୋଧ ଯୋଗୁଁ କାର୍ଯ୍ୟକାରୀ ହୋଇ ପାରି ନ ଥିଲା।'"
+    },
+    {
+      "id": "hist-ch2-l3-odia-andolana-1936-q26",
+      "num": 26,
+      "question": "ପ୍ରଥମ ଗୋଲଟେବୁଲ ବୈଠକର ପ୍ରତିନିଧିମାନଙ୍କୁ କିଏ “ଓଡ଼ିଆମାନଙ୍କ ଦାବି ଓ ଯୁକ୍ତି” ପୁସ୍ତିକା ବଣ୍ଟନ କରିଥିଲେ ?",
+      "options": [
+        "ଗୋପବନ୍ଧୁ ଦାସ",
+        "ନୀଳକଣ୍ଠ ଦାସ",
+        "ମଧୁସୂଦନ ଦାସ",
+        "କୃଷ୍ଣଚନ୍ଦ୍ର ଗଜପତି"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP #56, anskey: ଘ. Verified against TB p.64."
+    },
+    {
+      "id": "hist-ch2-l3-odia-andolana-1936-q27",
+      "num": 27,
+      "question": "୧୯୩୧ ମାର୍ଚ୍ଚ ୨୯ରେ ଜାତୀୟ କଂଗ୍ରେସର ଅଧିବେଶନ କେଉଁଠାରେ ବସିଥିଲା ?",
+      "options": [
+        "ଲଣ୍ଡନ",
+        "ୱାର୍ଦ୍ଧା",
+        "କରାଚୀ",
+        "ନାଗପୁର"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP #59, anskey: ଗ. Verified against TB p.64: '୧୯୩୧ ମାର୍ଚ୍ଚ ୨୯ରେ କରାଚୀଠାରେ ଅନୁଷ୍ଠିତ ଜାତୀୟ କଂଗ୍ରେସର ଅଧିବେଶନରେ...'"
+    },
+    {
+      "id": "hist-ch2-l3-odia-andolana-1936-q28",
+      "num": 28,
+      "question": "କେବେ ମହାରାଜା କୃଷ୍ଣଚନ୍ଦ୍ର ଗଜପତି ଇଂଲଣ୍ଡରେ ସ୍ୱତନ୍ତ୍ର ଓଡ଼ିଶା ସମ୍ପର୍କରେ ଏକ ଐତିହାସିକ ଭାଷଣ ଦେଇଥିଲେ ?",
+      "options": [
+        "୧୯୩୦ ନଭେମ୍ବର ୧୨",
+        "୧୯୩୧ ଜାନୁଆରୀ ୧୬",
+        "୧୯୩୧ ଜାନୁଆରୀ ୧୯",
+        "୧୯୩୩ ଜୁଲାଇ ୩"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB Exercise p.69 Q.4(ଛ) & TB p.64: '୧୯୩୧ ଜାନୁଆରୀ ୧୬ ତାରିଖରେ ମହାରାଜା କୃଷ୍ଣଚନ୍ଦ୍ର ଏକ ଐତିହାସିକ ଭାଷଣ ମାଧ୍ୟମରେ ସ୍ୱତନ୍ତ୍ର ଓଡ଼ିଶା ପ୍ରଦେଶ ଗଠନର ଯୌକ୍ତିକତା ଉପସ୍ଥାପିତ କରିଥିଲେ।'"
+    },
+    {
+      "id": "hist-ch2-l3-odia-andolana-1936-q29",
+      "num": 29,
+      "question": "କିଏ ଓ’ଡନେଲ (ସୀମା ନିର୍ଦ୍ଧାରଣ) କମିଟିର ସହଯୋଗୀ ସଦସ୍ୟ ନ ଥିଲେ ?",
+      "options": [
+        "ସଚ୍ଚିଦାନନ୍ଦ ସିହ୍ନା",
+        "ସି.ଭି.ଏସ୍. ନରସିଂହ ରାଜୁ",
+        "କୃଷ୍ଣଚନ୍ଦ୍ର ଗଜପତି",
+        "ମଧୁସୂଦନ ଦାସ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB Exercise p.69 Q.4(ଜ) & TB p.65: 'ଏହି କମିଟିରେ ମହାରାଜା କୃଷ୍ଣଚନ୍ଦ୍ର ଗଜପତି ନାରାୟଣ ଦେବ, ସଚ୍ଚିଦାନନ୍ଦ ସିହ୍ନା ଓ ସି.ଭି.ଏସ୍. ନରସିଂହ ରାଜୁ ସହଯୋଗୀ ସଦସ୍ୟ ରୂପେ ରହିଥିଲେ।'"
+    },
+    {
+      "id": "hist-ch2-l3-odia-andolana-1936-q30",
+      "num": 30,
+      "question": "ଭାରତ ସରକାର କେବେ ସାମୁଏଲ ଓ’ଡନେଲଙ୍କ ଅଧ୍ୟକ୍ଷତାରେ ତିନି ସଦସ୍ୟ ବିଶିଷ୍ଟ ସୀମା ନିର୍ଦ୍ଧାରଣ କମିଟି ନିଯୁକ୍ତ କରିଥିଲେ ?",
+      "options": [
+        "୧୯୩୦ ନଭେମ୍ବର ୧୨",
+        "୧୯୩୧ ସେପ୍ଟେମ୍ବର ୧୮",
+        "୧୯୩୨ ଅଗଷ୍ଟ ୧୯",
+        "୧୯୩୩ ମାର୍ଚ୍ଚ ୧୭"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.65: '୧୯୩୧ ମସିହା ସେପ୍ଟେମ୍ବର ୧୮ରେ ଭାରତ ସରକାର ତିନି ସଦସ୍ୟ ବିଶିଷ୍ଟ ଏକ ସୀମା ନିର୍ଦ୍ଧାରଣ କମିଟି ନିଯୁକ୍ତ କରିଥିଲେ।'"
+    },
+    {
+      "id": "hist-ch2-l3-odia-andolana-1936-q31",
+      "num": 31,
+      "question": "ଲର୍ଡ କର୍ଜନ କେବେ ମାନ୍ଦ୍ରାଜ ଗଭର୍ଣ୍ଣରଙ୍କୁ ଓଡ଼ିଶାରେ ଓଡ଼ିଆ ଭାଷାଭାଷୀ ଅଞ୍ଚଳ ମିଶ୍ରଣର ଯୌକ୍ତିକତା ବିଷୟରେ ଲେଖିଥିଲେ ?",
+      "options": [
+        "୧୯୦୩ ଡିସେମ୍ବର ୩",
+        "୧୯୦୪ ଜାନୁଆରୀ ୪",
+        "୧୯୦୪ ଜୁନ୍ ୨୦",
+        "୧୯୦୫ ଜୁଲାଇ ୧୯"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB Exercise p.69 Q.4(ଗ) & TB p.61: '୧୯୦୪ ମସିହା ଜାନୁଆରୀ ୪ ତାରିଖରେ ଲର୍ଡ କର୍ଜନ ମାନ୍ଦ୍ରାଜ ଗଭର୍ଣ୍ଣରଙ୍କୁ ଓଡ଼ିଶା ସହିତ ଦକ୍ଷିଣରେ ଥିବା ଓଡ଼ିଆ ଭାଷାଭାଷୀ ଅଞ୍ଚଳକୁ ମିଶାଇବା ପାଇଁ ଏକ ପତ୍ର ଲେଖିଥିଲେ।'"
+    },
+    {
+      "id": "hist-ch2-l3-odia-andolana-1936-q32",
+      "num": 32,
+      "question": "୧୯୩୩ ମାର୍ଚ୍ଚ ୧୭ରେ ପ୍ରକାଶିତ ଶ୍ୱେତପତ୍ରରେ ପ୍ରସ୍ତାବିତ ଓଡ଼ିଶା ପ୍ରଦେଶର କ୍ଷେତ୍ରଫଳ କେତେ ବର୍ଗମାଇଲ ରଖାଯାଇଥିଲା ?",
+      "options": [
+        "୧୮,୫୪୫",
+        "୨୧,୫୪୫",
+        "୩୨,୬୯୫",
+        "୩୩,୦୦୦"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.65: 'ଏବଂ ପ୍ରସ୍ତାବିତ ଓଡ଼ିଶାର କ୍ଷେତ୍ରଫଳ ୩୩ ହଜାର ବର୍ଗ ମାଇଲରୁ ହ୍ରାସ କରାଯାଇ ୨୧,୫୪୫ ବର୍ଗ ମାଇଲ ରଖାଯାଇଥିଲା।'"
+    },
+    {
+      "id": "hist-ch2-l3-odia-andolana-1936-q33",
+      "num": 33,
+      "question": "ଲର୍ଡ ଲିନ୍‌ଲିଥ୍‌ଗୋଙ୍କ ଅଧ୍ୟକ୍ଷତାରେ ଗଠିତ ମିଳିତ ସଂସଦୀୟ କମିଟିର ସୁପାରିଶ ପରେ ଓଡ଼ିଶାର କ୍ଷେତ୍ରଫଳ କେତେ ବର୍ଗମାଇଲକୁ ବୃଦ୍ଧି ପାଇଲା ?",
+      "options": [
+        "୨୧,୫୪୫",
+        "୨୮,୪୫୦",
+        "୩୨,୬୯୫",
+        "୩୫,୦୦୦"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.66: 'ଏହାଦ୍ୱାରା ଶ୍ୱେତପତ୍ରରେ ଥିବା ଓଡ଼ିଶାର କ୍ଷେତ୍ରଫଳ ୨୧,୫୪୫ ବର୍ଗ ମାଇଲରୁ ବୃଦ୍ଧି ପାଇ ୩୨,୬୯୫ ବର୍ଗ ମାଇଲ ହେଲା।'"
+    },
+    {
+      "id": "hist-ch2-l3-odia-andolana-1936-q34",
+      "num": 34,
+      "question": "୧୯୩୫ ମସିହା ଭାରତ ଶାସନ ଆଇନର କେଉଁ ଧାରା ଅନୁସାରେ ଓଡ଼ିଶାକୁ ନୂତନ ପ୍ରଦେଶ ଭାବେ ସ୍ୱୀକୃତି ଦିଆଗଲା ?",
+      "options": [
+        "ଧାରା ୯୩",
+        "ଧାରା ୨୮୯",
+        "ଧାରା ୩୫୬",
+        "ଧାରା ୩୭୦"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.66: 'ଏହି ଆଇନର ଧାରା ୨୮୯ ଅନୁସାରେ ଓଡ଼ିଶାକୁ ନୂତନ ପ୍ରଦେଶ ଭାବରେ ସ୍ୱୀକୃତି ଦିଆଗଲା।'"
+    },
+    {
+      "id": "hist-ch2-l3-odia-andolana-1936-q35",
+      "num": 35,
+      "question": "କେବେ ଇଂରେଜ ସମ୍ରାଟଙ୍କ ଦ୍ୱାରା ‘ଭାରତ ଶାସନ (ଓଡ଼ିଶା ଗଠନ) ନିର୍ଦ୍ଦେଶ ୧୯୩୬’ ଘୋଷିତ ହେଲା ?",
+      "options": [
+        "୧୯୩୫ ଡିସେମ୍ବର ୨୪",
+        "୧୯୩୬ ମାର୍ଚ୍ଚ ୩",
+        "୧୯୩୬ ଏପ୍ରିଲ ୧",
+        "୧୯୩୭ ଏପ୍ରିଲ ୧"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.66: '୧୯୩୬ ମାର୍ଚ୍ଚ ୩ ତାରିଖରେ ଭାରତ ଶାସନ (ଓଡ଼ିଶା ଗଠନ) ନିର୍ଦ୍ଦେଶ ୧୯୩୬ ଇଂରେଜ ସମ୍ରାଟଙ୍କ ଦ୍ୱାରା ଘୋଷିତ ହେଲା।'"
+    }
+  ]
+}

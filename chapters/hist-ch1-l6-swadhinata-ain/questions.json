@@ -1,0 +1,521 @@
+{
+  "id": "hist-ch1-l6-swadhinata-ain",
+  "number": 6,
+  "chapterNum": 1,
+  "lessonNum": 6,
+  "titleOdia": "ଭାରତ ସ୍ୱାଧୀନତା ଆଇନ, ଭାରତ ବିଭାଜନ ଓ ସ୍ୱାଧୀନତା",
+  "titleEn": "Indian Independence Act, Partition & Independence",
+  "categoryKey": "history",
+  "categoryOdia": "ଇତିହାସ",
+  "chapterLabelOdia": "ପ୍ରଥମ ଅଧ୍ୟାୟ (ଷଷ୍ଠ ପାଠ)",
+  "authorOdia": "ପ୍ରଥମ ଅଧ୍ୟାୟ (ଷଷ୍ଠ ପାଠ) · PP pp. 775–777 (p-040..p-042); TB pp. 42–47",
+  "sheetTab": "History - Indian Independence Act Partition & Independence",
+  "chapterPath": "chapters/hist-ch1-l6-swadhinata-ain/",
+  "chapterUrl": "https://imroshanbarik.github.io/class10-hist-pol-mcq-tests/chapters/hist-ch1-l6-swadhinata-ain/",
+  "timerMinutes": 29,
+  "youtubeVideoId": "",
+  "youtubeUrl": "https://www.youtube.com/@roshanbarik",
+  "youtubeTitle": "ଭାରତ ସ୍ୱାଧୀନତା ଆଇନ, ଭାରତ ବିଭାଜନ ଓ ସ୍ୱାଧୀନତା (Indian Independence Act, Partition & Independence) — 29 Verified MCQs",
+  "questionCount": 29,
+  "stats": {
+    "fixedFromSource": 10,
+    "answerChangedFromSource": 4,
+    "answerFilledFromTextbook": 0,
+    "authoredFromTextbook": 2
+  },
+  "questions": [
+    {
+      "id": "hist-ch1-l6-swadhinata-ain-q1",
+      "num": 1,
+      "question": "କେବେ ଦ୍ଵିତୀୟ ବିଶ୍ଵଯୁଦ୍ଧର ପରିସମାପ୍ତି ଘଟିଲା ?",
+      "options": [
+        "୧୯୪୫ ଏପ୍ରିଲ୍",
+        "୧୯୪୫ ଅଗଷ୍ଟ",
+        "୧୯୪୫ ଅକ୍ଟୋବର",
+        "୧୯୪୫ ଡିସେମ୍ବର"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Historically WWII ended in August 1945 (VJ Day 15 Aug, formal surrender 2 Sep 1945). Note: TB p.42 mistakenly prints ‘ଏପ୍ରିଲ ମାସରେ’; PP key ‘ଖ’ (August 1945) is historically accurate."
+    },
+    {
+      "id": "hist-ch1-l6-swadhinata-ain-q2",
+      "num": 2,
+      "question": "ଦ୍ଵିତୀୟ ବିଶ୍ଵଯୁଦ୍ଧ ପରେ ଇଂଲଣ୍ଡରେ କେଉଁ ଦଳ ଶାସନ କ୍ଷମତା ଦଖଲ କଲା ?",
+      "options": [
+        "କୃଷକ ଦଳ",
+        "ଜାଠ ଦଳ",
+        "ଶ୍ରମିକ ଦଳ",
+        "କଂଗ୍ରେସ ଦଳ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.42 (Labour Party under Clement Attlee won July 1945 UK general election)."
+    },
+    {
+      "id": "hist-ch1-l6-swadhinata-ain-q3",
+      "num": 3,
+      "question": "୧୯୪୬ ବିଧାନସଭା ନିର୍ବାଚନରେ ମୁସଲିମ୍ ଲିଗ୍ କେତୋଟି ପ୍ରଦେଶରେ ଗରିଷ୍ଠତା ହାସଲ କରି ମନ୍ତ୍ରିମଣ୍ଡଳ ଗଠନ କରିଥିଲା ?",
+      "options": [
+        "୮",
+        "୨",
+        "୧",
+        "୧୦"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.42 (‘ତୁମେ ଜାଣିଛ କି ?’ box: Congress in 8 provinces, Muslim League in 2 — Bengal and Sindh)."
+    },
+    {
+      "id": "hist-ch1-l6-swadhinata-ain-q4",
+      "num": 4,
+      "question": "ନିମ୍ନଲିଖିତ ବ୍ୟକ୍ତିମାନଙ୍କ ମଧ୍ୟରୁ କିଏ କ୍ୟାବିନେଟ ମିଶନର ସଦସ୍ୟ ନ ଥିଲେ ?",
+      "options": [
+        "ପେଥିକ ଲରେନ୍ସ",
+        "ଏ.ଭି. ଆଲେକଜାଣ୍ଡାର",
+        "ସି.ଭି. ଆଲେକଜାଣ୍ଡାର",
+        "ସାର ଷ୍ଟାଫୋର୍ଡ କ୍ରିପସ୍"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP Q117 typo ‘ମୂରୁ’ → ‘ମଧ୍ୟରୁ’. Verified against TB p.42 (3 members: Pethick-Lawrence, A.V. Alexander, Sir Stafford Cripps)."
+    },
+    {
+      "id": "hist-ch1-l6-swadhinata-ain-q5",
+      "num": 5,
+      "question": "କ୍ୟାବିନେଟ ମିଶନ କେବେ ଭାରତରେ ପଦାର୍ପଣ କଲା ?",
+      "options": [
+        "୧୯୪୫ ଜୁନ୍ ୧୩",
+        "୧୯୪୬ ମାର୍ଚ୍ଚ ୨୪",
+        "୧୯୪୭ ଜୁଲାଇ ୧୫",
+        "୧୯୪୭ ଅଗଷ୍ଟ ୧୩"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.42 (arrived in New Delhi on 24 March 1946)."
+    },
+    {
+      "id": "hist-ch1-l6-swadhinata-ain-q6",
+      "num": 6,
+      "question": "ମୋଟ କେତେ ଜଣ ସଦସ୍ୟଙ୍କୁ ନେଇ ଏକ ସମ୍ବିଧାନ ପ୍ରଣୟନ ସଭା ଗଠନ ପାଇଁ କ୍ୟାବିନେଟ୍ ମିଶନ ପ୍ରସ୍ତାବ ଦେଇଥିଲା ?",
+      "options": [
+        "୨୯୬",
+        "୩୦୨",
+        "୩୪୬",
+        "୩୮୯"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB pp.42–43 (296 from British India + 93 from Princely States = 389)."
+    },
+    {
+      "id": "hist-ch1-l6-swadhinata-ain-q7",
+      "num": 7,
+      "question": "ପ୍ରତ୍ୟକ୍ଷ କାର୍ଯ୍ୟ ଦିବସ କେଉଁ ଦିନଟିକୁ ପାଳନ କରିବା ପାଇଁ ଆହ୍ଵାନ ଦିଆଯାଇଥିଲା ?",
+      "options": [
+        "୧୯୪୫ ଜୁଲାଇ ୧୩",
+        "୧୯୪୬ ଜାନୁୟାରୀ ୧୫",
+        "୧୯୪୬ ଅଗଷ୍ଟ ୧୬",
+        "୧୯୪୬ ମାର୍ଚ୍ଚ ୧୩"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.43 (Direct Action Day: 16 August 1946)."
+    },
+    {
+      "id": "hist-ch1-l6-swadhinata-ain-q8",
+      "num": 8,
+      "question": "କଲିକତା ହତ୍ୟାକାଣ୍ଡକୁ କେଉଁ ବ୍ୟକ୍ତି “ବିରାଟ କଲିକତା ହତ୍ୟାକାଣ୍ଡ” ନାମରେ ଅଭିହିତ କରିଥିଲେ ?",
+      "options": [
+        "ଷ୍ଟାଫୋର୍ଡ କ୍ରିପସ୍",
+        "ଫ୍ରାନ୍ସିସ୍ ଟକର",
+        "ଲର୍ଡ଼ ମାଉଣ୍ଟବ୍ୟାଟେନ",
+        "ଲର୍ଡ଼ ୱାଭେଲ୍"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP Q126 font-glitch ‘ପ୍ରାନସିସ୍ ଟକର’ → ‘ଫ୍ରାନ୍ସିସ୍ ଟକର’ (Lt. Gen. Francis Tuker) per TB p.43."
+    },
+    {
+      "id": "hist-ch1-l6-swadhinata-ain-q9",
+      "num": 9,
+      "question": "“ନୋଆଖଲି” ସ୍ଥାନଟି କେଉଁ ରାଜ୍ୟରେ ଥିଲା ?",
+      "options": [
+        "ପଶ୍ଚିମବଙ୍ଗ",
+        "ପାକିସ୍ତାନ",
+        "ପୂର୍ବବଙ୍ଗ",
+        "ମାଦ୍ରାସ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.43 (Noakhali, East Bengal — now in Bangladesh)."
+    },
+    {
+      "id": "hist-ch1-l6-swadhinata-ain-q10",
+      "num": 10,
+      "question": "କେବେ କଂଗ୍ରେସ ମଧ୍ୟବର୍ତ୍ତୀକାଳୀନ ସରକାର ଗଠନ କରିଥିଲା ?",
+      "options": [
+        "୧୯୪୬ ଡିସେମ୍ବର ୩",
+        "୧୯୪୬ ସେପ୍ଟେମ୍ବର ୨",
+        "୧୯୪୬ ଜୁନ୍ ୩",
+        "୧୯୪୬ ଡିସେମ୍ବର ୯"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": true,
+      "verificationNote": "Corrected PP Q128: fixed ‘ମୂବର୍ତ୍ତୀକାଳୀନ’ → ‘ମଧ୍ୟବର୍ତ୍ତୀକାଳୀନ’, option ଖ ‘ସେପ୍ଟେମ୍ବର ୨୫’ → ‘ସେପ୍ଟେମ୍ବର ୨’, option ଘ incomplete date → ‘ଡିସେମ୍ବର ୯’, and corrected wrong PP key ‘ଘ’ → ‘ଖ’ (2 Sep 1946) per TB p.43."
+    },
+    {
+      "id": "hist-ch1-l6-swadhinata-ain-q11",
+      "num": 11,
+      "question": "ମଧ୍ୟବର୍ତ୍ତୀକାଳୀନ ସରକାରର ପ୍ରଧାନମନ୍ତ୍ରୀ କିଏ ଥିଲେ ?",
+      "options": [
+        "ସର୍ଦ୍ଦାର ବଲ୍ଲଭଭାଇ ପଟେଲ",
+        "ଜବାହରଲାଲ୍ ନେହେରୁ",
+        "ଚିତ୍ତରଞ୍ଜନ ଦାସ",
+        "ସୁଭାଷ ଚନ୍ଦ୍ର ବୋଷ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP Q129 typo ‘ମୂବର୍ତ୍ତୀକାଳୀନ’ → ‘ମଧ୍ୟବର୍ତ୍ତୀକାଳୀନ’. Verified against TB p.43 (Nehru headed the Interim Government as Vice-President of the Viceroy's Executive Council / de facto PM)."
+    },
+    {
+      "id": "hist-ch1-l6-swadhinata-ain-q12",
+      "num": 12,
+      "question": "ମୁସଲିମ୍ ଲିଗ୍ କେବେ ମଧ୍ୟବର୍ତ୍ତୀକାଳୀନ ସରକାରରେ ଯୋଗ ଦେଲା ?",
+      "options": [
+        "୧୯୪୫ ଜୁଲାଇ ୧୫",
+        "୧୯୪୬ ଜୁନ୍ ୧୫",
+        "୧୯୪୬ ଅକ୍ଟୋବର ୧୩",
+        "୧୯୪୬ ସେପ୍ଟେମ୍ବର ୨"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP Q130: ‘ମୂବର୍ତ୍ତୀକାଳୀନ’ → ‘ମଧ୍ୟବର୍ତ୍ତୀକାଳୀନ’ and added missing option ଘ. Matches TB p.43 literally (13 Oct 1946 decision to join; historically sworn in 26 Oct 1946)."
+    },
+    {
+      "id": "hist-ch1-l6-swadhinata-ain-q13",
+      "num": 13,
+      "question": "ସମ୍ବିଧାନ ପ୍ରଣୟନ ସଭାରେ କିଏ ସ୍ଥାୟୀ ସଭାପତି ରୂପେ ମନୋନୀତ ହୋଇଥିଲେ ?",
+      "options": [
+        "ମହାତ୍ମା ଗାନ୍ଧୀ",
+        "ଜବାହରଲାଲ୍ ନେହେରୁ",
+        "ବଲ୍ଲଭଭାଇ ପଟେଲ",
+        "ଡ. ରାଜେନ୍ଦ୍ର ପ୍ରସାଦ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.43 (Dr. Rajendra Prasad elected permanent President on 11 Dec 1946)."
+    },
+    {
+      "id": "hist-ch1-l6-swadhinata-ain-q14",
+      "num": 14,
+      "question": "ସମ୍ବିଧାନ ପ୍ରଣୟନ ସଭାରେ କେଉଁ ବ୍ୟକ୍ତି ଚିଠା ପ୍ରସ୍ତୁତି କମିଟିର ଚେୟାରମ୍ୟାନ୍ ଥିଲେ ?",
+      "options": [
+        "ଜବାହରଲାଲ୍ ନେହେରୁ",
+        "ବଲ୍ଲଭଭାଇ ପଟେଲ",
+        "ଡ. ଭୀମରାଓ ରାମଜୀ ଆମ୍ବେଦକର",
+        "ରାଜେନ୍ଦ୍ର ପ୍ରସାଦ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": true,
+      "verificationNote": "Corrected wrong PP Q134 answer key: PP printed ‘କ’ (Jawaharlal Nehru); correct answer is ‘ଗ’ (Dr. B. R. Ambedkar) per TB p.43 box."
+    },
+    {
+      "id": "hist-ch1-l6-swadhinata-ain-q15",
+      "num": 15,
+      "question": "ଇଂଲଣ୍ଡର କେଉଁ ପ୍ରଧାନମନ୍ତ୍ରୀ ଘୋଷଣା କରିଥିଲେ ଯେ ୧୯୪୮ ଜୁନ୍ ୩୦ ପୂର୍ବରୁ ଇଂରେଜମାନେ ଭାରତକୁ କ୍ଷମତା ହସ୍ତାନ୍ତର କରିବେ ?",
+      "options": [
+        "ରାମସେ ମାକ୍‌ଡୋନାଲଡ୍",
+        "କ୍ଲିମେଣ୍ଟ ଅଟଲି",
+        "ଉଇନଷ୍ଟନ ଚର୍ଚିଲ",
+        "ପଞ୍ଚମ ଜର୍ଜ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.43 (PM Clement Attlee's statement of 20 February 1947)."
+    },
+    {
+      "id": "hist-ch1-l6-swadhinata-ain-q16",
+      "num": 16,
+      "question": "ଲର୍ଡ଼ ମାଉଣ୍ଟବ୍ୟାଟେନ କେବେ ଭାରତର ବଡ଼ଲାଟ ହୋଇ ଆସିଥିଲେ ?",
+      "options": [
+        "୧୯୪୬ ଡିସେମ୍ବର ୧୫",
+        "୧୯୪୭ ମାର୍ଚ୍ଚ ୨୨",
+        "୧୯୪୭ ଜୁନ୍ ୨୩",
+        "୧୯୪୭ ଜୁଲାଇ ୧୩"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.44 (arrived 22 March 1947; sworn in 24 March 1947)."
+    },
+    {
+      "id": "hist-ch1-l6-swadhinata-ain-q17",
+      "num": 17,
+      "question": "ମାଉଣ୍ଟବ୍ୟାଟେନ୍ ଯୋଜନା କେବେ ଘୋଷିତ ହୋଇଥିଲା ?",
+      "options": [
+        "୧୯୪୭ ଜାନୁୟାରୀ ୨୬",
+        "୧୯୪୭ ଫେବୃୟାରୀ ୨୩",
+        "୧୯୪୭ ମାର୍ଚ୍ଚ ୨୫",
+        "୧୯୪୭ ଜୁନ୍ ୦୩"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP Q138 typos: ‘ହୋଇଥିଲାୟ’ → ‘ହୋଇଥିଲା ?’ and option ଖ ‘ବୃୟାରୀ’ → ‘ଫେବୃୟାରୀ’. Verified against TB p.44 (3 June 1947)."
+    },
+    {
+      "id": "hist-ch1-l6-swadhinata-ain-q18",
+      "num": 18,
+      "question": "ମାଉଣ୍ଟବ୍ୟାଟେନଙ୍କ ପ୍ରସ୍ତାବରେ ସୀମା ନିର୍ଦ୍ଧାରଣ କମିଶନର ଅଧ୍ୟକ୍ଷ କିଏ ହେବେ ବୋଲି କୁହାଯାଇଥିଲା ?",
+      "options": [
+        "ମହାତ୍ମା ଗାନ୍ଧୀ",
+        "ଲର୍ଡ଼ ୱାଭେଲ୍",
+        "ସାର ସିରିଲ ରେଡକ୍ଲିଫ୍",
+        "ମହମ୍ମଦ ଅଲ୍ଲୀ ଜିନ୍ନା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.44 (Sir Cyril Radcliffe)."
+    },
+    {
+      "id": "hist-ch1-l6-swadhinata-ain-q19",
+      "num": 19,
+      "question": "ପାକିସ୍ତାନ ଗଠନ ସମୟରେ କେଉଁ ରାଜ୍ୟଟି ଭାଗ ହୋଇନଥିଲା ?",
+      "options": [
+        "ମହାରାଷ୍ଟ୍ର",
+        "ପଞ୍ଜାବ",
+        "ବଙ୍ଗ",
+        "ଆସାମ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.44 (Punjab, Bengal, and Assam's Sylhet district were partitioned; Maharashtra was not)."
+    },
+    {
+      "id": "hist-ch1-l6-swadhinata-ain-q20",
+      "num": 20,
+      "question": "କେବେ “ଭାରତ ସ୍ୱାଧୀନତା ଆଇନ୍ ୧୯୪୭” ବ୍ରିଟିଶ ପାର୍ଲିଆମେଣ୍ଟରେ ଅନୁମୋଦିତ ହେଲା ?",
+      "options": [
+        "୧୯୪୭ ଜୁନ୍ ୨୩",
+        "୧୯୪୭ ମାର୍ଚ୍ଚ ୨୫",
+        "୧୯୪୭ ଜୁଲାଇ ୧୩",
+        "୧୯୪୭ ଜୁଲାଇ ୧୮"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.45 (Royal Assent on 18 July 1947)."
+    },
+    {
+      "id": "hist-ch1-l6-swadhinata-ain-q21",
+      "num": 21,
+      "question": "ସ୍ୱାଧୀନ ଭାରତର ପ୍ରଥମ ଗଭର୍ଣ୍ଣର ଜେନେରାଲ କିଏ ହେଲେ ?",
+      "options": [
+        "ଲର୍ଡ଼ ମାଉଣ୍ଟବ୍ୟାଟେନ",
+        "ଲର୍ଡ଼ ୱାଭେଲ୍",
+        "ମହାତ୍ମା ଗାନ୍ଧୀ",
+        "ଜବାହରଲାଲ୍ ନେହେରୁ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.45 (Lord Louis Mountbatten)."
+    },
+    {
+      "id": "hist-ch1-l6-swadhinata-ain-q22",
+      "num": 22,
+      "question": "ପାକିସ୍ତାନର ପ୍ରଥମ ପ୍ରଧାନମନ୍ତ୍ରୀ କିଏ ହେଲେ ?",
+      "options": [
+        "ମହମ୍ମଦ ଅଲ୍ଲୀ ଜିନ୍ନା",
+        "ଲିୟାକତ ଅଲ୍ଲୀ ଖାଁ",
+        "ନବାବ ସରିଫ",
+        "ଆୟୁବ ଖାଁ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.45 (Liaquat Ali Khan)."
+    },
+    {
+      "id": "hist-ch1-l6-swadhinata-ain-q23",
+      "num": 23,
+      "question": "ସ୍ୱାଧୀନ ଭାରତର ପ୍ରଥମ ପ୍ରଧାନମନ୍ତ୍ରୀ ରୂପେ କିଏ ଶପଥ ଗ୍ରହଣ କରିଥିଲେ ?",
+      "options": [
+        "ଲିୟାକତ ଅଲ୍ଲୀ ଖାଁ",
+        "ମହମ୍ମଦ ଅଲ୍ଲୀ ଜିନ୍ନା",
+        "ଜବାହରଲାଲ୍ ନେହେରୁ",
+        "ଲର୍ଡ଼ ମାଉଣ୍ଟବ୍ୟାଟେନ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": true,
+      "verificationNote": "Corrected wrong PP Q146 answer key: PP printed ‘ଘ’ (Lord Mountbatten); correct answer is ‘ଗ’ (Jawaharlal Nehru) per TB p.45."
+    },
+    {
+      "id": "hist-ch1-l6-swadhinata-ain-q24",
+      "num": 24,
+      "question": "ପାକିସ୍ତାନର ପ୍ରଥମ ଗଭର୍ଣ୍ଣର ଜେନେରାଲ ରୂପେ କିଏ ଶପଥ ଗ୍ରହଣ କରିଥିଲେ ?",
+      "options": [
+        "ମହମ୍ମଦ ଅଲ୍ଲୀ ଜିନ୍ନା",
+        "ଲିୟାକତ ଅଲ୍ଲୀ ଖାଁ",
+        "ଜବାହରଲାଲ୍ ନେହେରୁ",
+        "ଲର୍ଡ଼ ମାଉଣ୍ଟବ୍ୟାଟେନ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.45 (Muhammad Ali Jinnah)."
+    },
+    {
+      "id": "hist-ch1-l6-swadhinata-ain-q25",
+      "num": 25,
+      "question": "ସ୍ୱାଧୀନ ଭାରତର ପ୍ରଥମ ଉପପ୍ରଧାନମନ୍ତ୍ରୀ କିଏ ଥିଲେ ?",
+      "options": [
+        "ମହମ୍ମଦ ଅଲ୍ଲୀ ଜିନ୍ନା",
+        "ମହାତ୍ମା ଗାନ୍ଧୀ",
+        "ଜବାହରଲାଲ୍ ନେହେରୁ",
+        "ସର୍ଦ୍ଦାର ବଲ୍ଲଭଭାଇ ପଟେଲ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": true,
+      "verificationNote": "Corrected PP Q148: Sardar Patel was missing from PP options; replaced option ଘ ‘ବିପିନ ଚନ୍ଦ୍ର ପାଲ’ → ‘ସର୍ଦ୍ଦାର ବଲ୍ଲଭଭାଇ ପଟେଲ’ and corrected wrong PP key ‘ଗ’ (Jawaharlal Nehru) → ‘ଘ’ per TB p.45."
+    },
+    {
+      "id": "hist-ch1-l6-swadhinata-ain-q26",
+      "num": 26,
+      "question": "ଦେଶୀୟ ରାଜ୍ୟ ମିଶ୍ରଣ କ୍ଷେତ୍ରରେ କେଉଁ ବ୍ୟକ୍ତି ମୁଖ୍ୟ ଭୂମିକା ଗ୍ରହଣ କରିଥିଲେ ?",
+      "options": [
+        "ଜବାହରଲାଲ୍ ନେହେରୁ",
+        "ମହାତ୍ମା ଗାନ୍ଧୀ",
+        "ଲର୍ଡ଼ ମାଉଣ୍ଟବ୍ୟାଟେନ",
+        "ସର୍ଦ୍ଦାର ବଲ୍ଲଭଭାଇ ପଟେଲ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.45 (Sardar Vallabhbhai Patel)."
+    },
+    {
+      "id": "hist-ch1-l6-swadhinata-ain-q27",
+      "num": 27,
+      "question": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁ ବ୍ୟକ୍ତି ‘ଲୌହ ମାନବ’ ଭାବେ ପରିଚିତ ?",
+      "options": [
+        "ନାଥୁରାମ ଗଡସେ",
+        "ସର୍ଦ୍ଦାର ବଲ୍ଲଭଭାଇ ପଟେଲ",
+        "ଚନ୍ଦ୍ରଶେଖର ଆଜାଦ୍",
+        "ଗୋବିନ୍ଦ ବଲ୍ଲଭ ପନ୍ଥ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP Q150 typo ‘ମୂରୁ’ → ‘ମଧ୍ୟରୁ’. Verified against TB p.45 (box ‘ତୁମେ ଜାଣିଛ କି ?’: Iron Man = Sardar Patel)."
+    },
+    {
+      "id": "hist-ch1-l6-swadhinata-ain-q28",
+      "num": 28,
+      "question": "କାହାର ପ୍ରବର୍ତ୍ତନା ଫଳରେ ମୁସଲିମ୍ ଲିଗ୍ ମଧ୍ୟବର୍ତ୍ତୀକାଳୀନ ସରକାରରେ ଯୋଗ ଦେଲା ?",
+      "options": [
+        "କ୍ଲିମେଣ୍ଟ ଅଟଲି",
+        "ଲର୍ଡ଼ ୱାଭେଲ୍",
+        "ଲର୍ଡ଼ ମାଉଣ୍ଟବ୍ୟାଟେନ୍",
+        "ମହାତ୍ମା ଗାନ୍ଧୀ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "From BSE Odisha TB p.47 Exercise 4(ଖ). Verified against TB p.43 (Viceroy Lord Wavell persuaded Jinnah)."
+    },
+    {
+      "id": "hist-ch1-l6-swadhinata-ain-q29",
+      "num": 29,
+      "question": "କେଉଁ ତାରିଖ ସୁଦ୍ଧା ଭାରତକୁ କ୍ଷମତା ହସ୍ତାନ୍ତର କରିବା ପାଇଁ ଅଟଲି ଘୋଷଣା କରିଥିଲେ ?",
+      "options": [
+        "୧୯୪୭ ଫେବୃୟାରୀ ୨୦",
+        "୧୯୪୭ ଜୁନ୍ ୩",
+        "୧୯୪୭ ଅଗଷ୍ଟ ୧୫",
+        "୧୯୪୮ ଜୁନ୍ ୩୦"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "From BSE Odisha TB p.47 Exercise 4(ଘ). Verified against TB p.43 (before 30 June 1948)."
+    }
+  ]
+}

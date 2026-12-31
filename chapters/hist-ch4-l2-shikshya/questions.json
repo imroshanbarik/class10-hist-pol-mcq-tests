@@ -1,0 +1,691 @@
+{
+  "id": "hist-ch4-l2-shikshya",
+  "number": 17,
+  "chapterNum": 4,
+  "lessonNum": 2,
+  "titleOdia": "ଶିକ୍ଷାର ବିକାଶ",
+  "titleEn": "Development of Education",
+  "categoryKey": "history",
+  "categoryOdia": "ଇତିହାସ",
+  "chapterLabelOdia": "ଚତୁର୍ଥ ଅଧ୍ୟାୟ (ଦ୍ଵିତୀୟ ପାଠ)",
+  "authorOdia": "ଚତୁର୍ଥ ଅଧ୍ୟାୟ (ଦ୍ଵିତୀୟ ପାଠ) · PP p. 835–838 (PDF p-100–p-103); Textbook pp. 116–122",
+  "sheetTab": "History - Development of Education",
+  "chapterPath": "chapters/hist-ch4-l2-shikshya/",
+  "chapterUrl": "https://imroshanbarik.github.io/class10-hist-pol-mcq-tests/chapters/hist-ch4-l2-shikshya/",
+  "timerMinutes": 39,
+  "youtubeVideoId": "",
+  "youtubeUrl": "https://www.youtube.com/@roshanbarik",
+  "youtubeTitle": "ଶିକ୍ଷାର ବିକାଶ (Development of Education) — 39 Verified MCQs",
+  "questionCount": 39,
+  "stats": {
+    "fixedFromSource": 6,
+    "answerChangedFromSource": 3,
+    "answerFilledFromTextbook": 0,
+    "authoredFromTextbook": 0
+  },
+  "questions": [
+    {
+      "id": "hist-ch4-l2-shikshya-q1",
+      "num": 1,
+      "question": "ଗୋଟିଏ ଦେଶର ସବୁଠାରୁ ମୂଲ୍ୟବାନ ସମ୍ପଦ କ’ଣ ?",
+      "options": [
+        "ବାୟୁ ସମ୍ବଳ",
+        "ଜଳ ସମ୍ବଳ",
+        "ମାନବ ସମ୍ବଳ",
+        "ମୃତ୍ତିକା ସମ୍ବଳ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 116."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q2",
+      "num": 2,
+      "question": "ମାନବ ସମ୍ବଳକୁ ବିକଶିତ କରିବା ପାଇଁ ଆବଶ୍ୟକ ମାଧ୍ୟମଟି କ’ଣ ?",
+      "options": [
+        "ଶିକ୍ଷା ଓ ପ୍ରଶିକ୍ଷଣ",
+        "ଅର୍ଥ ଓ ଜ୍ଞାନ",
+        "ଯୋଜନା ଓ ପରିଶ୍ରମ",
+        "ସାହାଯ୍ୟ ଓ ମାର୍ଗଦର୍ଶନ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 116."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q3",
+      "num": 3,
+      "question": "୧୯୫୦ ମସିହା ବେଳକୁ ଓଡ଼ିଶାରେ କେତୋଟି ମୌଳିକ ଶିକ୍ଷା ବିଦ୍ୟାଳୟ ଖୋଲିବାର ବ୍ୟବସ୍ଥା ହେଲା ?",
+      "options": [
+        "୫୫ଟି",
+        "୬୦ଟି",
+        "୬୫ଟି",
+        "୭୦ଟି"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 116 (60 basic education schools and 6 training schools)."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q4",
+      "num": 4,
+      "question": "୧୯୫୦ ମସିହାରେ ଓଡ଼ିଶାରେ ପ୍ରାଥମିକ ବିଦ୍ୟାଳୟର ଛାତ୍ରଛାତ୍ରୀଙ୍କ ସଂଖ୍ୟା କେତେ ଥିଲା ?",
+      "options": [
+        "୪,୫୧,୯୭୭",
+        "୪,୬୧,୩୭୧",
+        "୪,୫୧,୫୪୦",
+        "୪,୭୧,୩୧୦"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 116 (10,175 primary schools with 4,51,977 students). Added 'ପ୍ରାଥମିକ ବିଦ୍ୟାଳୟର' for clarity."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q5",
+      "num": 5,
+      "question": "ନିମ୍ନୋକ୍ତ ମଧ୍ୟରୁ କେଉଁ ଶ୍ରେଣୀଗୁଡ଼ିକ ମଧ୍ୟଇଂରାଜୀ ବିଦ୍ୟାଳୟ ଅନ୍ତର୍ଭୁକ୍ତ ଥିଲା ?",
+      "options": [
+        "ପଞ୍ଚମ ଓ ଷଷ୍ଠ",
+        "ସପ୍ତମ ଓ ଅଷ୍ଟମ",
+        "ଷଷ୍ଠ ଓ ସପ୍ତମ",
+        "ଅଷ୍ଟମ ଓ ନବମ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": true,
+      "verificationNote": "CORRECTED WRONG PP ANSWER KEY: PP key gave (ଖ) ସପ୍ତମ ଓ ଅଷ୍ଟମ, but BSE textbook p. 116 explicitly states 'ଷଷ୍ଠ ଓ ସପ୍ତମ ଶ୍ରେଣୀକୁ ମଧ୍ୟ ଇଂରାଜୀ ବିଦ୍ୟାଳୟ ଅନ୍ତର୍ଭୁକ୍ତ କରାଯାଇଥିଲା'."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q6",
+      "num": 6,
+      "question": "୧୯୫୦ ମସିହା ବେଳକୁ କେଉଁ ଶ୍ରେଣୀଗୁଡ଼ିକ ହାଇସ୍କୁଲ ଅନ୍ତର୍ଭୁକ୍ତ ଥିଲା ?",
+      "options": [
+        "ଅଷ୍ଟମରୁ ଦଶମ",
+        "ଅଷ୍ଟମରୁ ଏକାଦଶ",
+        "ନବମରୁ ଏକାଦଶ",
+        "ଅଷ୍ଟମରୁ ଦ୍ଵାଦଶ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": true,
+      "verificationNote": "CORRECTED WRONG PP ANSWER KEY: PP key gave (ଗ) ନବମରୁ ଏକାଦଶ, but BSE textbook p. 116 explicitly states 'ଅଷ୍ଟମ ଠାରୁ ଏକାଦଶ ପର୍ଯ୍ୟନ୍ତ ଚାରି ବର୍ଷର ଶିକ୍ଷାକୁ ଉଚ୍ଚମାଧ୍ୟମିକ ବା ହାଇସ୍କୁଲ ଶିକ୍ଷା ଭାବରେ ଗ୍ରହଣ କରାଯାଇଥିଲା'."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q7",
+      "num": 7,
+      "question": "୧୯୫୦ ମସିହା ବେଳକୁ ଓଡ଼ିଶାରେ ମଧ୍ୟଇଂରାଜୀ ବିଦ୍ୟାଳୟରେ ଛାତ୍ରଛାତ୍ରୀଙ୍କ ସଂଖ୍ୟା କେତେ ଥିଲା ?",
+      "options": [
+        "୪୨,୭୧୨",
+        "୪୪,୪୩୭",
+        "୪୪,୧୫୨",
+        "୪୬,୭୧୨"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 116 (429 ME schools with 46,712 students)."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q8",
+      "num": 8,
+      "question": "୧୯୫୦ ମସିହା ବେଳକୁ ଆମ ରାଜ୍ୟରେ କେତୋଟି ହାଇସ୍କୁଲ ଥିଲା ?",
+      "options": [
+        "୧୫୩",
+        "୧୫୪",
+        "୧୫୫",
+        "୧୫୬"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 116 (153 high schools with 43,893 students)."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q9",
+      "num": 9,
+      "question": "କେଉଁ ଆଇନ୍ ବଳରେ ଓଡ଼ିଶା ମାଧ୍ୟମିକ ଶିକ୍ଷା ପରିଷଦ ଗଠିତ ହେଲା ?",
+      "options": [
+        "ଓଡ଼ିଶା ସେକେଣ୍ଡାରୀ ଏଜୁକେସନ୍ ଆକ୍ଟ ୧୯୫୩",
+        "ଓଡ଼ିଶା ସେକେଣ୍ଡାରୀ ଏଜୁକେସନ୍ ଆକ୍ଟ ୧୯୫୪",
+        "ଓଡ଼ିଶା ସେକେଣ୍ଡାରୀ ଏଜୁକେସନ୍ ଆକ୍ଟ ୧୯୫୫",
+        "ଓଡ଼ିଶା ସେକେଣ୍ଡାରୀ ଏଜୁକେସନ୍ ଆକ୍ଟ ୧୯୫୬"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": true,
+      "verificationNote": "CORRECTED WRONG PP ANSWER KEY: PP key gave (ଖ) ୧୯୫୪, but BSE textbook p. 116 AND PP's own long answer p. 838 explicitly state 'ଓଡ଼ିଶା ସେକେଣ୍ଡାରୀ ଏଜୁକେସନ୍ ଆକ୍ଟ ୧୯୫୩' (Orissa Secondary Education Act, 1953)."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q10",
+      "num": 10,
+      "question": "ସରକାରୀ ବିଦ୍ୟାଳୟରେ କେବେଠାରୁ ମଧ୍ୟାହ୍ନ ଭୋଜନର ବ୍ୟବସ୍ଥା କରାଯାଇଛି ?",
+      "options": [
+        "୧୯୯୦",
+        "୧୯୯୧",
+        "୧୯୯୪",
+        "୧୯୯୫"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 116 (Mid-Day Meal launched in 1995)."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q11",
+      "num": 11,
+      "question": "ଓଡ଼ିଶାରେ କେବେଠାରୁ ‘ଜିଲ୍ଲା ପ୍ରାଥମିକ ଶିକ୍ଷା ଯୋଜନା’ (DPEP) କାର୍ଯ୍ୟକାରୀ ହୋଇଛି ?",
+      "options": [
+        "୧୯୯୨",
+        "୧୯୯୫",
+        "୧୯୯୬",
+        "୨୦୦୨"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 116 (DPEP launched in Odisha in 1996)."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q12",
+      "num": 12,
+      "question": "୨୦୦୯-୧୦ ଶିକ୍ଷା ବର୍ଷରେ କେନ୍ଦ୍ର ସରକାରଙ୍କ ଦ୍ଵାରା ଆରମ୍ଭ ହୋଇଥିବା ବହୁମୁଖୀ ଶିକ୍ଷା ଯୋଜନାର ନାମ କ’ଣ ?",
+      "options": [
+        "ରାଷ୍ଟ୍ରୀୟ ମାଧ୍ୟମିକ ଶିକ୍ଷା ଅଭିଯାନ",
+        "ସର୍ବଶିକ୍ଷା ଅଭିଯାନ",
+        "ପ୍ରାଥମିକ ଶିକ୍ଷା ଅଭିଯାନ",
+        "ଉଚ୍ଚମାଧ୍ୟମିକ ଶିକ୍ଷା ଅଭିଯାନ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Normalized scrambled option order in PP p. 836 where (ଗ) appeared before (ଖ); answer remains 'କ' (RMSA). Verified against BSE textbook p. 117."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q13",
+      "num": 13,
+      "question": "ଉତ୍କଳ ବିଶ୍ୱବିଦ୍ୟାଳୟ କେବେଠାରୁ କାର୍ଯ୍ୟାରମ୍ଭ କରିଥିଲା ?",
+      "options": [
+        "୧୯୩୬",
+        "୧୯୪୩",
+        "୧୯୫୦",
+        "୧୯୫୫"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 117 (Utkal University began functioning in 1943)."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q14",
+      "num": 14,
+      "question": "କେବେ କୋରାପୁଟଠାରେ ଏକ ଇଣ୍ଟର ମିଡ଼ିଏଟ୍ ମହାବିଦ୍ୟାଳୟ ପ୍ରତିଷ୍ଠା କରାଗଲା ?",
+      "options": [
+        "୧୯୫୫",
+        "୧୯୫୬",
+        "୧୯୫୦",
+        "୧୯୫୩"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 117 & exercise p. 122 (1956)."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q15",
+      "num": 15,
+      "question": "୧୯୬୭ ମସିହାରେ କେଉଁଠାରେ ବିଶ୍ୱବିଦ୍ୟାଳୟ ପ୍ରତିଷ୍ଠା ହେଲା ?",
+      "options": [
+        "ବ୍ରହ୍ମପୁର ଓ ସମ୍ବଲପୁର",
+        "କଟକ ଓ ବ୍ରହ୍ମପୁର",
+        "ସମ୍ବଲପୁର ଓ କଟକ",
+        "ପୁରୀ ଓ ଖୋର୍ଦ୍ଧା"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 118 (Sambalpur & Berhampur Universities, 1967)."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q16",
+      "num": 16,
+      "question": "ପୁରୀଠାରେ କେବେ ବିଶ୍ୱବିଦ୍ୟାଳୟ ପ୍ରତିଷ୍ଠା ହେଲା ?",
+      "options": [
+        "୧୯୬୭",
+        "୧୯୭୭",
+        "୧୯୮୧",
+        "୧୯୯୧"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 118 (Shri Jagannath Sanskrit Vishvavidyalaya, Puri, July 7, 1981)."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q17",
+      "num": 17,
+      "question": "ଫକୀରମୋହନ ବିଶ୍ୱବିଦ୍ୟାଳୟ କେବେ ସ୍ଥାପିତ ହେଲା ?",
+      "options": [
+        "୧୯୯୦",
+        "୧୯୯୫",
+        "୧୯୯୬",
+        "୧୯୯୯"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 118 & Odisha Governor's official site (July 11, 1999)."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q18",
+      "num": 18,
+      "question": "ରେଭେନ୍ସା ମହାବିଦ୍ୟାଳୟ କେବେ ଏକକ ବିଶ୍ୱବିଦ୍ୟାଳୟରେ ରୂପାନ୍ତରିତ ହେଲା ?",
+      "options": [
+        "୨୦୦୦",
+        "୨୦୦୫",
+        "୨୦୦୬",
+        "୨୦୧୦"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified historically (Ravenshaw University came into existence on November 15, 2006 via Odisha Act 8 of 2005)."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q19",
+      "num": 19,
+      "question": "ଓଡ଼ିଶା କେନ୍ଦ୍ରୀୟ ବିଶ୍ୱବିଦ୍ୟାଳୟ କେଉଁଠାରେ ଅବସ୍ଥିତ ?",
+      "options": [
+        "କୋରାପୁଟ",
+        "ମୟୂରଭଞ୍ଜ",
+        "ଭୁବନେଶ୍ୱର",
+        "ସମ୍ବଲପୁର"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 118 (Central University of Odisha, Koraput)."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q20",
+      "num": 20,
+      "question": "ସମ୍ବଲପୁରର କେଉଁ ମହାବିଦ୍ୟାଳୟକୁ ବିଶ୍ୱବିଦ୍ୟାଳୟ ମାନ୍ୟତା ଦିଆଯାଇଛି ?",
+      "options": [
+        "ସମ୍ବଲପୁର ମହାବିଦ୍ୟାଳୟ",
+        "ରାଜେନ୍ଦ୍ର ମହାବିଦ୍ୟାଳୟ",
+        "ପଶ୍ଚିମ-ଓଡ଼ିଶା ମହାବିଦ୍ୟାଳୟ",
+        "ଗଙ୍ଗାଧର ମହାବିଦ୍ୟାଳୟ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Normalized scrambled option order in PP p. 836; answer remains 'ଘ' (Gangadhar Meher College, Sambalpur -> GM University). Verified against BSE textbook p. 118."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q21",
+      "num": 21,
+      "question": "ରମାଦେବୀ ମହିଳା ବିଶ୍ୱବିଦ୍ୟାଳୟ କେଉଁଠାରେ ଅବସ୍ଥିତ ?",
+      "options": [
+        "ଭୁବନେଶ୍ୱର",
+        "କଟକ",
+        "ବ୍ରହ୍ମପୁର",
+        "ସମ୍ବଲପୁର"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 118 (Rama Devi Women's University, Bhubaneswar)."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q22",
+      "num": 22,
+      "question": "କଟକ ସ୍ଥିତ ଶିକ୍ଷକ ପ୍ରଶିକ୍ଷଣ ମହାବିଦ୍ୟାଳୟ କେଉଁ ଶିକ୍ଷାବିତ୍‌ଙ୍କ ନାମାନୁସାରେ ନାମିତ ?",
+      "options": [
+        "ମଧୁସୂଦନ ଦାସ",
+        "କବିବର ରାଧାନାଥ ରାୟ",
+        "କବିଚନ୍ଦ୍ର କାଳୀଚରଣ ପଟ୍ଟନାୟକ",
+        "ଗୋପବନ୍ଧୁ ଦାସ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 118 (Radhanath Institute of Advanced Studies in Education)."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q23",
+      "num": 23,
+      "question": "କେବେ ରାଉରକେଲାରେ ଆଞ୍ଚଳିକ ଯାନ୍ତ୍ରିକ ମହାବିଦ୍ୟାଳୟର ଶୁଭାରମ୍ଭ କରାଗଲା ?",
+      "options": [
+        "୧୯୫୫",
+        "୧୯୬୦",
+        "୧୯୬୧",
+        "୧୯୬୨"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 119 (REC Rourkela started in 1961, now NIT Rourkela)."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q24",
+      "num": 24,
+      "question": "ରାଉରକେଲା ସ୍ଥିତ ବୈଷୟିକ ବିଶ୍ୱବିଦ୍ୟାଳୟର ନାମ କ’ଣ ?",
+      "options": [
+        "ଜାତୀୟ ବୈଷୟିକ ବିଶ୍ୱବିଦ୍ୟାଳୟ",
+        "ରାଉରକେଲା କେନ୍ଦ୍ରୀୟ ବୈଷୟିକ ବିଶ୍ୱବିଦ୍ୟାଳୟ",
+        "ବିର୍ସାମୁଣ୍ଡା ବୈଷୟିକ ବିଶ୍ୱବିଦ୍ୟାଳୟ",
+        "ବିଜୁପଟ୍ଟନାୟକ ବୈଷୟିକ ବିଶ୍ୱବିଦ୍ୟାଳୟ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 119 (BPUT, Rourkela, established 2002)."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q25",
+      "num": 25,
+      "question": "ଓଡ଼ିଶାର କେଉଁ ସ୍ଥାନରେ ଭାରତୀୟ ବୈଷୟିକ ଶିକ୍ଷାନୁଷ୍ଠାନ (IIT) ସ୍ଥାପିତ ହୋଇଛି ?",
+      "options": [
+        "କଟକ",
+        "ବ୍ରହ୍ମପୁର",
+        "ବୁର୍ଲା",
+        "ଅରୁଗୁଳ (ଭୁବନେଶ୍ୱର)"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 119 (IIT Bhubaneswar at Argul)."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q26",
+      "num": 26,
+      "question": "ବୀର ସୁରେନ୍ଦ୍ର ସାଏ ଯାନ୍ତ୍ରିକ ମହାବିଦ୍ୟାଳୟ କେଉଁଠାରେ ଅବସ୍ଥିତ ?",
+      "options": [
+        "କଟକ",
+        "ଭୁବନେଶ୍ୱର",
+        "ବୁର୍ଲା",
+        "ବ୍ରହ୍ମପୁର"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 119 (VSSUT, Burla)."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q27",
+      "num": 27,
+      "question": "ଓଡ଼ିଶା କୃଷି ଓ ବୈଷୟିକ ବିଶ୍ୱବିଦ୍ୟାଳୟ କେବେ ପ୍ରତିଷ୍ଠିତ ହେଲା ?",
+      "options": [
+        "୧୯୬୦",
+        "୧୯୬୧",
+        "୧୯୬୨",
+        "୧୯୬୩"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 119 (OUAT established in 1962)."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q28",
+      "num": 28,
+      "question": "ଓଡ଼ିଶାର କେଉଁ ସ୍ଥାନରେ କେନ୍ଦ୍ରୀୟ ଧାନ ଗବେଷଣା କେନ୍ଦ୍ର ଅବସ୍ଥିତ ?",
+      "options": [
+        "କଟକ",
+        "ଭୁବନେଶ୍ୱର",
+        "କଳାହାଣ୍ଡି",
+        "ଜଗତସିଂହପୁର"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 119 (CRRI, Cuttack)."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q29",
+      "num": 29,
+      "question": "ଓଡ଼ିଶାର କେଉଁ ସ୍ଥାନରେ ନାରିକେଳ ଗବେଷଣା କେନ୍ଦ୍ର ସ୍ଥାପିତ ହୋଇଛି ?",
+      "options": [
+        "ପୁରୀ",
+        "ପାରାଦ୍ୱୀପ",
+        "ଭୁବନେଶ୍ୱର",
+        "ସାକ୍ଷୀଗୋପାଳ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 119 (Regional Coconut Research Centre, Sakhigopal)."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q30",
+      "num": 30,
+      "question": "ସମ୍ବଲପୁର ସ୍ଥିତ ସରକାରୀ ମେଡ଼ିକାଲ କଲେଜର ନାମ କ’ଣ ?",
+      "options": [
+        "ରାଜ୍ୟ ସରକାରୀ ମେଡ଼ିକାଲ କଲେଜ",
+        "ବୀର ସୁରେନ୍ଦ୍ର ସାଏ ମେଡ଼ିକାଲ କଲେଜ",
+        "ବିର୍ସାମୁଣ୍ଡା ମେଡ଼ିକାଲ କଲେଜ",
+        "ଶ୍ରୀରାମଚନ୍ଦ୍ର ଭଞ୍ଜ ମେଡ଼ିକାଲ କଲେଜ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 119 (VSS Medical College, Burla, Sambalpur, started 1959)."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q31",
+      "num": 31,
+      "question": "ମହାରାଜ କୃଷ୍ଣଚନ୍ଦ୍ର ଗଜପତି ମେଡ଼ିକାଲ କଲେଜ କେଉଁଠାରେ ଅବସ୍ଥିତ ?",
+      "options": [
+        "କଟକ",
+        "ସମ୍ବଲପୁର",
+        "ଅନୁଗୁଳ",
+        "ବ୍ରହ୍ମପୁର"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 119 (MKCG Medical College, Berhampur, established 1962)."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q32",
+      "num": 32,
+      "question": "ସର୍ବଭାରତୀୟ ଆୟୁର୍ବିଜ୍ଞାନ ଅନୁଷ୍ଠାନ (AIIMS) ଓଡ଼ିଶାରେ କେଉଁଠାରେ ଅବସ୍ଥିତ ?",
+      "options": [
+        "ଭୁବନେଶ୍ୱର",
+        "କଟକ",
+        "ସମ୍ବଲପୁର",
+        "ବ୍ରହ୍ମପୁର"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 120 (AIIMS Bhubaneswar started teaching in 2012)."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q33",
+      "num": 33,
+      "question": "ଚିପିଲିମାଠାରେ କେଉଁ ମହାବିଦ୍ୟାଳୟ ପ୍ରତିଷ୍ଠିତ ହୋଇଛି ?",
+      "options": [
+        "ଯାନ୍ତ୍ରିକ ମହାବିଦ୍ୟାଳୟ",
+        "ଚିକିତ୍ସା ମହାବିଦ୍ୟାଳୟ",
+        "କୃଷି ମହାବିଦ୍ୟାଳୟ",
+        "ବିଜ୍ଞାନ ମହାବିଦ୍ୟାଳୟ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 119 (College of Agriculture, Chiplima)."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q34",
+      "num": 34,
+      "question": "ବ୍ୟବସାୟିକ ପରିଚାଳନା ଶିକ୍ଷା ନିମିତ୍ତ କେଉଁ ଶିକ୍ଷାନୁଷ୍ଠାନ ପ୍ରତିଷ୍ଠା କରାଗଲା ?",
+      "options": [
+        "ରାଜ୍ୟ ବ୍ୟବସାୟିକ ପରିଚାଳନା ଶିକ୍ଷା ପ୍ରତିଷ୍ଠାନ",
+        "କେନ୍ଦ୍ର ବ୍ୟବସାୟିକ ଶିକ୍ଷା ପ୍ରତିଷ୍ଠାନ",
+        "ବିଜୁପଟ୍ଟନାୟକ ବ୍ୟବସାୟିକ ଶିକ୍ଷା",
+        "ଜାଭିଅର ଇନଷ୍ଟିଚ୍ୟୁଟ ଅଫ୍ ମ୍ୟାନେଜମେଣ୍ଟ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 120 (XIMB, Bhubaneswar)."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q35",
+      "num": 35,
+      "question": "ବିଜ୍ଞାନ ଶିକ୍ଷା ଗବେଷଣା ପାଇଁ ଭୁବନେଶ୍ୱରରେ କେଉଁ ଅନୁଷ୍ଠାନ ଖୋଲାଯାଇଛି ?",
+      "options": [
+        "ରାଜ୍ୟ ବିଜ୍ଞାନ ଶିକ୍ଷା ଓ ଗବେଷଣା ପ୍ରତିଷ୍ଠାନ",
+        "କେନ୍ଦ୍ରୀୟ ବିଜ୍ଞାନ ଶିକ୍ଷା ଓ ଗବେଷଣା ପ୍ରତିଷ୍ଠାନ",
+        "ଭାରତୀୟ ବିଜ୍ଞାନ ଶିକ୍ଷା ଓ ଗବେଷଣା ପ୍ରତିଷ୍ଠାନ",
+        "ଜାତୀୟ ବିଜ୍ଞାନ ଶିକ୍ଷା ଓ ଗବେଷଣା ପ୍ରତିଷ୍ଠାନ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 120 (NISER, Bhubaneswar)."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q36",
+      "num": 36,
+      "question": "ଓଡ଼ିଶାର କେଉଁ ସ୍ଥାନରେ ଭାରତୀୟ ସୂଚନା ଓ ପ୍ରଯୁକ୍ତି ବିଦ୍ୟା ଅନୁଷ୍ଠାନ ରହିଛି ?",
+      "options": [
+        "ଭୁବନେଶ୍ୱର",
+        "କଟକ",
+        "ରାଉରକେଲା",
+        "ବ୍ରହ୍ମପୁର"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 120 (IIIT Bhubaneswar)."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q37",
+      "num": 37,
+      "question": "ଜାତୀୟ ଆଇନ ବିଶ୍ୱବିଦ୍ୟାଳୟ ଓଡ଼ିଶାରେ କେଉଁଠାରେ ଅବସ୍ଥିତ ?",
+      "options": [
+        "ଜଗତସିଂହପୁର",
+        "ଖୋର୍ଦ୍ଧା",
+        "କଟକ",
+        "ବ୍ରହ୍ମପୁର"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 120 (NLUO, Cuttack)."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q38",
+      "num": 38,
+      "question": "ଖଣିଜ ଓ ଧାତବ ପଦାର୍ଥ ଗବେଷଣା ନିମିତ୍ତ ଭୁବନେଶ୍ୱରଠାରେ କେଉଁ ଅନୁଷ୍ଠାନ ରହିଛି ?",
+      "options": [
+        "ଖଣିଜ ଓ ଧାତବ ଗବେଷଣା କେନ୍ଦ୍ର",
+        "ଆଞ୍ଚଳିକ ଗବେଷଣା ପରୀକ୍ଷାଗାର",
+        "କେନ୍ଦ୍ର ଖଣିଜ ଗବେଷଣାଗାର",
+        "ରାଜ୍ୟ ଧାତବ ଗବେଷଣା କେନ୍ଦ୍ର"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP typo 'ଗବେଷରା' -> 'ଗବେଷଣା'. Verified against BSE textbook p. 120 (Regional Research Laboratory / IMMT, Bhubaneswar)."
+    },
+    {
+      "id": "hist-ch4-l2-shikshya-q39",
+      "num": 39,
+      "question": "ଜାତୀୟ ପୁନଃ ଥଇଥାନ ପ୍ରଶିକ୍ଷଣ ଓ ଗବେଷଣା ପ୍ରତିଷ୍ଠାନ କେଉଁଠାରେ ଅବସ୍ଥିତ ?",
+      "options": [
+        "ପାରାଦ୍ୱୀପ",
+        "ଭୁବନେଶ୍ୱର",
+        "ଓଲଟପୁର",
+        "ପାରଳାଖେମୁଣ୍ଡି"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 120 (SVNIRTAR, Olatpur)."
+    }
+  ]
+}

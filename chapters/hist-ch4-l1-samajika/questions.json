@@ -1,0 +1,385 @@
+{
+  "id": "hist-ch4-l1-samajika",
+  "number": 16,
+  "chapterNum": 4,
+  "lessonNum": 1,
+  "titleOdia": "ସାମାଜିକ ବିକାଶ",
+  "titleEn": "Social Development",
+  "categoryKey": "history",
+  "categoryOdia": "ଇତିହାସ",
+  "chapterLabelOdia": "ଚତୁର୍ଥ ଅଧ୍ୟାୟ (ପ୍ରଥମ ପାଠ)",
+  "authorOdia": "ଚତୁର୍ଥ ଅଧ୍ୟାୟ (ପ୍ରଥମ ପାଠ) · PP p. 831–832 (PDF p-096–p-097); Textbook pp. 110–115",
+  "sheetTab": "History - Social Development",
+  "chapterPath": "chapters/hist-ch4-l1-samajika/",
+  "chapterUrl": "https://imroshanbarik.github.io/class10-hist-pol-mcq-tests/chapters/hist-ch4-l1-samajika/",
+  "timerMinutes": 21,
+  "youtubeVideoId": "",
+  "youtubeUrl": "https://www.youtube.com/@roshanbarik",
+  "youtubeTitle": "ସାମାଜିକ ବିକାଶ (Social Development) — 21 Verified MCQs",
+  "questionCount": 21,
+  "stats": {
+    "fixedFromSource": 4,
+    "answerChangedFromSource": 2,
+    "answerFilledFromTextbook": 0,
+    "authoredFromTextbook": 0
+  },
+  "questions": [
+    {
+      "id": "hist-ch4-l1-samajika-q1",
+      "num": 1,
+      "question": "ଗଡ଼ଜାତ ମିଶ୍ରଣ ପରେ ଓଡ଼ିଶାର ଲୋକସଂଖ୍ୟା କେତେ ହେଲା ?",
+      "options": [
+        "୧ କୋଟି ୩୭ ଲକ୍ଷ",
+        "୧ କୋଟି ୩୦ ଲକ୍ଷ",
+        "୧ କୋଟି ୨୫ ଲକ୍ଷ",
+        "୧ କୋଟି ୨୦ ଲକ୍ଷ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 110 ('କୋଟିଏ ସଇଁତିରିଶ ଲକ୍ଷ')."
+    },
+    {
+      "id": "hist-ch4-l1-samajika-q2",
+      "num": 2,
+      "question": "ଅଣଆଦିବାସୀମାନେ ଆଦିବାସୀମାନଙ୍କର ଜମିକୁ କୌଣସି ଆଳରେ ଜବରଦଖଲ କରିପାରିବେ ନାହିଁ। ଏହି ଆଇନ କେଉଁ ମସିହାରେ ପ୍ରଣୀତ ହୋଇଥିଲା ?",
+      "options": [
+        "୧୯୪୬",
+        "୧୯୪୫",
+        "୧୯୪୭",
+        "୧୯୫୦"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 110 (1947)."
+    },
+    {
+      "id": "hist-ch4-l1-samajika-q3",
+      "num": 3,
+      "question": "ଓଡ଼ିଶା ମନ୍ଦିର ପ୍ରବେଶ ଅନୁମତି ଆଇନ୍ କେବେ ପ୍ରଣୟନ କରାଗଲା ?",
+      "options": [
+        "୧୯୪୭ ମସିହା",
+        "୧୯୪୮ ମସିହା",
+        "୧୯୪୯ ମସିହା",
+        "୧୯୫୦ ମସିହା"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 111 (Orissa Temple Entry Authorisation Act, 1948)."
+    },
+    {
+      "id": "hist-ch4-l1-samajika-q4",
+      "num": 4,
+      "question": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁଟି ଭିନ୍ନ ?",
+      "options": [
+        "ସମ୍ପୂର୍ଣ୍ଣ ଗ୍ରାମ ସ୍ୱରୋଜଗାର ଯୋଜନା",
+        "ପ୍ରଧାନମନ୍ତ୍ରୀ ଗ୍ରାମ ସଡ଼କ ଯୋଜନା",
+        "ନିଶ୍ଚିତ ରୋଜଗାର ଯୋଜନା",
+        "ଅନ୍ତ୍ୟୋଦୟ ଯୋଜନା"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook pp. 111–112; the first three are rural employment/connectivity schemes, whereas Antyodaya Yojana provides subsidized rice to BPL families. Removed stray trailing dandas from PP options."
+    },
+    {
+      "id": "hist-ch4-l1-samajika-q5",
+      "num": 5,
+      "question": "କେଉଁ ଜିଲ୍ଲାର ଆଦିବାସୀମାନେ ଯୌନ ରୋଗର ଶିକାର ହେଉଥିଲେ ?",
+      "options": [
+        "କୋରାପୁଟ ଓ ବଲାଙ୍ଗୀର",
+        "ଗଞ୍ଜାମ ଓ ବଲାଙ୍ଗୀର",
+        "ଗଞ୍ଜାମ ଓ କୋରାପୁଟ",
+        "କୋରାପୁଟ ଓ ଫୁଲବାଣୀ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 111."
+    },
+    {
+      "id": "hist-ch4-l1-samajika-q6",
+      "num": 6,
+      "question": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁଟି ଗୋପବନ୍ଧୁ ଗ୍ରାମୀଣ ଯୋଜନା ସହ ସମ୍ପର୍କିତ ନୁହେଁ ?",
+      "options": [
+        "ସ୍ୱାସ୍ଥ୍ୟ",
+        "ସଡ଼କ",
+        "ପାଣି",
+        "ବିଜୁଳି"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 112 (Gopabandhu Gramin Yojana covers electricity, roads, and water — Bijuli, Sadak, Pani — not health)."
+    },
+    {
+      "id": "hist-ch4-l1-samajika-q7",
+      "num": 7,
+      "question": "ଗଡ଼ଜାତ ମିଶ୍ରଣ ପରେ ଓଡ଼ିଶାରେ ଆଦିବାସୀ ଜାତିର ଲୋକସଂଖ୍ୟା କେତେ ଲକ୍ଷ ହେଲା ?",
+      "options": [
+        "୪୦ ଲକ୍ଷ",
+        "୩୫ ଲକ୍ଷ",
+        "୨୬ ଲକ୍ଷ",
+        "୧୮ ଲକ୍ଷ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 110 (35 lakh ST, 18.6 lakh SC)."
+    },
+    {
+      "id": "hist-ch4-l1-samajika-q8",
+      "num": 8,
+      "question": "ଅପରାଧୀ ଜନଜାତି ଆଇନକୁ କେବେ ରଦ୍ଦ କରିଦିଆଗଲା ?",
+      "options": [
+        "୧୯୪୬ ମସିହା",
+        "୧୯୪୭ ମସିହା",
+        "୧୯୪୮ ମସିହା",
+        "୧୯୪୯ ମସିହା"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 110 (1949)."
+    },
+    {
+      "id": "hist-ch4-l1-samajika-q9",
+      "num": 9,
+      "question": "ଜାତୀୟ ନିଶ୍ଚିତ ଗ୍ରାମୀଣ କର୍ମନିଯୁକ୍ତି ମାଧ୍ୟମରେ ଗ୍ରାମାଞ୍ଚଳର ଲୋକଙ୍କୁ ବର୍ଷକୁ ଅନ୍ୟୁନ କେତେ ଦିନର କାମ ଯୋଗାଇ ଦେବାର ବ୍ୟବସ୍ଥା ହୋଇଛି ?",
+      "options": [
+        "୫୦",
+        "୧୦୦",
+        "୧୫୦",
+        "୨୦୦"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed duplicate option in PP p. 831 where both (A) and (C) were printed as '୫୦'; changed (C) to '୧୫୦'. Verified 100 days against BSE textbook p. 112."
+    },
+    {
+      "id": "hist-ch4-l1-samajika-q10",
+      "num": 10,
+      "question": "ଓଡ଼ିଶା ନାଗରିକ ଅଯୋଗ୍ୟତା ଦୂରୀକରଣ ଆଇନ୍ କେବେ ପ୍ରଣୟନ କରାଗଲା ?",
+      "options": [
+        "୧୯୪୬ ମସିହା",
+        "୧୯୪୫ ମସିହା",
+        "୧୯୪୭ ମସିହା",
+        "୧୯୪୯ ମସିହା"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": true,
+      "verificationNote": "CORRECTED WRONG PP ANSWER KEY: PP key gave (D) 1949, but the Orissa Removal of Civil Disabilities Act (Orissa Act XI of 1946) was enacted in 1946. Textbook p. 111 names the Act without printing a year."
+    },
+    {
+      "id": "hist-ch4-l1-samajika-q11",
+      "num": 11,
+      "question": "ଗୋତି ପ୍ରଥା ଆଇନକୁ କେବେ କଡ଼ାକଡ଼ି ଭାବେ ପାଳନ କରାଗଲା ?",
+      "options": [
+        "୧୯୪୭ ଅଗଷ୍ଟ",
+        "୧୯୪୮ ଜୁନ୍",
+        "୧୯୪୯ ଏପ୍ରିଲ",
+        "୧୯୫୦ ଜାନୁଆରୀ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 111 (June 1948)."
+    },
+    {
+      "id": "hist-ch4-l1-samajika-q12",
+      "num": 12,
+      "question": "‘ୟଜ୍’ କାହାକୁ କୁହାଯାଏ ?",
+      "options": [
+        "ଏକ ଜନଜାତି",
+        "ଏକ ଅନୁସୂଚିତ ଜାତି",
+        "ଏକ ରୋଗ",
+        "ଏକ ସାମାଜିକ ପ୍ରଥା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 111 (Yaws — a disease suffered by the Koya tribe of Koraput)."
+    },
+    {
+      "id": "hist-ch4-l1-samajika-q13",
+      "num": 13,
+      "question": "ସ୍ୱାଧୀନତା ପାଇବା ବେଳକୁ ଓଡ଼ିଶାରେ କେତେ ଭାଗ ଅନୁସୂଚିତ ଜାତିର ଲୋକ ସାକ୍ଷର ଥିଲେ ?",
+      "options": [
+        "୧.୫%",
+        "୨.୮%",
+        "୩.୩%",
+        "୪.୧%"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 111 (ST literacy 1.5%, SC literacy 3.3%)."
+    },
+    {
+      "id": "hist-ch4-l1-samajika-q14",
+      "num": 14,
+      "question": "ରାଷ୍ଟ୍ରୀୟ ସ୍ୱାସ୍ଥ୍ୟବୀମା ଯୋଜନା କେବେ ପ୍ରବର୍ତ୍ତିତ ହେଲା ?",
+      "options": [
+        "୨୦୦୧ ଏପ୍ରିଲ ୧",
+        "୨୦୦୩ ମାର୍ଚ୍ଚ ୫",
+        "୨୦୦୫ ମେ ୧୩",
+        "୨୦୦୮ ଏପ୍ରିଲ ୧"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 113 (launched April 1, 2008; implemented in Odisha from 2009–10)."
+    },
+    {
+      "id": "hist-ch4-l1-samajika-q15",
+      "num": 15,
+      "question": "ରାଷ୍ଟ୍ରୀୟ ସ୍ୱାସ୍ଥ୍ୟବୀମା ଯୋଜନା ଅନୁସାରେ ଜଣେ ହିତାଧିକାରୀଙ୍କୁ ଡାକ୍ତରଖାନାରେ ଚିକିତ୍ସା ଖର୍ଚ୍ଚ ବାବଦକୁ କେତେ ଟଙ୍କା ଭରଣା କରାଯାଇଥାଏ ?",
+      "options": [
+        "୧୦ ହଜାର",
+        "୨୦ ହଜାର",
+        "୩୦ ହଜାର",
+        "୪୦ ହଜାର"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed duplicate option in PP p. 831–832 where both (B) and (D) were printed as '୨୦ ହଜାର'; changed (D) to '୪୦ ହଜାର'. Verified Rs 30,000 against BSE textbook p. 113."
+    },
+    {
+      "id": "hist-ch4-l1-samajika-q16",
+      "num": 16,
+      "question": "ବିଜୁ ଗ୍ରାମ ଜ୍ୟୋତି ଯୋଜନାଟି କାହା ସହିତ ସମ୍ପର୍କିତ ?",
+      "options": [
+        "ସଡ଼କ ନିର୍ମାଣ",
+        "ବିଦ୍ୟୁତ୍ ସଂଯୋଗ",
+        "ପ୍ରାଥମିକ ସ୍ୱାସ୍ଥ୍ୟ",
+        "ଜଳ ଯୋଗାଣ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 112 (rural electrification)."
+    },
+    {
+      "id": "hist-ch4-l1-samajika-q17",
+      "num": 17,
+      "question": "‘ଜାତୀୟ ନିଶ୍ଚିତ ଗ୍ରାମୀଣ କର୍ମନିଯୁକ୍ତି ଯୋଜନା’ କେବେ ଆରମ୍ଭ ହେଲା ?",
+      "options": [
+        "୧୯୮୪ ମସିହା",
+        "୧୯୯୫ ମସିହା",
+        "୨୦୦୫",
+        "୨୦୧୫ ମସିହା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 112 (2005 — NREGA enacted Sept 2005)."
+    },
+    {
+      "id": "hist-ch4-l1-samajika-q18",
+      "num": 18,
+      "question": "ଅଙ୍ଗନବାଡ଼ି କ’ଣ ?",
+      "options": [
+        "ସ୍ୱୟଂସହାୟକ ଗୋଷ୍ଠୀ",
+        "ମହିଳା ସଶକ୍ତିକରଣ",
+        "ଶିଶୁମାନଙ୍କର ଶିକ୍ଷାକେନ୍ଦ୍ର",
+        "ଶିଶୁ ଶ୍ରମିକ ଗୋଷ୍ଠୀ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 112 & exercise p. 115."
+    },
+    {
+      "id": "hist-ch4-l1-samajika-q19",
+      "num": 19,
+      "question": "ଆମ ରାଜ୍ୟରେ ମଧୁବାବୁ ପେନସନ୍ ଯୋଜନା କେବେ କାର୍ଯ୍ୟକାରୀ ହେଲା ?",
+      "options": [
+        "୨୦୦୫ ଜାନୁଆରୀ ୨୬",
+        "୨୦୦୭ ମାର୍ଚ୍ଚ ୧୩",
+        "୨୦୦୮ ଜାନୁଆରୀ ୧",
+        "୨୦୦୯ ଏପ୍ରିଲ ୧୫"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 113 (January 1, 2008). Normalized spelling 'ଜାନୁୟାରୀ' to 'ଜାନୁଆରୀ'."
+    },
+    {
+      "id": "hist-ch4-l1-samajika-q20",
+      "num": 20,
+      "question": "କେଉଁ ବର୍ଷକୁ ମିଳିତ ଜାତିସଂଘ ବୃଦ୍ଧ ବ୍ୟକ୍ତିମାନଙ୍କର ବର୍ଷ ଭାବେ ପାଳନ କରିଥିଲା ?",
+      "options": [
+        "୧୯୯୯ ମସିହା",
+        "୨୦୦୦ ମସିହା",
+        "୨୦୦୧ ମସିହା",
+        "୨୦୦୨ ମସିହା"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE textbook p. 113 (1999, extended into 2000 for elderly welfare)."
+    },
+    {
+      "id": "hist-ch4-l1-samajika-q21",
+      "num": 21,
+      "question": "ଜରୁରୀକାଳୀନ ମେଡ଼ିକାଲ ଆମ୍ବୁଲାନ୍ସ ସେବା ଆମ ରାଜ୍ୟରେ କେବେଠାରୁ ଆରମ୍ଭ ହେଲା ?",
+      "options": [
+        "୨୦୧୧ ଏପ୍ରିଲ ୧୧",
+        "୨୦୧୩ ମାର୍ଚ୍ଚ ୫",
+        "୨୦୧୪ ମେ",
+        "୨୦୧୫ ମାର୍ଚ୍ଚ ୫"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": true,
+      "verificationNote": "CORRECTED WRONG PP ANSWER KEY: PP key gave (D) 2015 ମାର୍ଚ୍ଚ ୫, but BSE textbook p. 113 AND PP's own long answer p. 834 explicitly state '୨୦୧୩ ମାର୍ଚ୍ଚ ୫' (March 5, 2013)."
+    }
+  ]
+}

@@ -1,0 +1,453 @@
+{
+  "id": "hist-ch3-l3-goa-puducherry",
+  "number": 13,
+  "chapterNum": 3,
+  "lessonNum": 3,
+  "titleOdia": "ଗୋଆ ଓ ପୁଦୁଚେରୀର ମୁକ୍ତି",
+  "titleEn": "Liberation of Goa & Puducherry",
+  "categoryKey": "history",
+  "categoryOdia": "ଇତିହାସ",
+  "chapterLabelOdia": "ତୃତୀୟ ଅଧ୍ୟାୟ (ତୃତୀୟ ପାଠ)",
+  "authorOdia": "ତୃତୀୟ ଅଧ୍ୟାୟ (ତୃତୀୟ ପାଠ) · PP p-082–p-084 (print 817–819); TB pp. 91–95",
+  "sheetTab": "History - Liberation of Goa & Puducherry",
+  "chapterPath": "chapters/hist-ch3-l3-goa-puducherry/",
+  "chapterUrl": "https://imroshanbarik.github.io/class10-hist-pol-mcq-tests/chapters/hist-ch3-l3-goa-puducherry/",
+  "timerMinutes": 25,
+  "youtubeVideoId": "",
+  "youtubeUrl": "https://www.youtube.com/@roshanbarik",
+  "youtubeTitle": "ଗୋଆ ଓ ପୁଦୁଚେରୀର ମୁକ୍ତି (Liberation of Goa & Puducherry) — 25 Verified MCQs",
+  "questionCount": 25,
+  "stats": {
+    "fixedFromSource": 3,
+    "answerChangedFromSource": 0,
+    "answerFilledFromTextbook": 0,
+    "authoredFromTextbook": 0
+  },
+  "questions": [
+    {
+      "id": "hist-ch3-l3-goa-puducherry-q1",
+      "num": 1,
+      "question": "ଭାରତରେ ଥିବା ଫରାସୀ ଉପନିବେଶଗୁଡ଼ିକର ସଦର ମହକୁମା କେଉଁଠାରେ ଥିଲା ?",
+      "options": [
+        "କରାଇକଲ",
+        "ଚନ୍ଦନ ନଗର",
+        "ମାହେ",
+        "ପୁଦୁଚେରୀ (ପଣ୍ଡିଚେରୀ)"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "[PP Q1] Verified against TB p. 91: Puducherry (Pondicherry) was the headquarters of French colonies in India."
+    },
+    {
+      "id": "hist-ch3-l3-goa-puducherry-q2",
+      "num": 2,
+      "question": "ଗୋଆରେ କେଉଁ ବର୍ଷ ସାଧାରଣ ନିର୍ବାଚନ ହେଲା ?",
+      "options": [
+        "୧୯୬୦",
+        "୧୯୬୧",
+        "୧୯୬୪",
+        "୧୯୬୩"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "[PP Q2] Verified against TB p. 92 & historical fact: First general election in Goa, Daman and Diu took place in December 1963."
+    },
+    {
+      "id": "hist-ch3-l3-goa-puducherry-q3",
+      "num": 3,
+      "question": "ନିମ୍ନୋକ୍ତ ମଧ୍ୟରୁ କେଉଁଟି ଫରାସୀ ଉପନିବେଶମାନଙ୍କର ସଦର ମହକୁମା ଥିଲା ?",
+      "options": [
+        "ଚନ୍ଦନ ନଗର",
+        "ମାହେ",
+        "ପୁଦୁଚେରୀ",
+        "କରାଇକଲ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "[PP Q5] Verified against TB p. 91: Puducherry was the headquarters of French colonies in India. (Near-duplicate of PP Q1.)"
+    },
+    {
+      "id": "hist-ch3-l3-goa-puducherry-q4",
+      "num": 4,
+      "question": "କେଉଁ ଦୁଇ ଅଞ୍ଚଳକୁ ଭାରତର ରାଜନୈତିକ ପରିଧି ଭିତରକୁ ଫେରାଇ ଆଣିବା ଭାରତ ସରକାରଙ୍କ ପକ୍ଷରେ ଏକ ପ୍ରମୁଖ ଆହ୍ୱାନ ଥିଲା ?",
+      "options": [
+        "ଗୋଆ–ମାହେ",
+        "ଗୋଆ–ପଣ୍ଡିଚେରୀ",
+        "ଗୋଆ–ଡିଉ",
+        "ଗୋଆ–ଦାମନ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "[PP Q6] Verified against TB p. 91: Bringing Goa (Portuguese) and Puducherry (French) into India's political fold was a major post-independence challenge."
+    },
+    {
+      "id": "hist-ch3-l3-goa-puducherry-q5",
+      "num": 5,
+      "question": "୧୯୫୦ ମେ ୨ ତାରିଖ ଦିନ ବିଧିବଦ୍ଧ ଭାବରେ କେଉଁ ଅଞ୍ଚଳଟି ଭାରତର ଅନ୍ତର୍ଭୁକ୍ତ ହେଲା ?",
+      "options": [
+        "ଗୋଆ",
+        "ଚନ୍ଦନ ନଗର",
+        "ପଣ୍ଡିଚେରୀ",
+        "ମାହେ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "[PP Q8] Verified against TB p. 93: After the 19 June 1949 referendum (7,473 for India vs 114 for France), Chandernagore was transferred to India on 2 May 1950 (de facto; Treaty of Cession ratified 9 June 1952)."
+    },
+    {
+      "id": "hist-ch3-l3-goa-puducherry-q6",
+      "num": 6,
+      "question": "ଗୋଆର ଜନସାଧାରଣଙ୍କ ସୁଖସୁବିଧା ପାଇଁ କେଉଁମାନେ ଦୃଷ୍ଟି ଦେଉନଥିଲେ ?",
+      "options": [
+        "ଫରାସୀ",
+        "ଇଂରେଜ",
+        "ପର୍ତ୍ତୁଗୀଜ",
+        "ମରହଟ୍ଟା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "[PP Q10] Verified against TB p. 92: The Portuguese rulers neglected the welfare of the people of Goa."
+    },
+    {
+      "id": "hist-ch3-l3-goa-puducherry-q7",
+      "num": 7,
+      "question": "ପର୍ତ୍ତୁଗୀଜମାନେ କେତେ ବର୍ଷ ଧରି ଗୋଆକୁ ନିଜ ଅକ୍ତିଆରରେ ରଖିଥିଲେ ?",
+      "options": [
+        "୪୫୦ ବର୍ଷ",
+        "୫୫୦ ବର୍ଷ",
+        "୩୩୦ ବର୍ଷ",
+        "୨୨୦ ବର୍ଷ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "[PP Q12] Verified against TB p. 92: TB states 450 years of Portuguese rule (1510–1961, precisely ~451 years) ended in December 1961."
+    },
+    {
+      "id": "hist-ch3-l3-goa-puducherry-q8",
+      "num": 8,
+      "question": "‘ଆଜାଦ ଗୋମନ୍ତକ ଦଳ’ କେଉଁ ଅଞ୍ଚଳକୁ ଦଖଲ କରିଥିଲା ?",
+      "options": [
+        "ଚନ୍ଦନ ନଗର",
+        "ଦାଦ୍ରା",
+        "ନଗର ହାବେଳୀ",
+        "ନଗର କୋଏଲ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "[PP Q14] Verified against TB p. 93 & historical fact: Azad Gomantak Dal captured Nagar Haveli on 2 August 1954 (while the United Front of Goans liberated Dadra in July 1954)."
+    },
+    {
+      "id": "hist-ch3-l3-goa-puducherry-q9",
+      "num": 9,
+      "question": "ଭାସ୍କୋଡ଼ାଗାମାଙ୍କ ଜଳପଥ ଆବିଷ୍କାର ପରେ ପର୍ତ୍ତୁଗୀଜମାନେ କେଉଁ ସ୍ଥାନ ଅଧିକାର କରିବାକୁ ଅଭିଯାନ ଆରମ୍ଭ କରିଥିଲେ ?",
+      "options": [
+        "କଲିକତା",
+        "କାଲିକଟ୍",
+        "ଗୋଆ",
+        "ଚନ୍ଦନ ନଗର"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "[PP Q16] Verified against TB p. 91: Following Vasco da Gama's discovery of the sea route to India (1498), the Portuguese launched expeditions to capture Goa (conquered 1510)."
+    },
+    {
+      "id": "hist-ch3-l3-goa-puducherry-q10",
+      "num": 10,
+      "question": "ଦାଦ୍ରା ଓ ନଗର ହାବେଳୀ କେବେ ଭାରତ ସହ ମିଶିଥିଲା ?",
+      "options": [
+        "୧୯୬୧ ଅଗଷ୍ଟ ୧୧",
+        "୧୯୬୧ ଅଗଷ୍ଟ ୧୫",
+        "୧୯୬୨ ଅଗଷ୍ଟ ୧୧",
+        "୧୯୬୨ ଅଗଷ୍ଟ ୧୫"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "[PP Q20] Verified against TB p. 93 & 10th Constitutional Amendment Act, 1961: Dadra and Nagar Haveli formally merged into India as a Union Territory on 11 August 1961."
+    },
+    {
+      "id": "hist-ch3-l3-goa-puducherry-q11",
+      "num": 11,
+      "question": "କେବେ ଗୋଆର ପର୍ତ୍ତୁଗାଲ ଗଭର୍ଣ୍ଣର ଶରଣପତ୍ରରେ ସ୍ୱାକ୍ଷର କରି ଭାରତର ଶରଣାଗତ ହେଲେ ?",
+      "options": [
+        "୧୯୬୧ ଡିସେମ୍ବର ୧୮",
+        "୧୯୬୧ ଡିସେମ୍ବର ୧୯",
+        "୧୯୬୧ ଡିସେମ୍ବର ୨୫",
+        "୧୯୬୧ ଡିସେମ୍ବର ୩୧"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "[PP Q23] Fixed PP typo 'ଡିମେର' → 'ଡିସେମ୍ବର' in all four options. Verified against TB p. 92 & Q4(ଖ) p. 95: Portuguese Governor-General signed the surrender on 19 December 1961 (Goa Liberation Day)."
+    },
+    {
+      "id": "hist-ch3-l3-goa-puducherry-q12",
+      "num": 12,
+      "question": "ଗୋଆକୁ କେବେ ରାଜ୍ୟପାହ୍ୟା ପ୍ରଦାନ କରାଗଲା ?",
+      "options": [
+        "୧୯୮୭",
+        "୧୯୮୫",
+        "୧୯୯୦",
+        "୧୯୯୧"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "[PP Q25] Verified against TB p. 92 & historical fact: Goa was granted statehood on 30 May 1987, becoming the 25th state of India."
+    },
+    {
+      "id": "hist-ch3-l3-goa-puducherry-q13",
+      "num": 13,
+      "question": "ନିମ୍ନୋକ୍ତ କେଉଁଟି ଏକ ଫରାସୀ ଉପନିବେଶ ନୁହେଁ ?",
+      "options": [
+        "ମାହେ",
+        "ନଗର ହାବେଳୀ",
+        "ଚନ୍ଦନ ନଗର",
+        "କରାଇକଲ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "[PP Q26] Verified against TB p. 91: Nagar Haveli was a Portuguese enclave, whereas Mahe, Chandernagore, and Karaikal were French colonies."
+    },
+    {
+      "id": "hist-ch3-l3-goa-puducherry-q14",
+      "num": 14,
+      "question": "ଏଡ୍‌ୱାର୍ଡ଼ ଗୋବର୍ଟ ନାମକ ଫରାସୀ ଶାସକ କେଉଁଠାରେ ଜନଆନ୍ଦୋଳନକୁ ବଳ ପ୍ରୟୋଗ କରି ଦମନ କରିବାକୁ ଚେଷ୍ଟା କରିଥିଲେ ?",
+      "options": [
+        "ପୁଦୁଚେରୀ",
+        "ୟାନାମ୍ ଓ ମାହେ",
+        "ଚନ୍ଦନ ନଗର",
+        "କରାଇକଲ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "[PP Q28] Fixed PP typos 'ଏନୱାର୍ଡ଼' → 'ଏଡ୍‌ୱାର୍ଡ଼' and 'ଶାସନ' → 'ଶାସକ' to match TB p. 93. Historical caution: Actually, Édouard Goubert was a pro-merger leader (later first Chief Minister of Puducherry); the BSE Odisha textbook incorrectly portrays him as a French administrator suppressing the movement in Yanam and Mahe. Answer kept as 'ଖ' per textbook."
+    },
+    {
+      "id": "hist-ch3-l3-goa-puducherry-q15",
+      "num": 15,
+      "question": "କେଉଁ ବିଶିଷ୍ଟ ବ୍ୟକ୍ତି ପୁଦୁଚେରୀରେ ଏକ ପ୍ରସିଦ୍ଧ ଆଶ୍ରମ ପ୍ରତିଷ୍ଠା କରିଛନ୍ତି ?",
+      "options": [
+        "ମହାତ୍ମା ଗାନ୍ଧୀ",
+        "ରବୀନ୍ଦ୍ର ନାଥ ଟାଗୋର",
+        "ଶ୍ରୀ ଅରବିନ୍ଦ ଘୋଷ",
+        "ସ୍ୱାମୀ ବିବେକାନନ୍ଦ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "[PP Q30] Verified against TB p. 93 (Sri Aurobindo portrait) & historical fact: Sri Aurobindo founded the famous Sri Aurobindo Ashram in Puducherry in 1926."
+    },
+    {
+      "id": "hist-ch3-l3-goa-puducherry-q16",
+      "num": 16,
+      "question": "୧୫୧୦ ମସିହାରେ ନିମ୍ନୋକ୍ତ କିଏ ଗୋଆ ଅଧିକାର କରିଥିଲା ?",
+      "options": [
+        "ଫ୍ରାନ୍ସ",
+        "ପର୍ତ୍ତୁଗାଲ",
+        "ଇଂଲଣ୍ଡ",
+        "ହଲାଣ୍ଡ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "[PP Q33] Verified against TB p. 91 & historical fact: Portugal (Afonso de Albuquerque) captured Goa in 1510."
+    },
+    {
+      "id": "hist-ch3-l3-goa-puducherry-q17",
+      "num": 17,
+      "question": "କାହା ସହାୟତାରେ ପର୍ତ୍ତୁଗୀଜମାନେ ଗୋଆ ଅଧିକାର କରିଥିଲେ ?",
+      "options": [
+        "ହାଇଦ୍ରାବାଦର ନିଜାମ",
+        "ବିଜୟନଗରର ସମ୍ରାଟ",
+        "ତ୍ରିବାଙ୍କୁର ଶାସନ",
+        "କୋଚିନର ଶାସନ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "[PP Q34] Verified against TB p. 91: TB states the Portuguese captured Goa in 1510 with the help of the Emperor of Vijayanagara (Krishnadevaraya)."
+    },
+    {
+      "id": "hist-ch3-l3-goa-puducherry-q18",
+      "num": 18,
+      "question": "ନିମ୍ନୋକ୍ତ କେଉଁଟି ଫରାସୀ ଉପନିବେଶ ନଥିଲା ?",
+      "options": [
+        "ଫରାସୀ",
+        "ଗୋଆ",
+        "ଚନ୍ଦନ ନଗର",
+        "କରାଇକଲ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "[PP Q35] Verified against TB p. 91: Goa was a Portuguese colony, not French. Note: PP printed the odd distractor 'ଫରାସୀ' for option (A) (retained as printed)."
+    },
+    {
+      "id": "hist-ch3-l3-goa-puducherry-q19",
+      "num": 19,
+      "question": "ନିମ୍ନୋକ୍ତ ମଧ୍ୟରୁ କେଉଁଟି ମାଲାବାର ଉପକୂଳରେ ଅବସ୍ଥିତ ଥିଲା ?",
+      "options": [
+        "କରାଇକଲ",
+        "ମାହେ",
+        "ପୁଦୁଚେରୀ",
+        "ୟାନାମ୍"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "[PP Q38] Verified against TB p. 91: Mahe is on the Malabar coast (Kerala), whereas Puducherry, Karaikal, and Yanam are on the Coromandel coast."
+    },
+    {
+      "id": "hist-ch3-l3-goa-puducherry-q20",
+      "num": 20,
+      "question": "ଭାରତୀୟ ସୈନ୍ୟମାନେ କେବେ ଗୋଆରେ ପ୍ରବେଶ କଲେ ?",
+      "options": [
+        "୧୯୬୧ ଡିସେମ୍ବର ୧୮",
+        "୧୯୬୧ ଡିସେମ୍ବର ୧୯",
+        "୧୯୬୨ ଜାନୁଆରୀ ୧",
+        "୧୯୬୨ ଜାନୁଆରୀ ୨୬"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "[PP Q41] Verified against TB p. 92 & historical fact: Under Operation Vijay, Indian armed forces entered Goa on 18 December 1961; Portuguese surrender occurred the next day, 19 December 1961."
+    },
+    {
+      "id": "hist-ch3-l3-goa-puducherry-q21",
+      "num": 21,
+      "question": "କେଉଁମାନଙ୍କ ସମୟରେ ଗୋଆ ମୁସଲମାନମାନଙ୍କ ଶାସନାଧୀନ ହୋଇଥିଲା ?",
+      "options": [
+        "ତୁର୍କ",
+        "ଆଫଗାନ",
+        "ମୋଗଲ",
+        "ଖ୍‌ଲଜି"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "[PP Q43] Verified against TB p. 91: TB states Goa came under Muslim rule during the Khalji (ଖ୍‌ଲଜି) period."
+    },
+    {
+      "id": "hist-ch3-l3-goa-puducherry-q22",
+      "num": 22,
+      "question": "ଗୋଆରୁ ଭାରତୀୟ ସୈନ୍ୟ ପ୍ରତ୍ୟାହାର ପ୍ରସ୍ତାବଟି ଜାତିସଂଘର ସୁରକ୍ଷା ପରିଷଦରେ କେଉଁ ରାଷ୍ଟ୍ରର ଭିଟୋ ପ୍ରୟୋଗ ବଳରେ ଅକାମୀ ହୋଇଯାଇଥିଲା ?",
+      "options": [
+        "ଆମେରିକା",
+        "ଚୀନ",
+        "ଫ୍ରାନ୍ସ",
+        "ରୁଷ୍"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "[PP Q45] Verified against TB p. 92 & historical fact: The USSR (Russia / ରୁଷ୍) vetoed the Western resolution in the UN Security Council calling for Indian troop withdrawal from Goa on 18 December 1961."
+    },
+    {
+      "id": "hist-ch3-l3-goa-puducherry-q23",
+      "num": 23,
+      "question": "ଗୋଆ ଭାରତର କେତେ ତମ ରାଜ୍ୟ ଭାବରେ ଆତ୍ମପ୍ରକାଶ କରିଥିଲା ?",
+      "options": [
+        "୨୨",
+        "୨୫",
+        "୨୬",
+        "୨୩"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "[PP Q47] Verified against TB p. 92 & historical fact: On 30 May 1987, Goa became the 25th state of India."
+    },
+    {
+      "id": "hist-ch3-l3-goa-puducherry-q24",
+      "num": 24,
+      "question": "‘ଗୋଆ ମିଳିତ ସାମ୍ମୁଖ୍ୟ’ କେବେ ଦାଦ୍ରା ଅନ୍ତଃକ୍ଷେତ୍ରକୁ ନିଜ ଅକ୍ତିଆରକୁ ଆଣିଥିଲା ?",
+      "options": [
+        "୧୯୫୪ ଜୁଲାଇ ୨୫",
+        "୧୯୫୬ ଜାନୁଆରୀ ୨୬",
+        "୧୯୬୧ ଜୁନ ୨୩",
+        "୧୯୬୨ ଡିସେମ୍ବର ୩୦"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "[PP Q48] Added missing opening single quote before 'ଗୋଆ'. Verified against TB p. 93 ('୧୯୫୪ ମସିହା ଜୁଲାଇ ୨୫'). Historical note: Most historical records date the liberation of Dadra by the United Front of Goans to 22 July 1954; kept '୧୯୫୪ ଜୁଲାଇ ୨୫' per textbook (sole 1954 option)."
+    },
+    {
+      "id": "hist-ch3-l3-goa-puducherry-q25",
+      "num": 25,
+      "question": "ପୁଦୁଚେରୀର କ୍ଷେତ୍ରଫଳ କେତେ ବର୍ଗ କିଲୋମିଟର ?",
+      "options": [
+        "୩୮୦ ବର୍ଗ କି.ମି.",
+        "୪୨୬ ବର୍ଗ କି.ମି.",
+        "୪୮୯ ବର୍ଗ କି.ମି.",
+        "୫୨୩ ବର୍ଗ କି.ମି."
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "[PP Q50] Verified visually against BOTH PP p-083 and TB p. 93 info box: both print ୪୮୯ ବର୍ଗ କିଲୋମିଟର (489 sq km). Historical note: modern official area of Puducherry UT is ~490 sq km (TB p. 91 lists total earlier French Indian area incl. Chandernagore as 510 sq km)."
+    }
+  ]
+}

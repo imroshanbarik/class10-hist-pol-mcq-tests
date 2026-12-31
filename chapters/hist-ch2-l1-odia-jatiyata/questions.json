@@ -1,0 +1,402 @@
+{
+  "id": "hist-ch2-l1-odia-jatiyata",
+  "number": 7,
+  "chapterNum": 2,
+  "lessonNum": 1,
+  "titleOdia": "ଓଡ଼ିଆ ଜାତୀୟତାର ବିକାଶ",
+  "titleEn": "Growth of Odia Nationalism",
+  "categoryKey": "history",
+  "categoryOdia": "ଇତିହାସ",
+  "chapterLabelOdia": "ଦ୍ଵିତୀୟ ଅଧ୍ୟାୟ (ପ୍ରଥମ ପାଠ)",
+  "authorOdia": "ଦ୍ଵିତୀୟ ଅଧ୍ୟାୟ (ପ୍ରଥମ ପାଠ) · PP 779-780 (p-044..p-045) | TB 48-53",
+  "sheetTab": "History - Growth of Odia Nationalism",
+  "chapterPath": "chapters/hist-ch2-l1-odia-jatiyata/",
+  "chapterUrl": "https://imroshanbarik.github.io/class10-hist-pol-mcq-tests/chapters/hist-ch2-l1-odia-jatiyata/",
+  "timerMinutes": 22,
+  "youtubeVideoId": "",
+  "youtubeUrl": "https://www.youtube.com/@roshanbarik",
+  "youtubeTitle": "ଓଡ଼ିଆ ଜାତୀୟତାର ବିକାଶ (Growth of Odia Nationalism) — 22 Verified MCQs",
+  "questionCount": 22,
+  "stats": {
+    "fixedFromSource": 5,
+    "answerChangedFromSource": 0,
+    "answerFilledFromTextbook": 15,
+    "authoredFromTextbook": 7
+  },
+  "questions": [
+    {
+      "id": "hist-ch2-l1-odia-jatiyata-q1",
+      "num": 1,
+      "question": "ମଧ୍ୟଯୁଗୀୟ ଓଡ଼ିଶାରେ କେଉଁ ମହାନ ରାଜବଂଶ ଶାସନ କରୁଥିଲେ ?",
+      "options": [
+        "ଗଙ୍ଗବଂଶ ଓ ସୂର୍ଯ୍ୟବଂଶ",
+        "ସୂର୍ଯ୍ୟବଂଶ ଓ ଚାଲୁକ୍ୟ ବଂଶ",
+        "ଗଙ୍ଗବଂଶ ଓ ଆର୍ଯ୍ୟବଂଶ",
+        "ଗଙ୍ଗବଂଶ ଓ ଚାଲୁକ୍ୟ ବଂଶ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE Odisha Textbook p.48: 'ମଧ୍ୟଯୁଗୀୟ ଓଡ଼ିଶା ମହାନ୍ ଗଙ୍ଗବଂଶ ତଥା ସୂର୍ଯ୍ୟବଂଶୀ ନରପତିଙ୍କ କୃତିତ୍ୱରେ ଉଜ୍ଜ୍ୱଳ ଥିଲା।' (No answer key printed in PP for L1.)"
+    },
+    {
+      "id": "hist-ch2-l1-odia-jatiyata-q2",
+      "num": 2,
+      "question": "ଓଡ଼ିଶା କେବେ ପରାଧୀନ ହେଲା ?",
+      "options": [
+        "୧୮୦୩",
+        "୧୫୬୮",
+        "୧୨୬୫",
+        "୧୫୯୩"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.48: '୧୫୬୮ ମସିହାରେ ଓଡ଼ିଶା ତା’ର ସ୍ୱାଧୀନତା ହରାଇଲା।'"
+    },
+    {
+      "id": "hist-ch2-l1-odia-jatiyata-q3",
+      "num": 3,
+      "question": "ନିମ୍ନୋକ୍ତ ମଧ୍ୟରୁ କେଉଁ କ୍ରମରେ ବିଦେଶୀ ଶାସକ ଓଡ଼ିଶାରେ ରାଜତ୍ୱ କଲେ ?",
+      "options": [
+        "ଇଂରେଜ, ମୋଗଲ, ମରହଟ୍ଟା, ଆଫଗାନ",
+        "ମୋଗଲ, ଆଫଗାନ, ମରହଟ୍ଟା, ଇଂରେଜ",
+        "ମରହଟ୍ଟା, ମୋଗଲ, ଆଫଗାନ, ଇଂରେଜ",
+        "ଆଫଗାନ, ମୋଗଲ, ମରହଟ୍ଟା, ଇଂରେଜ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP font glitches: 'ଆ’ଗାନ' -> 'ଆଫଗାନ' and 'ମୋଲ' (option ଖ) -> 'ମୋଗଲ'. Verified against TB p.48: 'ପ୍ରଥମେ ଆଫଗାନ ଓ ପରେ ପରେ ମୋଗଲ ଓ ମରହଟ୍ଟା ଶାସକ ରାଜତ୍ୱ କଲେ। ୧୮୦୩ ରେ ଓଡ଼ିଶା ଇଂରେଜମାନଙ୍କ ଦ୍ୱାରା ଅଧିକୃତ ହେଲା।'"
+    },
+    {
+      "id": "hist-ch2-l1-odia-jatiyata-q4",
+      "num": 4,
+      "question": "କେବେ ଓଡ଼ିଶାରେ ନ’ଅଙ୍କ ଦୁର୍ଭିକ୍ଷ ପଡ଼ିଥିଲା ?",
+      "options": [
+        "୧୯୬୫",
+        "୧୮୬୬",
+        "୧୭୬୬",
+        "୧୭୭୯"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP #5. Verified against TB p.48: '୧୮୬୬ ମସିହାର ନ’ଅଙ୍କ ଦୁର୍ଭିକ୍ଷର ଭୟାବହତା...'"
+    },
+    {
+      "id": "hist-ch2-l1-odia-jatiyata-q5",
+      "num": 5,
+      "question": "କେବେ କଟକରେ ଏକ ହିତକାରୀ ଦାତବ୍ୟ ବିଦ୍ୟାଳୟ ପ୍ରତିଷ୍ଠିତ ହୋଇଥିଲା ?",
+      "options": [
+        "୧୮୦୩",
+        "୧୮୪୧",
+        "୧୮୨୩",
+        "୧୮୫୪"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP #6. Verified against TB p.48 & TB Exercise p.53 Q.4(କ): '୧୮୨୩ରେ ଖ୍ରୀଷ୍ଟିଆନ୍ ଧର୍ମପ୍ରଚାରକମାନେ କଟକରେ ଏକ ହିତକାରୀ ଦାତବ୍ୟ ବିଦ୍ୟାଳୟ ପ୍ରତିଷ୍ଠା କଲେ।'"
+    },
+    {
+      "id": "hist-ch2-l1-odia-jatiyata-q6",
+      "num": 6,
+      "question": "କିଏ କଟକରେ ଏକ ହିତକାରୀ ଦାତବ୍ୟ ବିଦ୍ୟାଳୟ ପ୍ରତିଷ୍ଠିତ କରାଇଥିଲେ ?",
+      "options": [
+        "ବ୍ରିଟିଶ ସରକାର",
+        "ସୁଭାଷ ବୋଷ",
+        "ଖ୍ରୀଷ୍ଟିଆନ୍ ଧର୍ମ ପ୍ରଚାରକ",
+        "ମଧୁବାବୁ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP #7. Verified against TB p.48: 'ଖ୍ରୀଷ୍ଟିଆନ୍ ଧର୍ମପ୍ରଚାରକମାନେ କଟକରେ ଏକ ହିତକାରୀ ଦାତବ୍ୟ ବିଦ୍ୟାଳୟ ପ୍ରତିଷ୍ଠା କଲେ।'"
+    },
+    {
+      "id": "hist-ch2-l1-odia-jatiyata-q7",
+      "num": 7,
+      "question": "୧୮୩୦ ମସିହାରେ ବୌଦ୍ଧିକ ବିକାଶ ବାଧା ପ୍ରାପ୍ତ ହେବାର କାରଣ କ’ଣ ଥିଲା ?",
+      "options": [
+        "ସରକାରୀ ସ୍ତରରେ ଅବହେଳା",
+        "ହିନ୍ଦୀ ଭାଷାର ବହୁଳ ବ୍ୟବହାର",
+        "ଇଂରାଜୀ ଭାଷାର ଲୋକପ୍ରିୟତା",
+        "ଓଡ଼ିଆ ରକ୍ଷଣଶୀଳ ପରିବାରର ଉପେକ୍ଷା"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP #8. Fixed PP typo in option (ଗ): 'ଭାଷଣର' -> 'ଭାଷାର'. Verified against TB p.48: '୧୮୩୦ ମସିହାରେ ଓଡ଼ିଆ ରକ୍ଷଣଶୀଳ ସଂପ୍ରଦାୟର ଉପେକ୍ଷା ଫଳରେ ବୌଦ୍ଧିକ ବିକାଶ ବାଧା ପ୍ରାପ୍ତ ହୋଇଥିଲା।' (PP writes 'ପରିବାରର' for TB's 'ସଂପ୍ରଦାୟର'.)"
+    },
+    {
+      "id": "hist-ch2-l1-odia-jatiyata-q8",
+      "num": 8,
+      "question": "୧୮୫୪ ମସିହାରେ ଭାରତୀୟ ଶିକ୍ଷା ବ୍ୟବସ୍ଥାରେ କେଉଁ ଉଲ୍ଲେଖନୀୟ ପରିବର୍ତ୍ତନର ଶୁଭାରମ୍ଭ ହୋଇଥିଲା ?",
+      "options": [
+        "ଇଂରାଜୀ ଭାଷାର ବାଧ୍ୟତାମୂଳକ ବ୍ୟବହାର",
+        "ମାତୃଭାଷା ଶିକ୍ଷାକୁ ଅଗ୍ରାଧିକାର",
+        "ବାଧ୍ୟତାମୂଳକ ଯୋଗ ଶିକ୍ଷା",
+        "ଚାର୍ଲ୍ସ ଉଡ୍‌ଙ୍କ ପାଠ୍ୟକ୍ରମ ସଂସ୍କାର ନିୟମ ପ୍ରଣୟନ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP #10. Fixed PP font glitches: 'ବାତ୍ମାମୂଳକ' -> 'ବାଧ୍ୟତାମୂଳକ' in options (କ) and (ଗ); added space in 'ଶୁଭାରମ୍ଭ ହୋଇଥିଲା'. Verified against TB p.48: '୧୮୫୪ ମସିହାରେ ଚାର୍ଲ୍ସ ଉଡ୍‌ଙ୍କ ପାଠ୍ୟକ୍ରମ ସଂସ୍କାର ନିୟମ ପ୍ରଣୟନ...'"
+    },
+    {
+      "id": "hist-ch2-l1-odia-jatiyata-q9",
+      "num": 9,
+      "question": "୧୮୫୮ ମସିହାରେ ଓଡ଼ିଶାରେ କେଉଁ ଜିଲ୍ଲାରେ ଜିଲ୍ଲା ସ୍କୁଲ ଥିଲା ?",
+      "options": [
+        "କଟକ, ପୁରୀ, ଭଦ୍ରକ",
+        "କଟକ, ଭଦ୍ରକ, ବାଲେଶ୍ୱର",
+        "କଟକ, ପୁରୀ, ବାଲେଶ୍ୱର",
+        "ଭଦ୍ରକ, ପୁରୀ, ବାଲେଶ୍ୱର"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP #13. Verified against TB p.48: '୧୮୫୮ ମସିହାରେ ଓଡ଼ିଶାରେ ପୁରୀ, କଟକ ଓ ବାଲେଶ୍ୱର ଜିଲ୍ଲାର ସଦର ମହକୁମାରେ ଥିବା ଗୋଟିଏ ଲେଖାଏଁ ଜିଲ୍ଲା ସ୍କୁଲ ସମେତ ସରକାରୀ ଓ ସାହାଯ୍ୟପ୍ରାପ୍ତ ବିଦ୍ୟାଳୟ ଏହିପରି ମୋଟ୍ ୩୩ଟି ବିଦ୍ୟାଳୟ ଥିଲା।'"
+    },
+    {
+      "id": "hist-ch2-l1-odia-jatiyata-q10",
+      "num": 10,
+      "question": "କେବେ କଟକର ଉଚ୍ଚ ମାଧ୍ୟମିକ ବିଦ୍ୟାଳୟରେ ଶିକ୍ଷାଦାନ ଆରମ୍ଭ ହେଲା ?",
+      "options": [
+        "୧୮୬୮ ଜାନୁଆରୀ ୨୦",
+        "୧୮୬୮ ମାର୍ଚ୍ଚ ୨୨",
+        "୧୮୬୯ ଜାନୁଆରୀ ୧୨",
+        "୧୮୬୯ ମାର୍ଚ୍ଚ ୨୨"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP #17. Fixed duplicate date option glitch note — PP printed '୧୮୬୮ ମାର୍ଚ୍ଚ ୨୨' for both (ଖ) and (ଘ); changed duplicate distractor (ଘ) to '୧୮୬୯ ମାର୍ଚ୍ଚ ୨୨' for distinct options. Verified against TB p.48: '୧୮୬୮ ଜାନୁଆରୀ ୨୦ ରୁ ଏଠାରେ ମାତ୍ର ୬ ଜଣ ଛାତ୍ରଙ୍କୁ ନେଇ ଶିକ୍ଷାଦାନ ଆରମ୍ଭ ହେଲା।'"
+    },
+    {
+      "id": "hist-ch2-l1-odia-jatiyata-q11",
+      "num": 11,
+      "question": "ଓଡ଼ିଶାର ଆଧୁନିକ ଶିକ୍ଷିତ ଯୁବଗୋଷ୍ଠୀର ସଂକଳ୍ପ କ’ଣ ଥିଲା ?",
+      "options": [
+        "ଇଂରାଜୀ ଶିକ୍ଷାର ପ୍ରସାର",
+        "ଜାତୀୟ ଚେତନାର ଅଭିବୃଦ୍ଧି",
+        "ନୂତନ ଶିକ୍ଷାନୁଷ୍ଠାନ ସୃଷ୍ଟି",
+        "ସ୍ୱଦେଶୀ ଦ୍ରବ୍ୟ ବ୍ୟବହାର"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP #26. Fixed PP typo: 'ସଂକଚ୍ଛ' -> 'ସଂକଳ୍ପ'. Verified against TB p.49: 'ସେହି ଗୋଷ୍ଠୀର ସଂକଳ୍ପ ଥିଲା ଅନ୍ୟାୟ ଅନୀତି ବିରୋଧରେ ସ୍ୱର ଉତ୍ତୋଳନ କରିବା ସଙ୍ଗେ ସଙ୍ଗେ ଜାତୀୟ ଚେତନାର ଅଭିବୃଦ୍ଧି କରିବା।'"
+    },
+    {
+      "id": "hist-ch2-l1-odia-jatiyata-q12",
+      "num": 12,
+      "question": "ମୁଖ୍ୟତଃ କେଉଁ ଅଞ୍ଚଳଗୁଡ଼ିକୁ ନେଇ ଓଡ଼ିଶା ଇଂରେଜମାନଙ୍କ ଦ୍ୱାରା ଶାସିତ ହେଉଥିଲା ?",
+      "options": [
+        "ଗଞ୍ଜାମ, ପୁରୀ, କଟକ",
+        "କଟକ, ବାଲେଶ୍ୱର, ସମ୍ବଲପୁର",
+        "ପୁରୀ, କଟକ, ବାଲେଶ୍ୱର",
+        "ପୁରୀ, ଗଞ୍ଜାମ, ସମ୍ବଲପୁର"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP #36. Verified against TB p.49-50 & TB Exercise p.53 Q.4(ଗ): 'ଓଡ଼ିଶା ମୁଖ୍ୟତଃ କଟକ, ପୁରୀ ଓ ବାଲେଶ୍ୱରକୁ ନେଇ ଶାସିତ ହେଉଥିଲା।'"
+    },
+    {
+      "id": "hist-ch2-l1-odia-jatiyata-q13",
+      "num": 13,
+      "question": "କେବେ କଟକର କଲେକ୍ଟର ବଙ୍ଗଳାଭାଷାକୁ ସରକାରୀ ଭାଷା ରୂପେ ସ୍ୱୀକୃତି ଦେଇଥିଲେ ?",
+      "options": [
+        "୧୮୦୩",
+        "୧୮୪୯",
+        "୧୮୬୬",
+        "୧୮୬୮"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP #38. Verified against TB p.50 & TB Exercise p.53 Q.4(ଘ): '୧୮୪୯ରେ କଟକର କଲେକ୍ଟର ବଙ୍ଗଳାଭାଷାକୁ ସରକାରୀ ଭାଷାରୂପେ ସ୍ୱୀକୃତି ପ୍ରଦାନ କରିଥିଲେ।'"
+    },
+    {
+      "id": "hist-ch2-l1-odia-jatiyata-q14",
+      "num": 14,
+      "question": "“ଭଞ୍ଜନଗର”ର ପୁରାତନ ନାମ କ’ଣ ଥିଲା ?",
+      "options": [
+        "ରସୁଲକୋଣ୍ଡା",
+        "ରଙ୍ଗେଇଲୁଣ୍ଡା",
+        "କବିସୂର୍ଯ୍ୟ ନଗର",
+        "ବଳଦେବ ନଗର"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP #41. Verified against TB p.50: 'ରସୁଲକୋଣ୍ଡା (ବର୍ତ୍ତମାନର ଭଞ୍ଜନଗର)'।"
+    },
+    {
+      "id": "hist-ch2-l1-odia-jatiyata-q15",
+      "num": 15,
+      "question": "ସମ୍ବଲପୁର ଜିଲ୍ଲାରେ ହିନ୍ଦୀକୁ ସରକାରୀ ଭାଷାରୂପେ ପ୍ରଚଳନ କରାଯିବାର କାରଣ କ’ଣ ଥିଲା ?",
+      "options": [
+        "ହିନ୍ଦୀ ରାଷ୍ଟ୍ରଭାଷାର ମାନ୍ୟତା ଲାଭ",
+        "ଇଂରାଜୀ ଭାଷା ଶିକ୍ଷାର କାଠିନ୍ୟତା",
+        "ହିନ୍ଦୀ ଭାଷୀ ସରକାରୀ କର୍ମଚାରୀଙ୍କ ସମର୍ଥନ",
+        "ଓଡ଼ିଆମାନଙ୍କୁ ହିନ୍ଦୀ ଶିକ୍ଷା ପ୍ରଦାନ ଉଦ୍ଦେଶ୍ୟ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP #43. Verified against TB p.50: 'କାରଣ ହିନ୍ଦୀ ଭାଷୀ ସରକାରୀ କର୍ମଚାରୀମାନେ ଓଡ଼ିଆ ଭାଷାରେ କାର୍ଯ୍ୟ କରିବାକୁ ରାଜି ହେଉ ନଥିଲେ।'"
+    },
+    {
+      "id": "hist-ch2-l1-odia-jatiyata-q16",
+      "num": 16,
+      "question": "କିଏ “ବୋଧଦାୟିନୀ”ର ସମ୍ପାଦକ ଥିଲେ ?",
+      "options": [
+        "ଫକୀରମୋହନ ସେନାପତି",
+        "ରାଧାନାଥ ରାୟ",
+        "ଗୌରୀଶଙ୍କର ରାୟ",
+        "ନୀଳମଣି ବିଦ୍ୟାରତ୍ନ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB Exercise p.53 Q.4(ଖ) & TB p.49: '୧୮୬୮ରେ ବାଲେଶ୍ୱରରେ ଫକୀର ମୋହନ ସେନାପତିଙ୍କ ସଂପାଦନାରେ ସମ୍ବାଦ ବାହିକା, ବୋଧଦାୟିନୀ... ପ୍ରକାଶିତ ହୋଇଥିଲା।'"
+    },
+    {
+      "id": "hist-ch2-l1-odia-jatiyata-q17",
+      "num": 17,
+      "question": "ଓଡ଼ିଶାର ପ୍ରଥମ ସ୍ନାତକ, ସ୍ନାତକୋତ୍ତର (ଏମ୍.ଏ.) ଓ ଆଇନ୍ ଡିଗ୍ରୀଧାରୀ (ବି.ଏଲ୍.) କିଏ ଥିଲେ ?",
+      "options": [
+        "ଗୌରୀଶଙ୍କର ରାୟ",
+        "ମଧୁସୂଦନ ଦାସ",
+        "ଫକୀରମୋହନ ସେନାପତି",
+        "ଗୋପବନ୍ଧୁ ଦାସ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.49: Madhusudan Das passed B.A. (1870), M.A. (1873), and B.L. (1878) from Calcutta University."
+    },
+    {
+      "id": "hist-ch2-l1-odia-jatiyata-q18",
+      "num": 18,
+      "question": "ଓଡ଼ିଶାରେ ପ୍ରଥମ ମୁଦ୍ରଣଯନ୍ତ୍ର “କଟକ ମିଶନ ପ୍ରେସ୍” କେବେ ପ୍ରତିଷ୍ଠିତ ହୋଇଥିଲା ?",
+      "options": [
+        "୧୮୨୩",
+        "୧୮୩୭",
+        "୧୮୫୪",
+        "୧୮୬୬"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.49: '୧୮୩୭ ମସିହାରେ ଓଡ଼ିଶାରେ ପ୍ରଥମ ମୁଦ୍ରଣଯନ୍ତ୍ର କଟକ ମିଶନ ପ୍ରେସ୍ ନାମରେ ପ୍ରତିଷ୍ଠିତ ହେଲା।'"
+    },
+    {
+      "id": "hist-ch2-l1-odia-jatiyata-q19",
+      "num": 19,
+      "question": "୧୮୬୬ ମସିହାରେ କଟକରୁ କାହା ସମ୍ପାଦନାରେ “ଉତ୍କଳ ଦୀପିକା” ପ୍ରକାଶିତ ହୋଇଥିଲା ?",
+      "options": [
+        "ଗୌରୀଶଙ୍କର ରାୟ",
+        "ନୀଳମଣି ବିଦ୍ୟାରତ୍ନ",
+        "ଫକୀରମୋହନ ସେନାପତି",
+        "ରାଧାନାଥ ରାୟ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.49: '୧୮୬୬ରେ କଟକରେ ଗୌରୀଶଙ୍କର ରାୟଙ୍କ ସମ୍ପାଦନାରେ ଉତ୍କଳ ଦୀପିକା... ପ୍ରକାଶିତ ହୋଇଥିଲା।'"
+    },
+    {
+      "id": "hist-ch2-l1-odia-jatiyata-q20",
+      "num": 20,
+      "question": "୧୮୮୯ ମସିହାରେ ବାମଣ୍ଡାରୁ କିଏ “ସମ୍ବଲପୁର ହିତୈଷିଣୀ” ପ୍ରକାଶ କରିଥିଲେ ?",
+      "options": [
+        "ଗଙ୍ଗାଧର ମେହେର",
+        "ନୀଳମଣି ବିଦ୍ୟାରତ୍ନ",
+        "ଗୌରୀଶଙ୍କର ରାୟ",
+        "ମଧୁସୂଦନ ରାଓ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.49: '୧୮୮୯ରେ ନୀଳମଣି ବିଦ୍ୟାରତ୍ନଙ୍କ ଦ୍ୱାରା ବାମଣ୍ଡାରୁ ସମ୍ବଲପୁର ହିତୈଷିଣୀ ଆଦି ସମ୍ବାଦପତ୍ର ପ୍ରକାଶିତ ହୋଇଥିଲା।'"
+    },
+    {
+      "id": "hist-ch2-l1-odia-jatiyata-q21",
+      "num": 21,
+      "question": "ସତ୍ୟ ମହିମା ଧର୍ମର ପ୍ରଧାନ ପ୍ରବର୍ତ୍ତକ ଓ ମୁଖ୍ୟ ପ୍ରଚାରକ ଯଥାକ୍ରମେ କିଏ ଥିଲେ ?",
+      "options": [
+        "ଭୀମଭୋଇ ଓ ମହିମା ଗୋସ୍ୱାମୀ",
+        "ମହିମା ଗୋସ୍ୱାମୀ ଓ ଭୀମଭୋଇ",
+        "ଭୀମଭୋଇ ଓ ରାଧାନାଥ ରାୟ",
+        "ମହିମା ଗୋସ୍ୱାମୀ ଓ ଗଙ୍ଗାଧର ମେହେର"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.51: 'ଏହି ଧର୍ମର ପ୍ରଧାନ ପ୍ରବର୍ତ୍ତକ ଥିଲେ ମହିମା ଗୋସ୍ୱାମୀ। ... ଭୀମଭୋଇ ଥିଲେ ଏହି ଧର୍ମର ଜଣେ ମୁଖ୍ୟ ପ୍ରଚାରକ।'"
+    },
+    {
+      "id": "hist-ch2-l1-odia-jatiyata-q22",
+      "num": 22,
+      "question": "ଭାଇସରାୟ ଲର୍ଡ ରିପନ୍‌ଙ୍କୁ ସ୍ଥାନୀୟ ସ୍ୱାୟତ୍ତ ଶାସନ ବ୍ୟବସ୍ଥା ପାଇଁ ଧନ୍ୟବାଦ ଦେବା ଉଦ୍ଦେଶ୍ୟରେ କେବେ ଓ କେଉଁଠାରେ ଏକ ବିରାଟ ସାଧାରଣ ସଭା ଆୟୋଜିତ ହୋଇଥିଲା ?",
+      "options": [
+        "୧୮୮୨ ଜୁନ୍ ୩୦, କଟକ",
+        "୧୮୮୨ ଅଗଷ୍ଟ ୧୬, କଟକ",
+        "୧୮୮୬ ଡିସେମ୍ବର ୨୮, କଲିକତା",
+        "୧୯୦୦ ସେପ୍ଟେମ୍ବର, ରସୁଲକୋଣ୍ଡା"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.51: 'ଲର୍ଡ ରିପନ୍‌ଙ୍କୁ ଏହି ଜନହିତୈଷୀ ପଦକ୍ଷେପ ପାଇଁ ପ୍ରଶଂସା ଓ ଧନ୍ୟବାଦ ଜଣାଇବା ଉଦ୍ଦେଶ୍ୟରେ ୧୮୮୨ ଜୁନ୍ ୩୦ରେ କଟକରେ ଏକ ବିରାଟ ସାଧାରଣ ସଭା ଆୟୋଜିତ ହୋଇଥିଲା।'"
+    }
+  ]
+}

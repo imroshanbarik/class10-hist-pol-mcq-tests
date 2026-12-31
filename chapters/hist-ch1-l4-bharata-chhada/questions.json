@@ -1,0 +1,521 @@
+{
+  "id": "hist-ch1-l4-bharata-chhada",
+  "number": 4,
+  "chapterNum": 1,
+  "lessonNum": 4,
+  "titleOdia": "ଭାରତ ଛାଡ଼ ଆନ୍ଦୋଳନ ଏବଂ ଏଥିରେ ଓଡ଼ିଶାର ଭୂମିକା",
+  "titleEn": "Quit India Movement & Odisha",
+  "categoryKey": "history",
+  "categoryOdia": "ଇତିହାସ",
+  "chapterLabelOdia": "ପ୍ରଥମ ଅଧ୍ୟାୟ (ଚତୁର୍ଥ ପାଠ)",
+  "authorOdia": "ପ୍ରଥମ ଅଧ୍ୟାୟ (ଚତୁର୍ଥ ପାଠ) · PP pp. 761–763 (p-026..p-028); TB pp. 26–34",
+  "sheetTab": "History - Quit India Movement & Odisha",
+  "chapterPath": "chapters/hist-ch1-l4-bharata-chhada/",
+  "chapterUrl": "https://imroshanbarik.github.io/class10-hist-pol-mcq-tests/chapters/hist-ch1-l4-bharata-chhada/",
+  "timerMinutes": 29,
+  "youtubeVideoId": "",
+  "youtubeUrl": "https://www.youtube.com/@roshanbarik",
+  "youtubeTitle": "ଭାରତ ଛାଡ଼ ଆନ୍ଦୋଳନ ଏବଂ ଏଥିରେ ଓଡ଼ିଶାର ଭୂମିକା (Quit India Movement & Odisha) — 29 Verified MCQs",
+  "questionCount": 29,
+  "stats": {
+    "fixedFromSource": 12,
+    "answerChangedFromSource": 3,
+    "answerFilledFromTextbook": 0,
+    "authoredFromTextbook": 3
+  },
+  "questions": [
+    {
+      "id": "hist-ch1-l4-bharata-chhada-q1",
+      "num": 1,
+      "question": "କେଉଁ ଆନ୍ଦୋଳନଟି ଇତିହାସରେ ‘ଅଗଷ୍ଟ ବିପ୍ଳବ’ ନାମରେ ଖ୍ୟାତ ?",
+      "options": [
+        "ଭାରତ ଛାଡ଼",
+        "ସ୍ୱଦେଶୀ",
+        "ଆଇନ ଅମାନ୍ୟ",
+        "ଅସହଯୋଗ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.26 (Quit India = August Revolution)."
+    },
+    {
+      "id": "hist-ch1-l4-bharata-chhada-q2",
+      "num": 2,
+      "question": "ଦ୍ଵିତୀୟ ବିଶ୍ଵଯୁଦ୍ଧ କେବେ ଆରମ୍ଭ ହୋଇଥିଲା ?",
+      "options": [
+        "୧୯୩୬ ଅଗଷ୍ଟ ୧୩",
+        "୧୯୩୮ ମାର୍ଚ୍ଚ ୧୩",
+        "୧୯୩୯ ସେପ୍ଟେମ୍ବର ୦୩",
+        "୧୯୩୯ ଅକ୍ଟୋବର ୧୫"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.26 (Britain declared war on Germany on 3 Sep 1939; historically Germany invaded Poland on 1 Sep 1939)."
+    },
+    {
+      "id": "hist-ch1-l4-bharata-chhada-q3",
+      "num": 3,
+      "question": "ଦ୍ଵିତୀୟ ବିଶ୍ଵଯୁଦ୍ଧ ସମୟରେ ଭାରତର ବଡ଼ଲାଟ କିଏ ଥିଲେ ?",
+      "options": [
+        "ଲର୍ଡ଼ କର୍ଜନ",
+        "ଲର୍ଡ଼ ରିପନ",
+        "ଲର୍ଡ଼ ୱାଭେଲ",
+        "ଲର୍ଡ଼ ଲିନ୍‌ଲିଥଗୋ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.26 (Lord Linlithgow, Viceroy 1936–1943)."
+    },
+    {
+      "id": "hist-ch1-l4-bharata-chhada-q4",
+      "num": 4,
+      "question": "ଇଂରେଜ ସରକାର କେବେ “ଅଗଷ୍ଟ ଦାନ” ଘୋଷଣା ଜାରି କଲେ ?",
+      "options": [
+        "୧୯୩୯ ଏପ୍ରିଲ ୧୫",
+        "୧୯୪୦ ଅଗଷ୍ଟ ୦୮",
+        "୧୯୪୧ ଅଗଷ୍ଟ ୧୫",
+        "୧୯୪୨ ଅଗଷ୍ଟ ୧୫"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.26 (August Offer: 8 August 1940)."
+    },
+    {
+      "id": "hist-ch1-l4-bharata-chhada-q5",
+      "num": 5,
+      "question": "ଆଚାର୍ଯ୍ୟ ବିନୋବା ଭାବେ କେଉଁଠାରେ ସତ୍ୟାଗ୍ରହ ଆରମ୍ଭ କରିଥିଲେ ?",
+      "options": [
+        "ୟରୱଡ଼ା",
+        "ମୁମ୍ବାଇ",
+        "ପାନାଉର",
+        "ପୁନା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP typos: ‘ଯାଉଭଡ଼ା’ → ‘ୟରୱଡ଼ା’ (option କ) and ‘ପାନାଭର’ → ‘ପାନାଉର’ (Paunar, option ଗ) per TB p.26."
+    },
+    {
+      "id": "hist-ch1-l4-bharata-chhada-q6",
+      "num": 6,
+      "question": "ବ୍ୟକ୍ତିଗତ ସତ୍ୟାଗ୍ରହରେ ପ୍ରଥମ ସତ୍ୟାଗ୍ରହୀ ହେବାର ଗୌରବ କିଏ ଅର୍ଜନ କରିଥିଲେ ?",
+      "options": [
+        "ଜବାହରଲାଲ୍ ନେହେରୁ",
+        "ବିନୋବା ଭାବେ",
+        "ଆଚାର୍ଯ୍ୟ କୃପାଳିନୀ",
+        "ମହାତ୍ମା ଗାନ୍ଧୀ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Minor spacing fix: ‘ବିନୋବାଭାବେ’ → ‘ବିନୋବା ଭାବେ’. Verified against TB p.26."
+    },
+    {
+      "id": "hist-ch1-l4-bharata-chhada-q7",
+      "num": 7,
+      "question": "ଦ୍ଵିତୀୟ ବିଶ୍ଵଯୁଦ୍ଧ ସମୟରେ ଇଂଲଣ୍ଡର ପ୍ରଧାନମନ୍ତ୍ରୀ କିଏ ଥିଲେ ?",
+      "options": [
+        "କ୍ଲିମେଣ୍ଟ ଅଟଲି",
+        "ଉଇନଷ୍ଟନ ଚର୍ଚିଲ",
+        "ରାମସେ ମାକଡୋନାଲଡ",
+        "ଲର୍ଡ଼ ଲିନ୍‌ଲିଥଗୋ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.27. Historically Neville Chamberlain served Sep 1939–May 1940, Winston Churchill served May 1940–Jul 1945 (covering Cripps Mission & Quit India)."
+    },
+    {
+      "id": "hist-ch1-l4-bharata-chhada-q8",
+      "num": 8,
+      "question": "୧୯୪୨ ଅଗଷ୍ଟ ୭ରେ କଂଗ୍ରେସର ସାଧାରଣ ଅଧିବେଶନରେ କିଏ ସଭାପତିତ୍ଵ କରିଥିଲେ ?",
+      "options": [
+        "ଜବାହରଲାଲ୍ ନେହେରୁ",
+        "ସୁଭାଷ ଚନ୍ଦ୍ର ବୋଷ",
+        "ସର୍ଦ୍ଦାର ବଲ୍ଲଭଭାଇ ପଟେଲ",
+        "ମୌଲାନା ଆବୁଲ୍ କାଲାମ୍ ଆଜାଦ୍"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Completed ‘ଆଜାଦ୍’ in option ଘ per TB p.27 and historical fact (Maulana Abul Kalam Azad presided over the Bombay AICC session, Aug 1942)."
+    },
+    {
+      "id": "hist-ch1-l4-bharata-chhada-q9",
+      "num": 9,
+      "question": "ଭାରତ ଛାଡ଼ ପ୍ରସ୍ତାବ ମୁମ୍ବାଇ ଅଧିବେଶନରେ କିଏ ଆଗତ କରିଥିଲେ ?",
+      "options": [
+        "ଜବାହରଲାଲ୍ ନେହେରୁ",
+        "ସୁଭାଷ ଚନ୍ଦ୍ର ବୋଷ",
+        "ସର୍ଦ୍ଦାର ବଲ୍ଲଭଭାଇ ପଟେଲ",
+        "ମହାତ୍ମା ଗାନ୍ଧୀ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.28 (Nehru moved the Quit India resolution; Patel seconded it)."
+    },
+    {
+      "id": "hist-ch1-l4-bharata-chhada-q10",
+      "num": 10,
+      "question": "୧୯୪୨ ଅଗଷ୍ଟ ୮ରେ କଂଗ୍ରେସ ଦ୍ଵାରା କେଉଁ ପ୍ରସ୍ତାବ ଅନୁମୋଦିତ ହୋଇଥିଲା ?",
+      "options": [
+        "ଅସହଯୋଗ",
+        "ଭାରତ ଛାଡ଼",
+        "ଆଇନ ଅମାନ୍ୟ",
+        "ସତ୍ୟାଗ୍ରହ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.28 (Quit India resolution approved on 8 August 1942)."
+    },
+    {
+      "id": "hist-ch1-l4-bharata-chhada-q11",
+      "num": 11,
+      "question": "ଭାରତ ଛାଡ଼ ଆନ୍ଦୋଳନ ସମୟରେ ଜେ.ବି. କୃପାଳିନୀଙ୍କୁ ବନ୍ଦୀ କରି କେଉଁଠାରେ ରଖାଯାଇଥିଲା ?",
+      "options": [
+        "ତିହାର ଜେଲରେ",
+        "ହଜାରିବାଗ ଜେଲରେ",
+        "ସେଲୁଲାର ଜେଲରେ",
+        "ଅହମ୍ମଦ ନଗର ଦୁର୍ଗରେ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.28 (Nehru, Azad, Kripalani, Pant et al. were detained in Ahmednagar Fort)."
+    },
+    {
+      "id": "hist-ch1-l4-bharata-chhada-q12",
+      "num": 12,
+      "question": "ପାଟନା ସଚିବାଳୟର ପୂର୍ବ ଦ୍ଵାରରେ ଛାତ୍ରମାନେ କେବେ ଜାତୀୟ ପତାକା ଉତ୍ତୋଳନ କରିଥିଲେ ?",
+      "options": [
+        "୧୯୪୨ ଅଗଷ୍ଟ ୧୧",
+        "୧୯୪୩ ଅଗଷ୍ଟ ୧୧",
+        "୧୯୪୩ ଜୁନ୍ ୨୬",
+        "୧୯୪୨ ଜୁନ୍ ୨୬"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.28 (Patna Secretariat firing incident: 11 August 1942)."
+    },
+    {
+      "id": "hist-ch1-l4-bharata-chhada-q13",
+      "num": 13,
+      "question": "କେବେ ‘ଫରାସୀ ରାଷ୍ଟ୍ରବିପ୍ଳବ’ ହୋଇଥିଲା ?",
+      "options": [
+        "୧୭୮୯",
+        "୧୯୧୭",
+        "୧୮୧୧",
+        "୧୯୦୫"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": true,
+      "verificationNote": "Corrected PP Q28: fixed font-glitch ‘ରାଷୀ’ → ‘ଫରାସୀ’ and corrected wrong PP answer key ‘ଖ’ (1917, Russian Revolution) → ‘କ’ (1789, French Revolution) per TB p.29."
+    },
+    {
+      "id": "hist-ch1-l4-bharata-chhada-q14",
+      "num": 14,
+      "question": "୧୯୪୨ ଅଗଷ୍ଟ ୧୧ରେ ଓଡ଼ିଶାର କେଉଁ ଦୁଇଜଣ ମୁମ୍ବାଇ କଂଗ୍ରେସ ଅଧିବେଶନରେ ଯୋଗଦେଇ ଓଡ଼ିଶା ଫେରିଲେ ?",
+      "options": [
+        "ମାଳତୀ ଚୌଧୁରୀ - ରମାଦେବୀ",
+        "ରମାଦେବୀ - ଗୋପବନ୍ଧୁ ଦାସ",
+        "ଗୋପବନ୍ଧୁ ଦାସ - ସୁରେନ୍ଦ୍ରନାଥ ଦ୍ଵିବେଦୀ",
+        "ସୁରେନ୍ଦ୍ରନାଥ ଦ୍ଵିବେଦୀ - ମାଳତୀ ଚୌଧୁରୀ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP Q31 font-glitch ‘ରିଲେ ।’ → ‘ଫେରିଲେ ?’. Verified against TB p.30."
+    },
+    {
+      "id": "hist-ch1-l4-bharata-chhada-q15",
+      "num": 15,
+      "question": "କାଇପଦର ଡାକଘରେ କେବେ ନିଆଁ ଲଗାଯାଇଥିଲା ?",
+      "options": [
+        "୧୯୪୨ ଅଗଷ୍ଟ ୧୬",
+        "୧୯୪୨ ଅଗଷ୍ଟ ୧୭",
+        "୧୯୪୨ ଅଗଷ୍ଟ ୦୮",
+        "୧୯୪୧ ଅଗଷ୍ଟ ୧୫"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP Q34 typos: ‘କାଇପଦାର’ → ‘କାଇପଦର’ and option ଘ ‘୧୯୪୧ ଅଗଷ୍ଟ ୧୫୬’ → ‘୧୯୪୧ ଅଗଷ୍ଟ ୧୫’. Verified against TB p.30."
+    },
+    {
+      "id": "hist-ch1-l4-bharata-chhada-q16",
+      "num": 16,
+      "question": "“ଭାରତ ଛାଡ଼” ଆନ୍ଦୋଳନ ସମୟରେ ଭଣ୍ଡାରୀପୋଖରୀ ଥାନା କେବେ ଆକ୍ରମଣ କରାଯାଇଥିଲା ?",
+      "options": [
+        "୧୯୪୨ ଅଗଷ୍ଟ ୧୬",
+        "୧୯୪୨ ଅଗଷ୍ଟ ୧୭",
+        "୧୯୪୨ ଅଗଷ୍ଟ ୧୫",
+        "୧୯୪୨ ଅଗଷ୍ଟ ୦୮"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": true,
+      "verificationNote": "Corrected wrong PP Q37 answer key: PP printed ‘କ’ (16 Aug 1942), TB p.31 explicitly states 17 August 1942 (‘ଖ’)."
+    },
+    {
+      "id": "hist-ch1-l4-bharata-chhada-q17",
+      "num": 17,
+      "question": "ଭଣ୍ଡାରୀପୋଖରୀ ଥାନା ଆକ୍ରମଣ ଘଟଣାରେ କେଉଁ ଦୁଇ ଜଣ ବ୍ୟକ୍ତି ଗିରଫ ହୋଇଥିଲେ ?",
+      "options": [
+        "ଦ୍ଵାରିକା ଦାସ - ଗୋପବନ୍ଧୁ ଦାସ",
+        "ଜଗନ୍ନାଥ ଦାସ - ଦ୍ଵାରିକା ଦାସ",
+        "ଗିରିଧାରୀ ପଣ୍ଡା - ଗୋପବନ୍ଧୁ ଦାସ",
+        "ମୁରଲୀଧର ପଣ୍ଡା - ଜଗନ୍ନାଥ ଦାସ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": true,
+      "verificationNote": "Corrected PP Q38: added missing option ଘ and corrected wrong PP answer key ‘ଗ’ → ‘ଖ’ (Jagannath Das & Dwarika Das) per TB p.31."
+    },
+    {
+      "id": "hist-ch1-l4-bharata-chhada-q18",
+      "num": 18,
+      "question": "ଧାମନଗରଠାରେ ଭାରତ ଛାଡ଼ ଆନ୍ଦୋଳନକୁ କିଏ ଗତିଶୀଳ କରାଇଥିଲେ ?",
+      "options": [
+        "ଶ୍ରୀବତ୍ସ ପଣ୍ଡା",
+        "ଗିରିଧାରୀ ପଣ୍ଡା",
+        "ମୁରଲୀଧର ପଣ୍ଡା",
+        "ଜଗନ୍ନାଥ ରଥ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Normalized spelling ‘ମୂରଲୀଧର ପଣ୍ଡା’ → ‘ମୁରଲୀଧର ପଣ୍ଡା’ per TB p.31."
+    },
+    {
+      "id": "hist-ch1-l4-bharata-chhada-q19",
+      "num": 19,
+      "question": "ଭାରତ ଛାଡ଼ ଆନ୍ଦୋଳନ ସମୟରେ ଶ୍ରୀଜଙ୍ଗ ଗ୍ରାମରେ କେବେ ପୋଲିସ ଗୁଳି ଚାଳନା କରିଥିଲେ ?",
+      "options": [
+        "୧୯୪୨ ସେପ୍ଟେମ୍ବର ୨୧",
+        "୧୯୪୨ ଅଗଷ୍ଟ ୧୬",
+        "୧୯୪୨ ଅଗଷ୍ଟ ୧୭",
+        "୧୯୪୨ ଅଗଷ୍ଟ ୦୮"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.31 (21 September 1942, 10–11 killed at Srijang)."
+    },
+    {
+      "id": "hist-ch1-l4-bharata-chhada-q20",
+      "num": 20,
+      "question": "“ରକ୍ତତୀର୍ଥ” ଭାବେ ଓଡ଼ିଶାର କେଉଁ ସ୍ଥାନଟି ପରିଚିତ ?",
+      "options": [
+        "ଭଦ୍ରକ",
+        "ଇରମ",
+        "ଶ୍ରୀଜଙ୍ଗ",
+        "ଯାଜପୁର"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.31 (Eram massacre, 28 Sep 1942 — called Raktatirtha)."
+    },
+    {
+      "id": "hist-ch1-l4-bharata-chhada-q21",
+      "num": 21,
+      "question": "ଭାରତ ଛାଡ଼ ଆନ୍ଦୋଳନ ସମୟରେ ନିମାପଡ଼ାଠାରେ ପୋଲିସ ଗୁଳିରେ କିଏ ପ୍ରାଣ ହରାଇଥିଲେ ?",
+      "options": [
+        "ଉତ୍ସବ ମଲ୍ଲିକ",
+        "ଲକ୍ଷ୍ମଣ ମଲ୍ଲିକ",
+        "କଣ୍ଠି ଡ଼ାକୁଆ",
+        "ପରୀ ବେୱା"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.31 (Uchhaba Mallik killed in Nimapada firing, 16 Sep 1942)."
+    },
+    {
+      "id": "hist-ch1-l4-bharata-chhada-q22",
+      "num": 22,
+      "question": "ମାଟିଲି ଥାନା (ମାଥିଲି ଥାନା) କେବେ ଘେରାଉ କରାଯାଇଥିଲା ?",
+      "options": [
+        "୧୯୪୨ ଅଗଷ୍ଟ ୦୮",
+        "୧୯୪୨ ଅଗଷ୍ଟ ୦୭",
+        "୧୯୪୨ ଅଗଷ୍ଟ ୧୬",
+        "୧୯୪୨ ଅଗଷ୍ଟ ୨୧"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Added clarifying standard spelling ‘ମାଥିଲି ଥାନା’; fixed spacing ‘ମାଟିଲିଥାନା’. Verified against TB p.31 (21 August 1942)."
+    },
+    {
+      "id": "hist-ch1-l4-bharata-chhada-q23",
+      "num": 23,
+      "question": "ଲକ୍ଷ୍ମଣ ନାୟକଙ୍କୁ କେବେ ଫାଶୀ ଦିଆଯାଇଥିଲା ?",
+      "options": [
+        "୧୯୪୩ ମାର୍ଚ୍ଚ ୨୯",
+        "୧୯୪୨ ଡିସେମ୍ବର ୧୩",
+        "୧୯୪୨ ଅଗଷ୍ଟ ୨୧",
+        "୧୯୪୧ ମାର୍ଚ୍ଚ ୧୫"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.31 (hanged at Berhampur jail on 29 March 1943)."
+    },
+    {
+      "id": "hist-ch1-l4-bharata-chhada-q24",
+      "num": 24,
+      "question": "ତାଳଚେରରେ ଭାରତ ଛାଡ଼ ଆନ୍ଦୋଳନର ନେତୃତ୍ଵ କିଏ ନେଇଥିଲେ ?",
+      "options": [
+        "ନିରଞ୍ଜନ ପଟ୍ଟନାୟକ",
+        "କାମାକ୍ଷା ପ୍ରସାଦ ସିଂହଦେଓ",
+        "ପବିତ୍ର ମୋହନ ପ୍ରଧାନ",
+        "ରାଜେନ୍ଦ୍ର ନାରାୟଣ ସିଂହଦେଓ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.32 (Pabitra Mohan Pradhan led Quit India in Talcher)."
+    },
+    {
+      "id": "hist-ch1-l4-bharata-chhada-q25",
+      "num": 25,
+      "question": "ମଢ଼ି ଥାନା (ବର୍ତ୍ତମାନର କାମାକ୍ଷାନଗର) କେବେ ଆକ୍ରମଣ କରାଯାଇଥିଲା ?",
+      "options": [
+        "୧୯୪୨ ଅଗଷ୍ଟ ୨୪",
+        "୧୯୪୨ ଅଗଷ୍ଟ ୨୬",
+        "୧୯୪୨ ଅଗଷ୍ଟ ୨୫",
+        "୧୯୪୨ ଅଗଷ୍ଟ ୨୭"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP Q54: ‘ମଠିଆନା’ → ‘ମଢ଼ି ଥାନା (ବର୍ତ୍ତମାନର କାମାକ୍ଷାନଗର)’ and deduplicated options (PP printed 26 Aug twice and 25 Aug twice). Verified against TB p.32 (26 August 1942)."
+    },
+    {
+      "id": "hist-ch1-l4-bharata-chhada-q26",
+      "num": 26,
+      "question": "ମଢ଼ି ଥାନା ଆକ୍ରମଣର ନେତୃତ୍ଵ କିଏ ନେଇଥିଲେ ?",
+      "options": [
+        "ପବିତ୍ର ମୋହନ ପ୍ରଧାନ",
+        "ବୈଷ୍ଣବ ଚରଣ ପଟ୍ଟନାୟକ",
+        "ନିରଞ୍ଜନ ପଟ୍ଟନାୟକ",
+        "ଲକ୍ଷ୍ମଣ ନାୟକ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP Q55 typo: ‘ମଠିଆନା’ → ‘ମଢ଼ି ଥାନା’. Verified against TB p.32 (Baishnab Charan Patnaik)."
+    },
+    {
+      "id": "hist-ch1-l4-bharata-chhada-q27",
+      "num": 27,
+      "question": "ଭାରତ ଛାଡ଼ ଆନ୍ଦୋଳନ ସମୟରେ ମହାତ୍ମା ଗାନ୍ଧୀଙ୍କୁ କେଉଁଠାରେ ବନ୍ଦୀ କରି ରଖାଯାଇଥିଲା ?",
+      "options": [
+        "ଅହମ୍ମଦ ନଗର",
+        "ନାଗପୁର",
+        "ପୁନେ",
+        "ପାଟନା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "From BSE Odisha TB p.34 Exercise 4(ଗ). Verified against TB p.28 (Aga Khan Palace, Pune)."
+    },
+    {
+      "id": "hist-ch1-l4-bharata-chhada-q28",
+      "num": 28,
+      "question": "କେବେ କୋରାପୁଟର ଲୋକମାନେ ପାପଡ଼ାହାଣ୍ଡି ନିକଟରେ ଥିବା ଥାନା ଧ୍ଵଂସ କରିବାକୁ ଯାଇଥିଲେ ?",
+      "options": [
+        "୧୯୪୨ ଅଗଷ୍ଟ ୧୬",
+        "୧୯୪୨ ଅଗଷ୍ଟ ୧୯",
+        "୧୯୪୨ ଅଗଷ୍ଟ ୨୪",
+        "୧୯୪୨ ଅଗଷ୍ଟ ୨୬"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "From BSE Odisha TB p.34 Exercise 4(ଘ). Verified against TB pp.31–32 (24 August 1942; 19 killed)."
+    },
+    {
+      "id": "hist-ch1-l4-bharata-chhada-q29",
+      "num": 29,
+      "question": "କିଏ ‘ଭାରତ ଛାଡ଼’ ଆନ୍ଦୋଳନ ସହିତ ସମ୍ପୃକ୍ତ ନୁହନ୍ତି ?",
+      "options": [
+        "ହରେକୃଷ୍ଣ ମହତାବ",
+        "ସୁରେନ୍ଦ୍ରନାଥ ଦ୍ଵିବେଦୀ",
+        "ଗୋପବନ୍ଧୁ ଚୌଧୁରୀ",
+        "ଗୋପବନ୍ଧୁ ଦାସ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "From BSE Odisha TB p.34 Exercise 4(ଙ). Gopabandhu Das passed away in 1928, before the 1942 Quit India Movement."
+    }
+  ]
+}

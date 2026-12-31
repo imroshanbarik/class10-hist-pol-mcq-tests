@@ -1,0 +1,453 @@
+{
+  "id": "hist-ch3-l4-arthaniti",
+  "number": 14,
+  "chapterNum": 3,
+  "lessonNum": 4,
+  "titleOdia": "ସ୍ୱାଧୀନତା ପରବର୍ତ୍ତୀ ଭାରତୀୟ ଅର୍ଥନୀତି",
+  "titleEn": "Post-Independence Indian Economy",
+  "categoryKey": "history",
+  "categoryOdia": "ଇତିହାସ",
+  "chapterLabelOdia": "ତୃତୀୟ ଅଧ୍ୟାୟ (ଚତୁର୍ଥ ପାଠ)",
+  "authorOdia": "ତୃତୀୟ ଅଧ୍ୟାୟ (ଚତୁର୍ଥ ପାଠ) · TB 96–102 / PP 822–824",
+  "sheetTab": "History - Post-Independence Indian Economy",
+  "chapterPath": "chapters/hist-ch3-l4-arthaniti/",
+  "chapterUrl": "https://imroshanbarik.github.io/class10-hist-pol-mcq-tests/chapters/hist-ch3-l4-arthaniti/",
+  "timerMinutes": 25,
+  "youtubeVideoId": "",
+  "youtubeUrl": "https://www.youtube.com/@roshanbarik",
+  "youtubeTitle": "ସ୍ୱାଧୀନତା ପରବର୍ତ୍ତୀ ଭାରତୀୟ ଅର୍ଥନୀତି (Post-Independence Indian Economy) — 25 Verified MCQs",
+  "questionCount": 25,
+  "stats": {
+    "fixedFromSource": 1,
+    "answerChangedFromSource": 0,
+    "answerFilledFromTextbook": 0,
+    "authoredFromTextbook": 0
+  },
+  "questions": [
+    {
+      "id": "hist-ch3-l4-arthaniti-q1",
+      "num": 1,
+      "question": "ଶିଳ୍ପ କ୍ଷେତ୍ରରେ ପୁଞ୍ଜିନିବେଶକୁ ଉତ୍ସାହିତ କରିବା କେଉଁ ପଞ୍ଚବାର୍ଷିକ ଯୋଜନାର ଉଦ୍ଦେଶ୍ୟ ଥିଲା ?",
+      "options": [
+        "ପ୍ରଥମ",
+        "ଦ୍ୱିତୀୟ",
+        "ତୃତୀୟ",
+        "ଚତୁର୍ଥ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q.3। TB p.97 ଅନୁଯାୟୀ ଦ୍ୱିତୀୟ ପଞ୍ଚବାର୍ଷିକ ଯୋଜନାରେ (୧୯୫୬–୧୯୬୧) ଶିଳ୍ପ କ୍ଷେତ୍ରରେ ପୁଞ୍ଜିନିବେଶକୁ ଉତ୍ସାହିତ କରିବା ଉଦ୍ଦେଶ୍ୟ ଥିଲା। (PP ରେ ବିକଳ୍ପ C) ର ବାମ ବନ୍ଧନୀ ଛପା ନଥିଲା।)"
+    },
+    {
+      "id": "hist-ch3-l4-arthaniti-q2",
+      "num": 2,
+      "question": "କେଉଁ ମସିହାଠାରୁ କେଉଁ ମସିହା ପର୍ଯ୍ୟନ୍ତ ତିନୋଟି ବାର୍ଷିକ ଯୋଜନା କାର୍ଯ୍ୟକାରୀ ହେଲା ?",
+      "options": [
+        "୧୯୬୬ ରୁ ୧୯୬୯",
+        "୧୯୬୯ ରୁ ୧୯୭୪",
+        "୧୯୭୪ ରୁ ୧୯୭୮",
+        "୧୯୭୯ ରୁ ୧୯୮୨"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q.5। TB p.97–98 ଓ ଐତିହାସିକ ତଥ୍ୟ ଅନୁଯାୟୀ ୧୯୬୬ ରୁ ୧୯୬୯ ପର୍ଯ୍ୟନ୍ତ ତିନୋଟି ବାର୍ଷିକ ଯୋଜନା (ଯୋଜନା ବିରତି) କାର୍ଯ୍ୟକାରୀ ହୋଇଥିଲା।"
+    },
+    {
+      "id": "hist-ch3-l4-arthaniti-q3",
+      "num": 3,
+      "question": "ବର୍ତ୍ତମାନ ଆମ ଦେଶରେ ନବରତ୍ନ ମାନ୍ୟତା ପାଇଥିବା ଉଦ୍ୟୋଗ ସଂଖ୍ୟା କେତେ ?",
+      "options": [
+        "୯",
+        "୧୨",
+        "୧୫",
+        "୧୬"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q.7। TB p.99 (‘ତୁମେ ଜାଣିଛ କି ?’) ଅନୁଯାୟୀ ୧୯୯୭ ରେ ୯ଟି ଉଦ୍ୟୋଗକୁ ନବରତ୍ନ ମାନ୍ୟତା ମିଳିଥିଲା ଓ ପାଠ୍ୟପୁସ୍ତକ ପ୍ରକାଶନ ସମୟରେ ଏହି ସଂଖ୍ୟା ୧୬ ଥିଲା। (ସାମ୍ପ୍ରତିକ ସମୟରେ ଭାରତ ସରକାରଙ୍କ ଦ୍ୱାରା ଏହି ସଂଖ୍ୟା ପରିବର୍ତ୍ତିତ ହୋଇଛି।)"
+    },
+    {
+      "id": "hist-ch3-l4-arthaniti-q4",
+      "num": 4,
+      "question": "ଜାତୀୟ ଆୟକୁ ଶତକଡ଼ା ୩୦ ଭାଗ ବୃଦ୍ଧି କରିବା କେଉଁ ଯୋଜନାର ମୁଖ୍ୟ ଉଦ୍ଦେଶ୍ୟ ଥିଲା ?",
+      "options": [
+        "ଦ୍ୱିତୀୟ",
+        "ତୃତୀୟ",
+        "ଚତୁର୍ଥ",
+        "ପଞ୍ଚମ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q.8। TB p.97 ଅନୁଯାୟୀ ତୃତୀୟ ପଞ୍ଚବାର୍ଷିକ ଯୋଜନାର (୧୯୬୧–୧୯୬୬) ମୁଖ୍ୟ ଉଦ୍ଦେଶ୍ୟ ଥିଲା ଜାତୀୟ ଆୟକୁ ୩୦% ଓ ମୁଣ୍ଡପିଛା ଆୟକୁ ଅନ୍ୟୁନ ୧୭% ବୃଦ୍ଧି କରିବା।"
+    },
+    {
+      "id": "hist-ch3-l4-arthaniti-q5",
+      "num": 5,
+      "question": "ଯୋଜନା ଆୟୋଗର ଚେୟାରମ୍ୟାନ୍ କିଏ ରହିଲେ ?",
+      "options": [
+        "ପ୍ରଧାନମନ୍ତ୍ରୀ",
+        "ରାଷ୍ଟ୍ରପତି",
+        "ଅର୍ଥମନ୍ତ୍ରୀ",
+        "ଯୋଜନା ସଚିବ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q.9। TB p.97 ଓ ଐତିହାସିକ ତଥ୍ୟ ଅନୁଯାୟୀ ୧୫ ମାର୍ଚ୍ଚ ୧୯୫୦ ରେ ଗଠିତ ଯୋଜନା ଆୟୋଗର ପଦବୀଗତ ଅଧ୍ୟକ୍ଷ ପ୍ରଧାନମନ୍ତ୍ରୀ ଥିଲେ।"
+    },
+    {
+      "id": "hist-ch3-l4-arthaniti-q6",
+      "num": 6,
+      "question": "ଷଷ୍ଠ ପଞ୍ଚବାର୍ଷିକ ଯୋଜନାରେ ଜାତୀୟ ଅଭିବୃଦ୍ଧି ହାର କେତେକୁ ଲକ୍ଷ୍ୟ ଧାର୍ଯ୍ୟ କରାଯାଇଥିଲା ?",
+      "options": [
+        "୫.୨%",
+        "୫.୫%",
+        "୫.୩%",
+        "୩.୯%"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q.11। TB p.98 ଓ ଐତିହାସିକ ତଥ୍ୟ ଅନୁଯାୟୀ ଷଷ୍ଠ ପଞ୍ଚବାର୍ଷିକ ଯୋଜନାରେ (୧୯୮୦–୧୯୮୫) ଜାତୀୟ ଅଭିବୃଦ୍ଧି ହାର ଲକ୍ଷ୍ୟ ୫.୨% ଥିଲା। (ବିକଳ୍ପ B ଓ C ର ‘%’ ପୂର୍ବବର୍ତ୍ତୀ ଅତିରିକ୍ତ ସ୍ପେସ୍ ହଟାଗଲା।)"
+    },
+    {
+      "id": "hist-ch3-l4-arthaniti-q7",
+      "num": 7,
+      "question": "ଅଷ୍ଟମ ଯୋଜନା କାଳରେ ଶିଳ୍ପ ଅଭିବୃଦ୍ଧି ହାର ଲକ୍ଷ୍ୟ କେତେ ଥିଲା ?",
+      "options": [
+        "୭.୫%",
+        "୬.୮%",
+        "୫.୯%",
+        "୫.୬%"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q.13। TB p.98 ଅନୁଯାୟୀ ଅଷ୍ଟମ ପଞ୍ଚବାର୍ଷିକ ଯୋଜନାରେ (୧୯୯୨–୧୯୯୭) ଶିଳ୍ପ ଅଭିବୃଦ୍ଧି ହାର ଲକ୍ଷ୍ୟ ୭.୫% ଥିଲା (ଜାତୀୟ ଅଭିବୃଦ୍ଧି ଲକ୍ଷ୍ୟ ୫.୬%, ହାସଲ ୬.୮%)।"
+    },
+    {
+      "id": "hist-ch3-l4-arthaniti-q8",
+      "num": 8,
+      "question": "ନବମ ପଞ୍ଚବାର୍ଷିକ ଯୋଜନାର ଅଭିବୃଦ୍ଧି ହାର ଲକ୍ଷ୍ୟ କେତେ ଥିଲା ?",
+      "options": [
+        "୫.୫%",
+        "୫.୬%",
+        "୬.୫%",
+        "୬.୯%"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q.15। TB p.98 ଓ ଐତିହାସିକ ତଥ୍ୟ ଅନୁଯାୟୀ ନବମ ପଞ୍ଚବାର୍ଷିକ ଯୋଜନାର (୧୯୯୭–୨୦୦୨) ଅଭିବୃଦ୍ଧି ହାର ଲକ୍ଷ୍ୟ ୬.୫% ଥିଲା (ହାସଲ ୫.୪%)।"
+    },
+    {
+      "id": "hist-ch3-l4-arthaniti-q9",
+      "num": 9,
+      "question": "ସ୍ୱର୍ଣ୍ଣଜୟନ୍ତୀ ଗ୍ରାମ୍ୟ ସ୍ୱରୋଜଗାର ଯୋଜନା କେବେ ଆରମ୍ଭ ହେଲା ?",
+      "options": [
+        "୧୯୭୮ ମସିହା",
+        "୧୯୮୯ ମସିହା",
+        "୧୯୯୯ ମସିହା",
+        "୨୦୦୨ ମସିହା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q.18। TB p.99 ଓ ଐତିହାସିକ ତଥ୍ୟ ଅନୁଯାୟୀ ୧ ଏପ୍ରିଲ ୧୯୯୯ ରେ ସ୍ୱର୍ଣ୍ଣଜୟନ୍ତୀ ଗ୍ରାମ୍ୟ ସ୍ୱରୋଜଗାର ଯୋଜନା (SGSY) ଆରମ୍ଭ ହୋଇଥିଲା।"
+    },
+    {
+      "id": "hist-ch3-l4-arthaniti-q10",
+      "num": 10,
+      "question": "ସ୍ୱର୍ଣ୍ଣଜୟନ୍ତୀ ସହରୀ ରୋଜଗାର ଯୋଜନା କେବେ ଆରମ୍ଭ ହୋଇଥିଲା ?",
+      "options": [
+        "୧୯୯୭ ମସିହା",
+        "୧୯୯୯ ମସିହା",
+        "୨୦୦୦ ମସିହା",
+        "୨୦୦୨ ମସିହା"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q.19। TB p.99 ଓ ଐତିହାସିକ ତଥ୍ୟ ଅନୁଯାୟୀ ୧ ଡିସେମ୍ବର ୧୯୯୭ ରେ ସ୍ୱର୍ଣ୍ଣଜୟନ୍ତୀ ସହରୀ ରୋଜଗାର ଯୋଜନା (SJSRY) ଆରମ୍ଭ ହୋଇଥିଲା।"
+    },
+    {
+      "id": "hist-ch3-l4-arthaniti-q11",
+      "num": 11,
+      "question": "ପ୍ରଥମ ପଞ୍ଚବାର୍ଷିକ ଯୋଜନାରେ କାହା ଉପରେ ଅଧିକ ଗୁରୁତ୍ୱ ଦିଆଯାଇଥିଲା ?",
+      "options": [
+        "କୃଷି ଓ ଶିଳ୍ପ",
+        "ଶିଳ୍ପ ଓ ପରିବହନ",
+        "କୃଷି ଓ ବାଣିଜ୍ୟ",
+        "କୃଷି ଓ ଜଳସେଚନ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q.22। TB p.97 ଅନୁଯାୟୀ ପ୍ରଥମ ପଞ୍ଚବାର୍ଷିକ ଯୋଜନାରେ (୧୯୫୧–୧୯୫୬) କୃଷି ଓ ଜଳସେଚନ ଉପରେ ଅଧିକ ଗୁରୁତ୍ୱ ଦିଆଯାଇଥିଲା।"
+    },
+    {
+      "id": "hist-ch3-l4-arthaniti-q12",
+      "num": 12,
+      "question": "ଜାତୀୟ ଉନ୍ନୟନ ପରିଷଦ କେବେ ଗଠିତ ହୋଇଥିଲା ?",
+      "options": [
+        "୧୯୫୨ ମାର୍ଚ୍ଚ ୧୩",
+        "୧୯୫୨ ଅଗଷ୍ଟ ୬",
+        "୧୯୫୩ ମେ ୧",
+        "୧୯୫୪ ଜୁଲାଇ ୨୫"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q.25। TB p.97 ଓ ଐତିହାସିକ ତଥ୍ୟ ଅନୁଯାୟୀ ୬ ଅଗଷ୍ଟ ୧୯୫୨ ରେ ଜାତୀୟ ଉନ୍ନୟନ ପରିଷଦ (NDC) ପ୍ରତିଷ୍ଠା କରାଯାଇଥିଲା।"
+    },
+    {
+      "id": "hist-ch3-l4-arthaniti-q13",
+      "num": 13,
+      "question": "ଆୟ ଓ ସମ୍ପତ୍ତିର ସୁଷମ ବଣ୍ଟନ କେଉଁ ଯୋଜନାର ଲକ୍ଷ୍ୟ ଥିଲା ?",
+      "options": [
+        "୨ୟ",
+        "୩ୟ",
+        "୪ର୍ଥ",
+        "୫ମ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q.27। TB p.97 ଅନୁଯାୟୀ ଦ୍ୱିତୀୟ ପଞ୍ଚବାର୍ଷିକ ଯୋଜନାର (୧୯୫୬–୧୯୬୧) ଅନ୍ୟତମ ମୁଖ୍ୟ ଲକ୍ଷ୍ୟ ଥିଲା ଆୟ ଓ ସମ୍ପତ୍ତିର ସୁଷମ ବଣ୍ଟନ।"
+    },
+    {
+      "id": "hist-ch3-l4-arthaniti-q14",
+      "num": 14,
+      "question": "ତୃତୀୟ ପଞ୍ଚବାର୍ଷିକ ଯୋଜନାରେ ଜାତୀୟ ଆୟକୁ ଶତକଡ଼ା କେତେ ଭାଗ ବୃଦ୍ଧି କରିବାର ଲକ୍ଷ୍ୟ ଥିଲା ?",
+      "options": [
+        "୩%",
+        "୪%",
+        "୫%",
+        "୬%"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q.29। TB p.97 ଅନୁଯାୟୀ ତୃତୀୟ ପଞ୍ଚବାର୍ଷିକ ଯୋଜନାରେ ଜାତୀୟ ଆୟରେ ବାର୍ଷିକ ୫% ଅଭିବୃଦ୍ଧି ଲକ୍ଷ୍ୟ ଥିଲା (ପାଞ୍ଚ ବର୍ଷରେ ମୋଟ ପ୍ରାୟ ୩୦%)।"
+    },
+    {
+      "id": "hist-ch3-l4-arthaniti-q15",
+      "num": 15,
+      "question": "ଚତୁର୍ଥ ପଞ୍ଚବାର୍ଷିକ ଯୋଜନାର ମୁଖ୍ୟ ଉଦ୍ଦେଶ୍ୟ କ’ଣ ଥିଲା ?",
+      "options": [
+        "ଜଳସେଚନର ଉନ୍ନତି",
+        "କୃଷିଜାତ ଦ୍ରବ୍ୟର ଅଧିକ ଉତ୍ପାଦନ",
+        "ଶିଳ୍ପାୟନ",
+        "ମାନବ ସମ୍ବଳର ବିକାଶ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q.31। TB p.98 ଅନୁଯାୟୀ ଚତୁର୍ଥ ପଞ୍ଚବାର୍ଷିକ ଯୋଜନାର (୧୯୬୯–୧୯୭୪) ମୁଖ୍ୟ ଉଦ୍ଦେଶ୍ୟ ଥିଲା କୃଷିଜାତ ଦ୍ରବ୍ୟର ଅଧିକ ଉତ୍ପାଦନ (୧୯୬୯ ରେ ୧୪ଟି ବ୍ୟାଙ୍କର ଜାତୀୟକରଣ ହୋଇଥିଲା)।"
+    },
+    {
+      "id": "hist-ch3-l4-arthaniti-q16",
+      "num": 16,
+      "question": "ପଞ୍ଚମ ପଞ୍ଚବାର୍ଷିକ ଯୋଜନା କେବେ ଆରମ୍ଭ ହେଲା ?",
+      "options": [
+        "୧୯୬୯ ମସିହା",
+        "୧୯୭୨ ମସିହା",
+        "୧୯୭୪ ମସିହା",
+        "୧୯୭୯ ମସିହା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q.33। TB p.98 ଓ ଐତିହାସିକ ତଥ୍ୟ ଅନୁଯାୟୀ ପଞ୍ଚମ ପଞ୍ଚବାର୍ଷିକ ଯୋଜନା ୧୯୭୪ ରେ ଆରମ୍ଭ ହୋଇଥିଲା (୧୯୭୮ ରେ ଏହାକୁ ବନ୍ଦ କରିଦିଆଯାଇଥିଲା)। (ବିକଳ୍ପ C ରେ ଏକରୂପତା ପାଇଁ ‘ମସିହା’ ଯୋଡ଼ାଗଲା।)"
+    },
+    {
+      "id": "hist-ch3-l4-arthaniti-q17",
+      "num": 17,
+      "question": "ଷଷ୍ଠ ପଞ୍ଚବାର୍ଷିକ ଯୋଜନାର ମୁଖ୍ୟ ଉଦ୍ଦେଶ୍ୟ କ’ଣ ଥିଲା ?",
+      "options": [
+        "ଶିଳ୍ପାୟନ",
+        "ମାନବ ସମ୍ବଳର ବିକାଶ",
+        "ଦାରିଦ୍ର୍ୟ ଦୂରୀକରଣ",
+        "ଗ୍ରାମ୍ୟ ଅର୍ଥନୀତିର ଉନ୍ନତି"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q.36। TB p.98 ଅନୁଯାୟୀ ଦାରିଦ୍ର୍ୟ ଦୂରୀକରଣ ଥିଲା ଷଷ୍ଠ ପଞ୍ଚବାର୍ଷିକ ଯୋଜନାର (୧୯୮୦–୧୯୮୫) ମୁଖ୍ୟ ଉଦ୍ଦେଶ୍ୟ। (PP ର ‘କଣ’ କୁ ‘କ’ଣ’ କରାଗଲା।)"
+    },
+    {
+      "id": "hist-ch3-l4-arthaniti-q18",
+      "num": 18,
+      "question": "ଜବାହର ରୋଜଗାର ଯୋଜନା କେଉଁ ପଞ୍ଚବାର୍ଷିକ ଯୋଜନା କାଳରେ କାର୍ଯ୍ୟକାରୀ ହେଲା ?",
+      "options": [
+        "ତୃତୀୟ",
+        "ଚତୁର୍ଥ",
+        "ସପ୍ତମ",
+        "ଷଷ୍ଠ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q.39। ଐତିହାସିକ ତଥ୍ୟ ଅନୁସାରେ ଜବାହର ରୋଜଗାର ଯୋଜନା ୧ ଏପ୍ରିଲ ୧୯୮୯ ରେ ସପ୍ତମ ପଞ୍ଚବାର୍ଷିକ ଯୋଜନା (୧୯୮୫–୧୯୯୦) କାଳରେ ଆରମ୍ଭ ହୋଇଥିଲା। TB p.98 ରେ ସପ୍ତମ ଯୋଜନା ଅନୁଚ୍ଛେଦ ଭିତରେ ‘ସପ୍ତମ’ ସ୍ଥାନରେ ‘ପଞ୍ଚମ’ ମୁଦ୍ରଣ ତ୍ରୁଟି ଥିବାରୁ PP Q.39 ରେ ମଧ୍ୟ ବିକଳ୍ପ (C) ରେ ‘ପଞ୍ଚମ’ ଦିଆଯାଇଥିଲା; ଏହାକୁ ‘ସପ୍ତମ’ ଭାବେ ସଂଶୋଧନ କରାଗଲା।"
+    },
+    {
+      "id": "hist-ch3-l4-arthaniti-q19",
+      "num": 19,
+      "question": "ସପ୍ତମ ପଞ୍ଚବାର୍ଷିକ ଯୋଜନା କାଳରେ ଖାଦ୍ୟ ଉତ୍ପାଦନ ଶତକଡ଼ା କେତେ ବୃଦ୍ଧି ପାଇଥିଲା ?",
+      "options": [
+        "୫.୫%",
+        "୫.୯%",
+        "୫.୩%",
+        "୩.୨୩%"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q.41। TB p.98 ଅନୁଯାୟୀ ସପ୍ତମ ପଞ୍ଚବାର୍ଷିକ ଯୋଜନା ଫଳରେ ଖାଦ୍ୟ ଉତ୍ପାଦନ ଶତକଡ଼ା ୩.୨୩% ବୃଦ୍ଧି ପାଇଥିଲା।"
+    },
+    {
+      "id": "hist-ch3-l4-arthaniti-q20",
+      "num": 20,
+      "question": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁ ଯୋଜନା କାଳରେ ଅଭିବୃଦ୍ଧି ହାର ଧାର୍ଯ୍ୟ ଲକ୍ଷ୍ୟ ଠାରୁ ଅଧିକ ହାସଲ ହୋଇଥିଲା ?",
+      "options": [
+        "ପଞ୍ଚମ",
+        "ଷଷ୍ଠ",
+        "ସପ୍ତମ",
+        "ଅଷ୍ଟମ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q.43। TB p.98 ରେ ସ୍ପଷ୍ଟ ଭାବେ ଅଷ୍ଟମ ପଞ୍ଚବାର୍ଷିକ ଯୋଜନା (ଲକ୍ଷ୍ୟ ୫.୬%, ହାସଲ ୬.୮%; ଲକ୍ଷ୍ୟ ଠାରୁ ୧.୨% ଅଧିକ) ଉଲ୍ଲେଖ ଅଛି। (ଐତିହାସିକ ଭାବେ ପଞ୍ଚମ, ଷଷ୍ଠ ଓ ସପ୍ତମ ଯୋଜନାରେ ମଧ୍ୟ ଅଭିବୃଦ୍ଧି ଲକ୍ଷ୍ୟ ଠାରୁ ଅଧିକ ହୋଇଥିଲା।)"
+    },
+    {
+      "id": "hist-ch3-l4-arthaniti-q21",
+      "num": 21,
+      "question": "ଏକାଦଶ ପଞ୍ଚବାର୍ଷିକ ଯୋଜନାର କାର୍ଯ୍ୟକାଳ କେବେ ଶେଷ ହେଲା ?",
+      "options": [
+        "୧୯୯୭ ମସିହା",
+        "୨୦୦୨ ମସିହା",
+        "୨୦୦୭ ମସିହା",
+        "୨୦୧୨ ମସିହା"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q.45। TB p.98 ଓ ଐତିହାସିକ ତଥ୍ୟ ଅନୁଯାୟୀ ଏକାଦଶ ପଞ୍ଚବାର୍ଷିକ ଯୋଜନା ୨୦୦୭ ରୁ ୨୦୧୨ ପର୍ଯ୍ୟନ୍ତ ଚାଲିଥିଲା।"
+    },
+    {
+      "id": "hist-ch3-l4-arthaniti-q22",
+      "num": 22,
+      "question": "ଆମ ଦେଶରେ ଘୋଷିତ ନୂଆ ଶିଳ୍ପନୀତି କେଉଁ ମସିହା ପର୍ଯ୍ୟନ୍ତ ବଳବତ୍ତର ରହିଲା ?",
+      "options": [
+        "୧୯୬୫ ମସିହା",
+        "୧୯୭୫ ମସିହା",
+        "୧୯୯୦ ମସିହା",
+        "୧୯୯୯ ମସିହା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q.47। TB p.100 ଅନୁଯାୟୀ ୧୯୫୬ ମସିହାର ଶିଳ୍ପନୀତି ଅଳ୍ପ କେତେକ ପରିବର୍ତ୍ତନ ସହିତ ୧୯୯୦ ମସିହା ପର୍ଯ୍ୟନ୍ତ ବଳବତ୍ତର ରହିଥିଲା (୧୯୯୧ ରେ ନୂତନ ଉଦାରୀକୃତ ଶିଳ୍ପନୀତି ଆସିଥିଲା)।"
+    },
+    {
+      "id": "hist-ch3-l4-arthaniti-q23",
+      "num": 23,
+      "question": "ସମନ୍ୱିତ ଗ୍ରାମ୍ୟ ଉନ୍ନୟନ ଯୋଜନା କେବେ ଆରମ୍ଭ ହେଲା ?",
+      "options": [
+        "୧୯୬୯ ମସିହା",
+        "୧୯୭୫ ମସିହା",
+        "୧୯୭୮ ମସିହା",
+        "୧୯୮୨ ମସିହା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q.49। TB p.99 ଅନୁଯାୟୀ ୧୯୭୮ ମସିହାରେ ସମନ୍ୱିତ ଗ୍ରାମ୍ୟ ଉନ୍ନୟନ ଯୋଜନା (IRDP) ଆରମ୍ଭ ହୋଇଥିଲା (ଐତିହାସିକ ଭାବେ ୧୯୭୮–୭୯ ରେ ପ୍ରଚଳିତ ଓ ୨ ଅକ୍ଟୋବର ୧୯୮୦ ରେ ସାରା ଦେଶରେ ସମ୍ପ୍ରସାରିତ)।"
+    },
+    {
+      "id": "hist-ch3-l4-arthaniti-q24",
+      "num": 24,
+      "question": "ଆମ ଦେଶରେ କେବେ ନୂଆ ଶିଳ୍ପନୀତି ଘୋଷିତ ହେଲା ?",
+      "options": [
+        "୧୯୪୭ ମସିହାରେ",
+        "୧୯୫୧ ମସିହାରେ",
+        "୧୯୫୬ ମସିହାରେ",
+        "୧୯୦୫ ମସିହାରେ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q.51। TB p.100 ଅନୁଯାୟୀ ୧୯୫୬ ମସିହାରେ ଏକ ନୂଆ ଶିଳ୍ପନୀତି ସଂକଳ୍ପ ଉଦ୍‌ଘୋଷିତ ହୋଇଥିଲା। (PP ର ‘ନୂଆଶିଳ୍ପ ନୀତି’ କୁ ‘ନୂଆ ଶିଳ୍ପନୀତି’ କରାଗଲା।)"
+    },
+    {
+      "id": "hist-ch3-l4-arthaniti-q25",
+      "num": 25,
+      "question": "ଭାରତରେ କେବେ ବିମୁକ୍ତ ଓ ଅବାଧ ଅର୍ଥନୀତି ପ୍ରଚଳିତ ହେଲା ?",
+      "options": [
+        "୧୯୬୧ ମସିହା",
+        "୧୯୭୧ ମସିହା",
+        "୧୯୮୧ ମସିହା",
+        "୧୯୯୧ ମସିହା"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q.52। TB p.100 ଓ ଐତିହାସିକ ତଥ୍ୟ ଅନୁଯାୟୀ ୧୯୯୧ ମସିହାରେ ଆର୍ଥିକ ଉଦାରୀକରଣ ସହ ଭାରତରେ ବିମୁକ୍ତ ଓ ଅବାଧ ଅର୍ଥନୀତି ପ୍ରଚଳିତ ହୋଇଥିଲା।"
+    }
+  ]
+}
